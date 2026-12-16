@@ -215,7 +215,7 @@ a{{color:var(--accent)}}
 <div class="note"><b>Where a human was needed.</b> Three places. (1) 13 apps defeated the crawler entirely (see below) &mdash; those rows say so instead of guessing. (2) The 15-app sample was read by hand, and the misses were fed back into the rules: a page that mentioned "partner program" in its navigation was wrongly gating Pipedrive; Telegram's <span class="mono">api_id/api_hash</span> wasn't recognised as a credential; Supabase's auth guide hid its API keys. (3) One evidence link (Gumroad) pointed at a third-party aggregator and was replaced with the vendor page. Everything a human changed is marked ✎ in the table.</div>
 
 <h2><span class="n">03</span>The proof</h2>
-<p>The agent is the app: <span class="mono">python3 agent/run2.py &amp;&amp; python3 agent/pipeline.py &amp;&amp; python3 agent/score.py</span> rebuilds the table, the accuracy numbers and this page from the cached data. Source and README: <a href="REPO_URL">REPO_URL</a>.</p>
+<p>The agent is the app: <span class="mono">python3 agent/run2.py &amp;&amp; python3 agent/pipeline.py &amp;&amp; python3 agent/score.py</span> rebuilds the table, the accuracy numbers and this page from the cached data. Source and README: <a href="https://github.com/Gunjannnn30/composio-app-research">https://github.com/Gunjannnn30/composio-app-research</a>.</p>
 
 <h2><span class="n">04</span>Verification</h2>
 <p>15 apps were sampled across all 10 categories (every sixth app). For each, the doc page the agent cited was opened and read, plus the pricing page where access was in question. Three fields per app: primary auth, access, MCP. That is 45 judgements.</p>
