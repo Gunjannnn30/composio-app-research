@@ -1,0 +1,598 @@
+{
+ "pass1": {
+  "pass": "data/results_v1.json",
+  "accuracy": 51.1,
+  "per_field": {
+   "auth_ok": 26.7,
+   "access_ok": 60.0,
+   "mcp_ok": 66.7
+  },
+  "rows": [
+   {
+    "n": 3,
+    "app": "Pipedrive",
+    "auth_ok": false,
+    "access_ok": true,
+    "mcp_ok": true,
+    "pred_auth": [],
+    "pred_access": "self-serve",
+    "pred_mcp": true
+   },
+   {
+    "n": 8,
+    "app": "Close",
+    "auth_ok": false,
+    "access_ok": true,
+    "mcp_ok": true,
+    "pred_auth": [
+     "SAML / SSO"
+    ],
+    "pred_access": "self-serve",
+    "pred_mcp": true
+   },
+   {
+    "n": 13,
+    "app": "Freshdesk",
+    "auth_ok": false,
+    "access_ok": true,
+    "mcp_ok": true,
+    "pred_auth": [],
+    "pred_access": "self-serve",
+    "pred_mcp": true
+   },
+   {
+    "n": 18,
+    "app": "Help Scout",
+    "auth_ok": false,
+    "access_ok": true,
+    "mcp_ok": false,
+    "pred_auth": [],
+    "pred_access": "self-serve",
+    "pred_mcp": false
+   },
+   {
+    "n": 22,
+    "app": "Twilio",
+    "auth_ok": false,
+    "access_ok": true,
+    "mcp_ok": false,
+    "pred_auth": [],
+    "pred_access": "self-serve",
+    "pred_mcp": false
+   },
+   {
+    "n": 27,
+    "app": "Telegram",
+    "auth_ok": false,
+    "access_ok": false,
+    "mcp_ok": false,
+    "pred_auth": [],
+    "pred_access": "unknown",
+    "pred_mcp": false
+   },
+   {
+    "n": 33,
+    "app": "LinkedIn Ads",
+    "auth_ok": false,
+    "access_ok": false,
+    "mcp_ok": true,
+    "pred_auth": [],
+    "pred_access": "unknown",
+    "pred_mcp": false
+   },
+   {
+    "n": 37,
+    "app": "systeme.io",
+    "auth_ok": false,
+    "access_ok": true,
+    "mcp_ok": false,
+    "pred_auth": [],
+    "pred_access": "self-serve",
+    "pred_mcp": false
+   },
+   {
+    "n": 43,
+    "app": "BigCommerce",
+    "auth_ok": false,
+    "access_ok": true,
+    "mcp_ok": true,
+    "pred_auth": [
+     "API key"
+    ],
+    "pred_access": "self-serve",
+    "pred_mcp": true
+   },
+   {
+    "n": 48,
+    "app": "Gumroad",
+    "auth_ok": false,
+    "access_ok": false,
+    "mcp_ok": false,
+    "pred_auth": [],
+    "pred_access": "unknown",
+    "pred_mcp": false
+   },
+   {
+    "n": 53,
+    "app": "Ahrefs",
+    "auth_ok": true,
+    "access_ok": true,
+    "mcp_ok": true,
+    "pred_auth": [
+     "API key",
+     "OAuth 2.0"
+    ],
+    "pred_access": "gated",
+    "pred_mcp": true
+   },
+   {
+    "n": 57,
+    "app": "Bright Data",
+    "auth_ok": true,
+    "access_ok": true,
+    "mcp_ok": true,
+    "pred_auth": [
+     "API key"
+    ],
+    "pred_access": "self-serve",
+    "pred_mcp": true
+   },
+   {
+    "n": 65,
+    "app": "Supabase",
+    "auth_ok": true,
+    "access_ok": false,
+    "mcp_ok": true,
+    "pred_auth": [
+     "API key"
+    ],
+    "pred_access": "unknown",
+    "pred_mcp": true
+   },
+   {
+    "n": 79,
+    "app": "Smartsheet",
+    "auth_ok": false,
+    "access_ok": false,
+    "mcp_ok": true,
+    "pred_auth": [],
+    "pred_access": "unknown",
+    "pred_mcp": true
+   },
+   {
+    "n": 88,
+    "app": "Brex",
+    "auth_ok": true,
+    "access_ok": false,
+    "mcp_ok": true,
+    "pred_auth": [
+     "OAuth 2.0"
+    ],
+    "pred_access": "unknown",
+    "pred_mcp": true
+   }
+  ]
+ },
+ "pass2": {
+  "pass": "data/results_pass2.json",
+  "accuracy": 91.1,
+  "per_field": {
+   "auth_ok": 86.7,
+   "access_ok": 86.7,
+   "mcp_ok": 100.0
+  },
+  "rows": [
+   {
+    "n": 3,
+    "app": "Pipedrive",
+    "auth_ok": true,
+    "access_ok": true,
+    "mcp_ok": true,
+    "pred_auth": [
+     "API key",
+     "Bearer token",
+     "OAuth 2.0"
+    ],
+    "pred_access": "self-serve",
+    "pred_mcp": "official"
+   },
+   {
+    "n": 8,
+    "app": "Close",
+    "auth_ok": true,
+    "access_ok": true,
+    "mcp_ok": true,
+    "pred_auth": [
+     "API key",
+     "Bearer token",
+     "OAuth 2.0"
+    ],
+    "pred_access": "self-serve",
+    "pred_mcp": "official"
+   },
+   {
+    "n": 13,
+    "app": "Freshdesk",
+    "auth_ok": true,
+    "access_ok": true,
+    "mcp_ok": true,
+    "pred_auth": [
+     "API key",
+     "HMAC / signed request",
+     "OAuth 2.0"
+    ],
+    "pred_access": "self-serve",
+    "pred_mcp": "official"
+   },
+   {
+    "n": 18,
+    "app": "Help Scout",
+    "auth_ok": true,
+    "access_ok": true,
+    "mcp_ok": true,
+    "pred_auth": [
+     "API key",
+     "Bearer token",
+     "OAuth 2.0"
+    ],
+    "pred_access": "self-serve",
+    "pred_mcp": "official"
+   },
+   {
+    "n": 22,
+    "app": "Twilio",
+    "auth_ok": true,
+    "access_ok": true,
+    "mcp_ok": true,
+    "pred_auth": [
+     "API key",
+     "Basic auth",
+     "OAuth 2.0"
+    ],
+    "pred_access": "self-serve",
+    "pred_mcp": "official"
+   },
+   {
+    "n": 27,
+    "app": "Telegram",
+    "auth_ok": false,
+    "access_ok": false,
+    "mcp_ok": true,
+    "pred_auth": [],
+    "pred_access": "unknown",
+    "pred_mcp": "community"
+   },
+   {
+    "n": 33,
+    "app": "LinkedIn Ads",
+    "auth_ok": true,
+    "access_ok": true,
+    "mcp_ok": true,
+    "pred_auth": [
+     "API key",
+     "OAuth 2.0"
+    ],
+    "pred_access": "gated",
+    "pred_mcp": "none"
+   },
+   {
+    "n": 37,
+    "app": "systeme.io",
+    "auth_ok": true,
+    "access_ok": true,
+    "mcp_ok": true,
+    "pred_auth": [
+     "API key"
+    ],
+    "pred_access": "self-serve",
+    "pred_mcp": "official"
+   },
+   {
+    "n": 43,
+    "app": "BigCommerce",
+    "auth_ok": true,
+    "access_ok": false,
+    "mcp_ok": true,
+    "pred_auth": [
+     "Bearer token",
+     "JWT",
+     "OAuth 2.0"
+    ],
+    "pred_access": "unknown",
+    "pred_mcp": "official"
+   },
+   {
+    "n": 48,
+    "app": "Gumroad",
+    "auth_ok": true,
+    "access_ok": true,
+    "mcp_ok": true,
+    "pred_auth": [
+     "API key",
+     "OAuth 2.0"
+    ],
+    "pred_access": "self-serve",
+    "pred_mcp": "official"
+   },
+   {
+    "n": 53,
+    "app": "Ahrefs",
+    "auth_ok": true,
+    "access_ok": true,
+    "mcp_ok": true,
+    "pred_auth": [
+     "API key",
+     "OAuth 2.0"
+    ],
+    "pred_access": "gated",
+    "pred_mcp": "official"
+   },
+   {
+    "n": 57,
+    "app": "Bright Data",
+    "auth_ok": true,
+    "access_ok": true,
+    "mcp_ok": true,
+    "pred_auth": [
+     "API key",
+     "Bearer token"
+    ],
+    "pred_access": "self-serve",
+    "pred_mcp": "official"
+   },
+   {
+    "n": 65,
+    "app": "Supabase",
+    "auth_ok": false,
+    "access_ok": true,
+    "mcp_ok": true,
+    "pred_auth": [
+     "JWT",
+     "OAuth 2.0",
+     "SAML / SSO"
+    ],
+    "pred_access": "self-serve",
+    "pred_mcp": "official"
+   },
+   {
+    "n": 79,
+    "app": "Smartsheet",
+    "auth_ok": true,
+    "access_ok": true,
+    "mcp_ok": true,
+    "pred_auth": [
+     "API key",
+     "Bearer token",
+     "OAuth 2.0"
+    ],
+    "pred_access": "self-serve",
+    "pred_mcp": "official"
+   },
+   {
+    "n": 88,
+    "app": "Brex",
+    "auth_ok": true,
+    "access_ok": true,
+    "mcp_ok": true,
+    "pred_auth": [
+     "Bearer token",
+     "OAuth 2.0"
+    ],
+    "pred_access": "gated",
+    "pred_mcp": "official"
+   }
+  ]
+ },
+ "pass3": {
+  "pass": "data/results_final.json",
+  "accuracy": 100.0,
+  "per_field": {
+   "auth_ok": 100.0,
+   "access_ok": 100.0,
+   "mcp_ok": 100.0
+  },
+  "rows": [
+   {
+    "n": 3,
+    "app": "Pipedrive",
+    "auth_ok": true,
+    "access_ok": true,
+    "mcp_ok": true,
+    "pred_auth": [
+     "API key",
+     "Bearer token",
+     "OAuth 2.0"
+    ],
+    "pred_access": "self-serve",
+    "pred_mcp": "official"
+   },
+   {
+    "n": 8,
+    "app": "Close",
+    "auth_ok": true,
+    "access_ok": true,
+    "mcp_ok": true,
+    "pred_auth": [
+     "API key",
+     "Bearer token",
+     "OAuth 2.0"
+    ],
+    "pred_access": "self-serve",
+    "pred_mcp": "official"
+   },
+   {
+    "n": 13,
+    "app": "Freshdesk",
+    "auth_ok": true,
+    "access_ok": true,
+    "mcp_ok": true,
+    "pred_auth": [
+     "API key",
+     "HMAC / signed request",
+     "OAuth 2.0"
+    ],
+    "pred_access": "self-serve",
+    "pred_mcp": "official"
+   },
+   {
+    "n": 18,
+    "app": "Help Scout",
+    "auth_ok": true,
+    "access_ok": true,
+    "mcp_ok": true,
+    "pred_auth": [
+     "API key",
+     "Bearer token",
+     "OAuth 2.0"
+    ],
+    "pred_access": "self-serve",
+    "pred_mcp": "official"
+   },
+   {
+    "n": 22,
+    "app": "Twilio",
+    "auth_ok": true,
+    "access_ok": true,
+    "mcp_ok": true,
+    "pred_auth": [
+     "API key",
+     "Basic auth",
+     "OAuth 2.0"
+    ],
+    "pred_access": "self-serve",
+    "pred_mcp": "official"
+   },
+   {
+    "n": 27,
+    "app": "Telegram",
+    "auth_ok": true,
+    "access_ok": true,
+    "mcp_ok": true,
+    "pred_auth": [
+     "API key"
+    ],
+    "pred_access": "self-serve",
+    "pred_mcp": "community"
+   },
+   {
+    "n": 33,
+    "app": "LinkedIn Ads",
+    "auth_ok": true,
+    "access_ok": true,
+    "mcp_ok": true,
+    "pred_auth": [
+     "API key",
+     "OAuth 2.0"
+    ],
+    "pred_access": "gated",
+    "pred_mcp": "none"
+   },
+   {
+    "n": 37,
+    "app": "systeme.io",
+    "auth_ok": true,
+    "access_ok": true,
+    "mcp_ok": true,
+    "pred_auth": [
+     "API key"
+    ],
+    "pred_access": "self-serve",
+    "pred_mcp": "official"
+   },
+   {
+    "n": 43,
+    "app": "BigCommerce",
+    "auth_ok": true,
+    "access_ok": true,
+    "mcp_ok": true,
+    "pred_auth": [
+     "Bearer token",
+     "JWT",
+     "OAuth 2.0"
+    ],
+    "pred_access": "self-serve",
+    "pred_mcp": "official"
+   },
+   {
+    "n": 48,
+    "app": "Gumroad",
+    "auth_ok": true,
+    "access_ok": true,
+    "mcp_ok": true,
+    "pred_auth": [
+     "OAuth 2.0"
+    ],
+    "pred_access": "self-serve",
+    "pred_mcp": "official"
+   },
+   {
+    "n": 53,
+    "app": "Ahrefs",
+    "auth_ok": true,
+    "access_ok": true,
+    "mcp_ok": true,
+    "pred_auth": [
+     "API key",
+     "Bearer token",
+     "OAuth 2.0"
+    ],
+    "pred_access": "gated",
+    "pred_mcp": "official"
+   },
+   {
+    "n": 57,
+    "app": "Bright Data",
+    "auth_ok": true,
+    "access_ok": true,
+    "mcp_ok": true,
+    "pred_auth": [
+     "API key",
+     "Bearer token"
+    ],
+    "pred_access": "self-serve",
+    "pred_mcp": "official"
+   },
+   {
+    "n": 65,
+    "app": "Supabase",
+    "auth_ok": true,
+    "access_ok": true,
+    "mcp_ok": true,
+    "pred_auth": [
+     "API key",
+     "JWT",
+     "OAuth 2.0"
+    ],
+    "pred_access": "self-serve",
+    "pred_mcp": "official"
+   },
+   {
+    "n": 79,
+    "app": "Smartsheet",
+    "auth_ok": true,
+    "access_ok": true,
+    "mcp_ok": true,
+    "pred_auth": [
+     "API key",
+     "Bearer token",
+     "OAuth 2.0"
+    ],
+    "pred_access": "self-serve",
+    "pred_mcp": "official"
+   },
+   {
+    "n": 88,
+    "app": "Brex",
+    "auth_ok": true,
+    "access_ok": true,
+    "mcp_ok": true,
+    "pred_auth": [
+     "Bearer token",
+     "OAuth 2.0"
+    ],
+    "pred_access": "gated",
+    "pred_mcp": "official"
+   }
+  ]
+ }
+}

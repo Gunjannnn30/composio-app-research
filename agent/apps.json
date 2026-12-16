@@ -1,0 +1,602 @@
+[
+ {
+  "n": 1,
+  "app": "Salesforce",
+  "hint": "salesforce.com",
+  "category": "1. CRM and Sales"
+ },
+ {
+  "n": 2,
+  "app": "HubSpot",
+  "hint": "hubspot.com",
+  "category": "1. CRM and Sales"
+ },
+ {
+  "n": 3,
+  "app": "Pipedrive",
+  "hint": "pipedrive.com",
+  "category": "1. CRM and Sales"
+ },
+ {
+  "n": 4,
+  "app": "Attio",
+  "hint": "attio.com",
+  "category": "1. CRM and Sales"
+ },
+ {
+  "n": 5,
+  "app": "Twenty",
+  "hint": "twenty.com (open-source CRM)",
+  "category": "1. CRM and Sales"
+ },
+ {
+  "n": 6,
+  "app": "Podio",
+  "hint": "podio.com",
+  "category": "1. CRM and Sales"
+ },
+ {
+  "n": 7,
+  "app": "Zoho CRM",
+  "hint": "zoho.com/crm",
+  "category": "1. CRM and Sales"
+ },
+ {
+  "n": 8,
+  "app": "Close",
+  "hint": "close.com",
+  "category": "1. CRM and Sales"
+ },
+ {
+  "n": 9,
+  "app": "Copper",
+  "hint": "copper.com",
+  "category": "1. CRM and Sales"
+ },
+ {
+  "n": 10,
+  "app": "DealCloud",
+  "hint": "api.docs.dealcloud.com",
+  "category": "1. CRM and Sales"
+ },
+ {
+  "n": 11,
+  "app": "Zendesk",
+  "hint": "zendesk.com",
+  "category": "2. Support and Helpdesk"
+ },
+ {
+  "n": 12,
+  "app": "Intercom",
+  "hint": "intercom.com",
+  "category": "2. Support and Helpdesk"
+ },
+ {
+  "n": 13,
+  "app": "Freshdesk",
+  "hint": "freshdesk.com",
+  "category": "2. Support and Helpdesk"
+ },
+ {
+  "n": 14,
+  "app": "Front",
+  "hint": "front.com",
+  "category": "2. Support and Helpdesk"
+ },
+ {
+  "n": 15,
+  "app": "Pylon",
+  "hint": "usepylon.com",
+  "category": "2. Support and Helpdesk"
+ },
+ {
+  "n": 16,
+  "app": "LiveAgent",
+  "hint": "liveagent.com",
+  "category": "2. Support and Helpdesk"
+ },
+ {
+  "n": 17,
+  "app": "Plain",
+  "hint": "plain.com",
+  "category": "2. Support and Helpdesk"
+ },
+ {
+  "n": 18,
+  "app": "Help Scout",
+  "hint": "helpscout.com",
+  "category": "2. Support and Helpdesk"
+ },
+ {
+  "n": 19,
+  "app": "Gorgias",
+  "hint": "gorgias.com",
+  "category": "2. Support and Helpdesk"
+ },
+ {
+  "n": 20,
+  "app": "Gladly",
+  "hint": "gladly.com",
+  "category": "2. Support and Helpdesk"
+ },
+ {
+  "n": 21,
+  "app": "Slack",
+  "hint": "slack.com",
+  "category": "3. Communications and Messaging"
+ },
+ {
+  "n": 22,
+  "app": "Twilio",
+  "hint": "twilio.com",
+  "category": "3. Communications and Messaging"
+ },
+ {
+  "n": 23,
+  "app": "Zoho Cliq",
+  "hint": "zoho.com/cliq",
+  "category": "3. Communications and Messaging"
+ },
+ {
+  "n": 24,
+  "app": "Lark (Larksuite)",
+  "hint": "open.larksuite.com",
+  "category": "3. Communications and Messaging"
+ },
+ {
+  "n": 25,
+  "app": "Pumble",
+  "hint": "pumble.com",
+  "category": "3. Communications and Messaging"
+ },
+ {
+  "n": 26,
+  "app": "Discord",
+  "hint": "discord.com",
+  "category": "3. Communications and Messaging"
+ },
+ {
+  "n": 27,
+  "app": "Telegram",
+  "hint": "core.telegram.org",
+  "category": "3. Communications and Messaging"
+ },
+ {
+  "n": 28,
+  "app": "WhatsApp Business",
+  "hint": "developers.facebook.com/docs/whatsapp",
+  "category": "3. Communications and Messaging"
+ },
+ {
+  "n": 29,
+  "app": "Aircall",
+  "hint": "aircall.io",
+  "category": "3. Communications and Messaging"
+ },
+ {
+  "n": 30,
+  "app": "Vonage",
+  "hint": "developer.vonage.com",
+  "category": "3. Communications and Messaging"
+ },
+ {
+  "n": 31,
+  "app": "Google Ads",
+  "hint": "developers.google.com/google-ads",
+  "category": "4. Marketing, Ads, Email and Social"
+ },
+ {
+  "n": 32,
+  "app": "Meta Ads",
+  "hint": "developers.facebook.com/docs/marketing-apis",
+  "category": "4. Marketing, Ads, Email and Social"
+ },
+ {
+  "n": 33,
+  "app": "LinkedIn Ads",
+  "hint": "learn.microsoft.com/linkedin/marketing",
+  "category": "4. Marketing, Ads, Email and Social"
+ },
+ {
+  "n": 34,
+  "app": "GoHighLevel",
+  "hint": "highlevel.stoplight.io",
+  "category": "4. Marketing, Ads, Email and Social"
+ },
+ {
+  "n": 35,
+  "app": "Mailchimp",
+  "hint": "mailchimp.com/developer",
+  "category": "4. Marketing, Ads, Email and Social"
+ },
+ {
+  "n": 36,
+  "app": "Klaviyo",
+  "hint": "developers.klaviyo.com",
+  "category": "4. Marketing, Ads, Email and Social"
+ },
+ {
+  "n": 37,
+  "app": "systeme.io",
+  "hint": "systeme.io",
+  "category": "4. Marketing, Ads, Email and Social"
+ },
+ {
+  "n": 38,
+  "app": "Pinterest",
+  "hint": "developers.pinterest.com",
+  "category": "4. Marketing, Ads, Email and Social"
+ },
+ {
+  "n": 39,
+  "app": "Threads (Meta)",
+  "hint": "developers.facebook.com/docs/threads",
+  "category": "4. Marketing, Ads, Email and Social"
+ },
+ {
+  "n": 40,
+  "app": "SendGrid",
+  "hint": "sendgrid.com",
+  "category": "4. Marketing, Ads, Email and Social"
+ },
+ {
+  "n": 41,
+  "app": "Shopify",
+  "hint": "shopify.dev",
+  "category": "5. Ecommerce"
+ },
+ {
+  "n": 42,
+  "app": "WooCommerce",
+  "hint": "woocommerce.com/document/woocommerce-rest-api",
+  "category": "5. Ecommerce"
+ },
+ {
+  "n": 43,
+  "app": "BigCommerce",
+  "hint": "developer.bigcommerce.com",
+  "category": "5. Ecommerce"
+ },
+ {
+  "n": 44,
+  "app": "Salesforce Commerce Cloud",
+  "hint": "developer.salesforce.com/docs/commerce",
+  "category": "5. Ecommerce"
+ },
+ {
+  "n": 45,
+  "app": "Magento (Adobe Commerce)",
+  "hint": "developer.adobe.com/commerce",
+  "category": "5. Ecommerce"
+ },
+ {
+  "n": 46,
+  "app": "Squarespace",
+  "hint": "developers.squarespace.com",
+  "category": "5. Ecommerce"
+ },
+ {
+  "n": 47,
+  "app": "Ecwid",
+  "hint": "api-docs.ecwid.com",
+  "category": "5. Ecommerce"
+ },
+ {
+  "n": 48,
+  "app": "Gumroad",
+  "hint": "gumroad.com/api",
+  "category": "5. Ecommerce"
+ },
+ {
+  "n": 49,
+  "app": "Amazon Selling Partner",
+  "hint": "developer-docs.amazon.com/sp-api",
+  "category": "5. Ecommerce"
+ },
+ {
+  "n": 50,
+  "app": "fanbasis",
+  "hint": "fanbasis.com",
+  "category": "5. Ecommerce"
+ },
+ {
+  "n": 51,
+  "app": "DataForSEO",
+  "hint": "docs.dataforseo.com",
+  "category": "6. Data, SEO and Scraping"
+ },
+ {
+  "n": 52,
+  "app": "SE Ranking",
+  "hint": "seranking.com/api",
+  "category": "6. Data, SEO and Scraping"
+ },
+ {
+  "n": 53,
+  "app": "Ahrefs",
+  "hint": "ahrefs.com/api",
+  "category": "6. Data, SEO and Scraping"
+ },
+ {
+  "n": 54,
+  "app": "MrScraper",
+  "hint": "docs.mrscraper.com",
+  "category": "6. Data, SEO and Scraping"
+ },
+ {
+  "n": 55,
+  "app": "Apify",
+  "hint": "docs.apify.com",
+  "category": "6. Data, SEO and Scraping"
+ },
+ {
+  "n": 56,
+  "app": "Firecrawl",
+  "hint": "firecrawl.dev",
+  "category": "6. Data, SEO and Scraping"
+ },
+ {
+  "n": 57,
+  "app": "Bright Data",
+  "hint": "brightdata.com",
+  "category": "6. Data, SEO and Scraping"
+ },
+ {
+  "n": 58,
+  "app": "Sherlock",
+  "hint": "github.com/sherlock-project/sherlock",
+  "category": "6. Data, SEO and Scraping"
+ },
+ {
+  "n": 59,
+  "app": "waterfall.io (contact/company intel)",
+  "hint": "waterfall.io (contact/company intel)",
+  "category": "6. Data, SEO and Scraping"
+ },
+ {
+  "n": 60,
+  "app": "Clay",
+  "hint": "clay.com",
+  "category": "6. Data, SEO and Scraping"
+ },
+ {
+  "n": 61,
+  "app": "GitHub",
+  "hint": "docs.github.com/rest",
+  "category": "7. Developer, Infra and Data platforms"
+ },
+ {
+  "n": 62,
+  "app": "Vercel",
+  "hint": "vercel.com/docs/rest-api",
+  "category": "7. Developer, Infra and Data platforms"
+ },
+ {
+  "n": 63,
+  "app": "Netlify",
+  "hint": "docs.netlify.com/api",
+  "category": "7. Developer, Infra and Data platforms"
+ },
+ {
+  "n": 64,
+  "app": "Cloudflare",
+  "hint": "developers.cloudflare.com/api",
+  "category": "7. Developer, Infra and Data platforms"
+ },
+ {
+  "n": 65,
+  "app": "Supabase",
+  "hint": "supabase.com/docs",
+  "category": "7. Developer, Infra and Data platforms"
+ },
+ {
+  "n": 66,
+  "app": "Neo4j",
+  "hint": "neo4j.com/docs/api",
+  "category": "7. Developer, Infra and Data platforms"
+ },
+ {
+  "n": 67,
+  "app": "Snowflake",
+  "hint": "docs.snowflake.com",
+  "category": "7. Developer, Infra and Data platforms"
+ },
+ {
+  "n": 68,
+  "app": "MongoDB Atlas",
+  "hint": "mongodb.com/docs/atlas/api",
+  "category": "7. Developer, Infra and Data platforms"
+ },
+ {
+  "n": 69,
+  "app": "Datadog",
+  "hint": "docs.datadoghq.com/api",
+  "category": "7. Developer, Infra and Data platforms"
+ },
+ {
+  "n": 70,
+  "app": "Sentry",
+  "hint": "docs.sentry.io/api",
+  "category": "7. Developer, Infra and Data platforms"
+ },
+ {
+  "n": 71,
+  "app": "Notion",
+  "hint": "developers.notion.com",
+  "category": "8. Productivity and Project Management"
+ },
+ {
+  "n": 72,
+  "app": "Airtable",
+  "hint": "airtable.com/developers",
+  "category": "8. Productivity and Project Management"
+ },
+ {
+  "n": 73,
+  "app": "Linear",
+  "hint": "developers.linear.app",
+  "category": "8. Productivity and Project Management"
+ },
+ {
+  "n": 74,
+  "app": "Jira",
+  "hint": "developer.atlassian.com",
+  "category": "8. Productivity and Project Management"
+ },
+ {
+  "n": 75,
+  "app": "Asana",
+  "hint": "developers.asana.com",
+  "category": "8. Productivity and Project Management"
+ },
+ {
+  "n": 76,
+  "app": "developer.monday.com",
+  "hint": "developer.monday.com",
+  "category": "8. Productivity and Project Management"
+ },
+ {
+  "n": 77,
+  "app": "ClickUp",
+  "hint": "clickup.com/api",
+  "category": "8. Productivity and Project Management"
+ },
+ {
+  "n": 78,
+  "app": "Coda",
+  "hint": "coda.io/developers",
+  "category": "8. Productivity and Project Management"
+ },
+ {
+  "n": 79,
+  "app": "Smartsheet",
+  "hint": "smartsheet.com/developers",
+  "category": "8. Productivity and Project Management"
+ },
+ {
+  "n": 80,
+  "app": "Harvest",
+  "hint": "harvestapp.com (help.getharvest.com/api-v2)",
+  "category": "8. Productivity and Project Management"
+ },
+ {
+  "n": 81,
+  "app": "Stripe",
+  "hint": "stripe.com/docs/api",
+  "category": "9. Finance and Fintech"
+ },
+ {
+  "n": 82,
+  "app": "Plaid",
+  "hint": "plaid.com/docs",
+  "category": "9. Finance and Fintech"
+ },
+ {
+  "n": 83,
+  "app": "Binance",
+  "hint": "binance-docs.github.io",
+  "category": "9. Finance and Fintech"
+ },
+ {
+  "n": 84,
+  "app": "Paygent Connect",
+  "hint": "",
+  "category": "9. Finance and Fintech"
+ },
+ {
+  "n": 85,
+  "app": "iPayX",
+  "hint": "ipayx.ai/docs",
+  "category": "9. Finance and Fintech"
+ },
+ {
+  "n": 86,
+  "app": "QuickBooks",
+  "hint": "developer.intuit.com",
+  "category": "9. Finance and Fintech"
+ },
+ {
+  "n": 87,
+  "app": "Xero",
+  "hint": "developer.xero.com",
+  "category": "9. Finance and Fintech"
+ },
+ {
+  "n": 88,
+  "app": "Brex",
+  "hint": "developer.brex.com",
+  "category": "9. Finance and Fintech"
+ },
+ {
+  "n": 89,
+  "app": "Ramp",
+  "hint": "docs.ramp.com",
+  "category": "9. Finance and Fintech"
+ },
+ {
+  "n": 90,
+  "app": "PitchBook",
+  "hint": "pitchbook.com (research API)",
+  "category": "9. Finance and Fintech"
+ },
+ {
+  "n": 91,
+  "app": "NotebookLM",
+  "hint": "cloud.google.com/gemini (Enterprise API)",
+  "category": "10. AI, Research and Media-native"
+ },
+ {
+  "n": 92,
+  "app": "Otter AI",
+  "hint": "help.otter.ai (MCP server)",
+  "category": "10. AI, Research and Media-native"
+ },
+ {
+  "n": 93,
+  "app": "Fathom",
+  "hint": "fathom.video",
+  "category": "10. AI, Research and Media-native"
+ },
+ {
+  "n": 94,
+  "app": "Consensus",
+  "hint": "consensus.app (OAuth requested)",
+  "category": "10. AI, Research and Media-native"
+ },
+ {
+  "n": 95,
+  "app": "Reducto",
+  "hint": "reducto.ai (document parsing)",
+  "category": "10. AI, Research and Media-native"
+ },
+ {
+  "n": 96,
+  "app": "Devin",
+  "hint": "docs.devin.ai (MCP)",
+  "category": "10. AI, Research and Media-native"
+ },
+ {
+  "n": 97,
+  "app": "higgsfield",
+  "hint": "higgsfield.ai/cli (content suite)",
+  "category": "10. AI, Research and Media-native"
+ },
+ {
+  "n": 98,
+  "app": "Mermaid CLI",
+  "hint": "github.com/mermaid-js/mermaid-cli",
+  "category": "10. AI, Research and Media-native"
+ },
+ {
+  "n": 99,
+  "app": "YouTube Transcript",
+  "hint": "transcriptapi.com",
+  "category": "10. AI, Research and Media-native"
+ },
+ {
+  "n": 100,
+  "app": "Grain",
+  "hint": "grain.com (meeting notes)",
+  "category": "10. AI, Research and Media-native"
+ }
+]

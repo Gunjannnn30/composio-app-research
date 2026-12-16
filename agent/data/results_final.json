@@ -1,0 +1,3258 @@
+[
+ {
+  "n": 1,
+  "app": "Salesforce",
+  "category": "1. CRM and Sales",
+  "hint": "salesforce.com",
+  "what": "Salesforce is the #1 AI CRM, helping companies connect with customers in a whole new way \u2014 uniting the data, apps, and agents that run the business.",
+  "auth": [
+   "OAuth 2.0",
+   "Bearer token",
+   "JWT"
+  ],
+  "gating": "partner-or-contact-sales",
+  "api": {
+   "styles": [
+    "REST"
+   ],
+   "endpoint_mentions": 2,
+   "breadth": "small",
+   "mcp": "official",
+   "mcp_evidence": "https://developer.salesforce.com/docs/platform/hosted-mcp-servers/guide/salesforce-mcp-server.html"
+  },
+  "docs_url": "https://developer.salesforce.com/docs/atlas.en-us.api_rest.meta/api_rest/intro_oauth_and_connected_apps.htm",
+  "evidence": [
+   "https://developer.salesforce.com/docs/atlas.en-us.api_rest.meta/api_rest/intro_oauth_and_connected_apps.htm",
+   "https://salesforce.com/pricing",
+   "https://developer.salesforce.com/docs/platform/hosted-mcp-servers/guide/salesforce-mcp-server.html"
+  ],
+  "verdict": "gated",
+  "blocker": "credentials need a paid plan, partnership or admin approval",
+  "agreement": null,
+  "confidence": 0.97,
+  "source": "browser+search"
+ },
+ {
+  "n": 2,
+  "app": "HubSpot",
+  "category": "1. CRM and Sales",
+  "hint": "hubspot.com",
+  "what": "HubSpot's customer platform includes all the marketing, sales, customer service, and CRM software you need to grow your business.",
+  "auth": [
+   "OAuth 2.0",
+   "Bearer token",
+   "API key"
+  ],
+  "gating": "self-serve",
+  "api": {
+   "styles": [
+    "REST",
+    "webhooks"
+   ],
+   "endpoint_mentions": 2,
+   "breadth": "small",
+   "mcp": "official",
+   "mcp_evidence": "https://developers.hubspot.com/ai-tools/mcp"
+  },
+  "docs_url": "https://developers.hubspot.com/docs/apps/legacy-apps/authentication/intro-to-auth",
+  "evidence": [
+   "https://developers.hubspot.com/docs/apps/legacy-apps/authentication/intro-to-auth",
+   "https://developers.hubspot.com/ai-tools/mcp"
+  ],
+  "verdict": "buildable",
+  "blocker": "",
+  "agreement": 1.0,
+  "confidence": 0.97,
+  "source": "http"
+ },
+ {
+  "n": 3,
+  "app": "Pipedrive",
+  "category": "1. CRM and Sales",
+  "hint": "pipedrive.com",
+  "what": "Pipedrive is the easy-to-use, #1 user-rated CRM tool. Get more qualified leads and grow your business with our sales CRM. Sign up for a 14-day free trial.",
+  "auth": [
+   "OAuth 2.0",
+   "API key",
+   "Bearer token"
+  ],
+  "gating": "self-serve",
+  "api": {
+   "styles": [
+    "REST",
+    "webhooks"
+   ],
+   "endpoint_mentions": 10,
+   "breadth": "small",
+   "mcp": "official",
+   "mcp_evidence": "https://www.pipedrive.com/en/features/mcp-server"
+  },
+  "docs_url": "https://developers.pipedrive.com/docs/api/v1/Oauth",
+  "evidence": [
+   "https://developers.pipedrive.com/docs/api/v1/Oauth",
+   "https://pipedrive.com/pricing",
+   "https://www.pipedrive.com/en/features/mcp-server"
+  ],
+  "verdict": "buildable",
+  "blocker": "",
+  "agreement": 1.0,
+  "confidence": 0.97,
+  "source": "http"
+ },
+ {
+  "n": 4,
+  "app": "Attio",
+  "category": "1. CRM and Sales",
+  "hint": "attio.com",
+  "what": "The system for revenue teams to build pipeline, accelerate deals, and grow accounts around the clock.",
+  "auth": [
+   "OAuth 2.0",
+   "API key",
+   "Bearer token"
+  ],
+  "gating": "trial-then-paid",
+  "api": {
+   "styles": [
+    "REST",
+    "webhooks"
+   ],
+   "endpoint_mentions": 4,
+   "breadth": "small",
+   "mcp": "official",
+   "mcp_evidence": "https://docs.attio.com/mcp/overview"
+  },
+  "docs_url": "https://docs.attio.com/rest-api/guides/authentication",
+  "evidence": [
+   "https://docs.attio.com/rest-api/guides/authentication",
+   "https://attio.com/pricing",
+   "https://docs.attio.com/mcp/overview"
+  ],
+  "verdict": "buildable",
+  "blocker": "",
+  "agreement": 1.0,
+  "confidence": 0.97,
+  "source": "http"
+ },
+ {
+  "n": 5,
+  "app": "Twenty",
+  "category": "1. CRM and Sales",
+  "hint": "twenty.com (open-source CRM)",
+  "what": "The #1 Open Source CRM for modern teams. Modular, scalable, and built to fit your business.",
+  "auth": [
+   "OAuth 2.0",
+   "API key",
+   "Bearer token"
+  ],
+  "gating": "self-serve",
+  "api": {
+   "styles": [
+    "REST",
+    "GraphQL",
+    "webhooks"
+   ],
+   "endpoint_mentions": 20,
+   "breadth": "medium",
+   "mcp": "official",
+   "mcp_evidence": "https://docs.twenty.com/user-guide/ai/capabilities/mcp"
+  },
+  "docs_url": "https://docs.twenty.com/developers/extend/oauth",
+  "evidence": [
+   "https://docs.twenty.com/developers/extend/oauth",
+   "https://twenty.com/pricing",
+   "https://docs.twenty.com/user-guide/ai/capabilities/mcp"
+  ],
+  "verdict": "buildable",
+  "blocker": "",
+  "agreement": 0.0,
+  "confidence": 0.97,
+  "source": "http"
+ },
+ {
+  "n": 6,
+  "app": "Podio",
+  "category": "1. CRM and Sales",
+  "hint": "podio.com",
+  "what": "Podio is the all-in-one work management software that helps teams collaborate, automate workflows, and manage projects with ease. Build custom solutions that drive productivity and",
+  "auth": [
+   "OAuth 2.0",
+   "API key",
+   "Bearer token"
+  ],
+  "gating": "self-serve",
+  "api": {
+   "styles": [
+    "REST"
+   ],
+   "endpoint_mentions": 1,
+   "breadth": "small",
+   "mcp": "official",
+   "mcp_evidence": "https://mcp.podio.com/"
+  },
+  "docs_url": "https://developers.podio.com/authentication",
+  "evidence": [
+   "https://developers.podio.com/authentication",
+   "https://podio.com/pricing",
+   "https://mcp.podio.com/"
+  ],
+  "verdict": "buildable",
+  "blocker": "",
+  "agreement": 1.0,
+  "confidence": 0.97,
+  "source": "http"
+ },
+ {
+  "n": 7,
+  "app": "Zoho CRM",
+  "category": "1. CRM and Sales",
+  "hint": "zoho.com/crm",
+  "what": "A unique and powerful software suite trusted by millions of businesses worldwide. Zoho covers your end-to-end business needs, from sales and marketing to finance, HR, and beyond.",
+  "auth": [
+   "OAuth 2.0",
+   "Bearer token"
+  ],
+  "gating": "self-serve",
+  "api": {
+   "styles": [
+    "REST"
+   ],
+   "endpoint_mentions": 5,
+   "breadth": "small",
+   "mcp": "official",
+   "mcp_evidence": "https://www.zoho.com/crm/developer/mcp.html"
+  },
+  "docs_url": "https://www.zoho.com/crm/developer/docs/api/v8/oauth-overview.html",
+  "evidence": [
+   "https://www.zoho.com/crm/developer/docs/api/v8/oauth-overview.html",
+   "https://www.zoho.com/crm/developer/mcp.html"
+  ],
+  "verdict": "buildable",
+  "blocker": "",
+  "agreement": 1.0,
+  "confidence": 0.97,
+  "source": "http"
+ },
+ {
+  "n": 8,
+  "app": "Close",
+  "category": "1. CRM and Sales",
+  "hint": "close.com",
+  "what": "Close is the CRM with a built-in AI teammate that works with your team to call leads, qualify prospects, book meetings, and keep your CRM up to date automatically, so you can focus",
+  "auth": [
+   "API key",
+   "OAuth 2.0",
+   "Bearer token"
+  ],
+  "gating": "self-serve",
+  "api": {
+   "styles": [
+    "REST",
+    "webhooks"
+   ],
+   "endpoint_mentions": 18,
+   "breadth": "small",
+   "mcp": "official",
+   "mcp_evidence": "https://developer.close.com/mcp/"
+  },
+  "docs_url": "https://developer.close.com/api/overview/api-key-authentication",
+  "evidence": [
+   "https://developer.close.com/api/overview/api-key-authentication",
+   "https://close.com/pricing",
+   "https://developer.close.com/mcp/"
+  ],
+  "verdict": "buildable",
+  "blocker": "",
+  "agreement": 0.0,
+  "confidence": 0.97,
+  "source": "http"
+ },
+ {
+  "n": 9,
+  "app": "Copper",
+  "category": "1. CRM and Sales",
+  "hint": "copper.com",
+  "what": "Copper is the CRM software built into Google Workspace. Manage leads, deals and projects in one CRM platform trusted by 30,000+ companies. Try it for free.",
+  "auth": [
+   "API key",
+   "OAuth 2.0",
+   "HMAC / signed request"
+  ],
+  "gating": "self-serve",
+  "api": {
+   "styles": [
+    "REST",
+    "webhooks"
+   ],
+   "endpoint_mentions": 0,
+   "breadth": "small",
+   "mcp": "none",
+   "mcp_evidence": ""
+  },
+  "docs_url": "https://developer.copper.com/introduction/authentication.html",
+  "evidence": [
+   "https://developer.copper.com/introduction/authentication.html",
+   "https://copper.com/pricing"
+  ],
+  "verdict": "buildable",
+  "blocker": "",
+  "agreement": 1.0,
+  "confidence": 0.97,
+  "source": "http"
+ },
+ {
+  "n": 10,
+  "app": "DealCloud",
+  "category": "1. CRM and Sales",
+  "hint": "api.docs.dealcloud.com",
+  "what": "Learn about the DealCloud APIs",
+  "auth": [
+   "API key",
+   "OAuth 2.0",
+   "Bearer token"
+  ],
+  "gating": "unknown",
+  "api": {
+   "styles": [
+    "REST"
+   ],
+   "endpoint_mentions": 15,
+   "breadth": "small",
+   "mcp": "official",
+   "mcp_evidence": "https://api.docs.dealcloud.com/mcp"
+  },
+  "docs_url": "https://api.docs.dealcloud.com/docs/token",
+  "evidence": [
+   "https://api.docs.dealcloud.com/docs/token",
+   "https://api.docs.dealcloud.com/mcp"
+  ],
+  "verdict": "unclear",
+  "blocker": "auth documented, but no public self-serve path found",
+  "agreement": 0.0,
+  "confidence": 0.85,
+  "source": "http"
+ },
+ {
+  "n": 11,
+  "app": "Zendesk",
+  "category": "2. Support and Helpdesk",
+  "hint": "zendesk.com",
+  "what": "Move beyond deflection with AI agents that resolve issues end-to-end. Improve service quality, speed, and scale. Start your free trial.",
+  "auth": [
+   "OAuth 2.0",
+   "API key",
+   "Bearer token"
+  ],
+  "gating": "trial-then-paid",
+  "api": {
+   "styles": [
+    "REST"
+   ],
+   "endpoint_mentions": 8,
+   "breadth": "small",
+   "mcp": "official",
+   "mcp_evidence": "https://support.zendesk.com/hc/en-us/articles/11400026079130-Connecting-external-AI-agents-to-the-Zendesk-MCP-server-or-Zendesk-AI-agents-EAP"
+  },
+  "docs_url": "https://developer.zendesk.com/documentation/authentication/api-tokens-to-oauth/",
+  "evidence": [
+   "https://developer.zendesk.com/documentation/authentication/api-tokens-to-oauth/",
+   "https://zendesk.com/pricing",
+   "https://support.zendesk.com/hc/en-us/articles/11400026079130-Connecting-external-AI-agents-to-the-Zendesk-MCP-server-or-Zendesk-AI-agents-EAP"
+  ],
+  "verdict": "buildable",
+  "blocker": "",
+  "agreement": 1.0,
+  "confidence": 0.97,
+  "source": "http"
+ },
+ {
+  "n": 12,
+  "app": "Intercom",
+  "category": "2. Support and Helpdesk",
+  "hint": "intercom.com",
+  "what": "Intercom is the only helpdesk with a natively integrated AI Agent, Fin, meaning every customer conversation improves the next one, enabling perfect experiences that were never poss",
+  "auth": [
+   "OAuth 2.0",
+   "Bearer token"
+  ],
+  "gating": "trial-then-paid",
+  "api": {
+   "styles": [
+    "REST",
+    "webhooks"
+   ],
+   "endpoint_mentions": 6,
+   "breadth": "small",
+   "mcp": "official",
+   "mcp_evidence": "https://developers.intercom.com/docs/guides/mcp"
+  },
+  "docs_url": "https://developers.intercom.com/docs/build-an-integration/learn-more/authentication",
+  "evidence": [
+   "https://developers.intercom.com/docs/build-an-integration/learn-more/authentication",
+   "https://intercom.com/pricing",
+   "https://developers.intercom.com/docs/guides/mcp"
+  ],
+  "verdict": "buildable",
+  "blocker": "",
+  "agreement": 1.0,
+  "confidence": 0.97,
+  "source": "http"
+ },
+ {
+  "n": 13,
+  "app": "Freshdesk",
+  "category": "2. Support and Helpdesk",
+  "hint": "freshdesk.com",
+  "what": "Boost agent productivity and deliver seamless customer experiences with Freshdesk, an AI-powered customer service solution with omnichannel ticketing and automated workflows.",
+  "auth": [
+   "OAuth 2.0",
+   "API key",
+   "HMAC / signed request"
+  ],
+  "gating": "trial-then-paid",
+  "api": {
+   "styles": [
+    "REST",
+    "webhooks"
+   ],
+   "endpoint_mentions": 1132,
+   "breadth": "large",
+   "mcp": "official",
+   "mcp_evidence": "https://support.freshdesk.com/support/solutions/articles/50000012670-model-context-protocol-mcp-integration-in-freshdesk"
+  },
+  "docs_url": "https://developers.freshdesk.com/api/",
+  "evidence": [
+   "https://developers.freshdesk.com/api/",
+   "https://freshdesk.com/pricing",
+   "https://support.freshdesk.com/support/solutions/articles/50000012670-model-context-protocol-mcp-integration-in-freshdesk"
+  ],
+  "verdict": "buildable",
+  "blocker": "",
+  "agreement": 0.0,
+  "confidence": 0.97,
+  "source": "http"
+ },
+ {
+  "n": 14,
+  "app": "Front",
+  "category": "2. Support and Helpdesk",
+  "hint": "front.com",
+  "what": "Deliver exceptional service with Front, the platform where support, sales, operations, and AI agents come together to resolve complex customer work.",
+  "auth": [
+   "OAuth 2.0",
+   "API key",
+   "Bearer token"
+  ],
+  "gating": "trial-then-paid",
+  "api": {
+   "styles": [
+    "REST",
+    "webhooks"
+   ],
+   "endpoint_mentions": 0,
+   "breadth": "small",
+   "mcp": "official",
+   "mcp_evidence": "https://help.front.com/en/articles/4883136"
+  },
+  "docs_url": "https://dev.frontapp.com/docs/authentication",
+  "evidence": [
+   "https://dev.frontapp.com/docs/authentication",
+   "https://front.com/pricing",
+   "https://help.front.com/en/articles/4883136"
+  ],
+  "verdict": "buildable",
+  "blocker": "",
+  "agreement": 0.0,
+  "confidence": 0.97,
+  "source": "http"
+ },
+ {
+  "n": 15,
+  "app": "Pylon",
+  "category": "2. Support and Helpdesk",
+  "hint": "usepylon.com",
+  "what": "Slack, Teams, email, and chat in one queue, with agents that investigate and resolve issues while your team stays in control. Trusted by 1,800+ B2B customers.",
+  "auth": [
+   "API key",
+   "Bearer token",
+   "OAuth 2.0"
+  ],
+  "gating": "partner-or-contact-sales",
+  "api": {
+   "styles": [
+    "REST",
+    "webhooks"
+   ],
+   "endpoint_mentions": 17,
+   "breadth": "small",
+   "mcp": "official",
+   "mcp_evidence": "https://docs.usepylon.com/pylon-docs/integrations/pylon-mcp"
+  },
+  "docs_url": "https://docs.usepylon.com/pylon-docs/developer/api/authentication",
+  "evidence": [
+   "https://docs.usepylon.com/pylon-docs/developer/api/authentication",
+   "https://usepylon.com/pricing",
+   "https://docs.usepylon.com/pylon-docs/integrations/pylon-mcp"
+  ],
+  "verdict": "gated",
+  "blocker": "credentials need a paid plan, partnership or admin approval",
+  "agreement": 1.0,
+  "confidence": 0.97,
+  "source": "http"
+ },
+ {
+  "n": 16,
+  "app": "LiveAgent",
+  "category": "2. Support and Helpdesk",
+  "hint": "liveagent.com",
+  "what": "Help desk software for small teams: email, live chat, phone and social media in one inbox, with AI agents. Free trial, no credit card needed.",
+  "auth": [
+   "API key"
+  ],
+  "gating": "trial-then-paid",
+  "api": {
+   "styles": [
+    "REST"
+   ],
+   "endpoint_mentions": 6,
+   "breadth": "small",
+   "mcp": "official",
+   "mcp_evidence": "https://www.liveagent.com/features/mcp-server/"
+  },
+  "docs_url": "https://faq.liveagent.com/535002-LiveAgent-API-v1-vs-v3-Authentication-Differences-API-Key-Management-and-Resolving-403-Errors",
+  "evidence": [
+   "https://faq.liveagent.com/535002-LiveAgent-API-v1-vs-v3-Authentication-Differences-API-Key-Management-and-Resolving-403-Errors",
+   "https://liveagent.com/pricing",
+   "https://www.liveagent.com/features/mcp-server/"
+  ],
+  "verdict": "buildable",
+  "blocker": "",
+  "agreement": 1.0,
+  "confidence": 0.97,
+  "source": "http"
+ },
+ {
+  "n": 17,
+  "app": "Plain",
+  "category": "2. Support and Helpdesk",
+  "hint": "plain.com",
+  "what": "Plain is the agentic platform to orchestrate customer work. Turn every conversation into faster answers, better products, and customers who stay. Trusted by B2B companies like Verc",
+  "auth": [
+   "OAuth 2.0",
+   "API key",
+   "Basic auth"
+  ],
+  "gating": "self-serve",
+  "api": {
+   "styles": [
+    "REST",
+    "GraphQL",
+    "webhooks"
+   ],
+   "endpoint_mentions": 2,
+   "breadth": "small",
+   "mcp": "official",
+   "mcp_evidence": "https://changelog.plain.com/blog/mcp-server"
+  },
+  "docs_url": "https://plain.mintlify.app/graphql/oauth",
+  "evidence": [
+   "https://plain.mintlify.app/graphql/oauth",
+   "https://plain.com/pricing",
+   "https://changelog.plain.com/blog/mcp-server"
+  ],
+  "verdict": "buildable",
+  "blocker": "",
+  "agreement": 1.0,
+  "confidence": 0.97,
+  "source": "http"
+ },
+ {
+  "n": 18,
+  "app": "Help Scout",
+  "category": "2. Support and Helpdesk",
+  "hint": "helpscout.com",
+  "what": "Help Scout delivers all the powerful, intuitive features you need to deliver exceptional support at a fraction of the cost of other customer service platforms.",
+  "auth": [
+   "API key",
+   "OAuth 2.0",
+   "Bearer token"
+  ],
+  "gating": "trial-then-paid",
+  "api": {
+   "styles": [
+    "REST",
+    "webhooks"
+   ],
+   "endpoint_mentions": 19,
+   "breadth": "small",
+   "mcp": "official",
+   "mcp_evidence": "https://docs.helpscout.com/article/1779-connect-your-ai-agent-with-help-scout-to-search-conversations-and-pull-reports"
+  },
+  "docs_url": "https://developer.helpscout.com/mailbox-api/overview/authentication/",
+  "evidence": [
+   "https://developer.helpscout.com/mailbox-api/overview/authentication/",
+   "https://helpscout.com/pricing",
+   "https://docs.helpscout.com/article/1779-connect-your-ai-agent-with-help-scout-to-search-conversations-and-pull-reports"
+  ],
+  "verdict": "buildable",
+  "blocker": "",
+  "agreement": 0.0,
+  "confidence": 0.97,
+  "source": "http"
+ },
+ {
+  "n": 19,
+  "app": "Gorgias",
+  "category": "2. Support and Helpdesk",
+  "hint": "gorgias.com",
+  "what": "Drive more sales and automate support with AI Agent, Helpdesk integrated to your stack, Chat, FAQ and more. Trusted by top 17,000 brands and counting.",
+  "auth": [
+   "API key",
+   "OAuth 2.0",
+   "Basic auth"
+  ],
+  "gating": "self-serve",
+  "api": {
+   "styles": [
+    "REST"
+   ],
+   "endpoint_mentions": 0,
+   "breadth": "small",
+   "mcp": "official",
+   "mcp_evidence": "https://docs.gorgias.com/en-US/connect-your-ai-assistant-to-the-gorgias-mcp-6310546"
+  },
+  "docs_url": "https://developers.gorgias.com/reference/authentication",
+  "evidence": [
+   "https://developers.gorgias.com/reference/authentication",
+   "https://gorgias.com/pricing",
+   "https://docs.gorgias.com/en-US/connect-your-ai-assistant-to-the-gorgias-mcp-6310546"
+  ],
+  "verdict": "buildable",
+  "blocker": "",
+  "agreement": 1.0,
+  "confidence": 0.97,
+  "source": "http"
+ },
+ {
+  "n": 20,
+  "app": "Gladly",
+  "category": "2. Support and Helpdesk",
+  "hint": "gladly.com",
+  "what": "Gladly brings agentic commerce to your site for premium ecommerce support. See how it works.",
+  "auth": [
+   "API key",
+   "JWT",
+   "Basic auth"
+  ],
+  "gating": "trial-then-paid",
+  "api": {
+   "styles": [
+    "REST",
+    "webhooks"
+   ],
+   "endpoint_mentions": 273,
+   "breadth": "large",
+   "mcp": "official",
+   "mcp_evidence": "https://help.gladly.com/docs/set-up-mcp-connections"
+  },
+  "docs_url": "https://developer.gladly.com/rest/",
+  "evidence": [
+   "https://developer.gladly.com/rest/",
+   "https://gladly.com/pricing",
+   "https://help.gladly.com/docs/set-up-mcp-connections"
+  ],
+  "verdict": "buildable",
+  "blocker": "",
+  "agreement": 0.0,
+  "confidence": 0.97,
+  "source": "http"
+ },
+ {
+  "n": 21,
+  "app": "Slack",
+  "category": "3. Communications and Messaging",
+  "hint": "slack.com",
+  "what": "Boost productivity and save time with Slack\u200c \u2014 \u200cthe AI work platform for managing projects, automating workflows, and connecting teams securely. Start working smarter today.",
+  "auth": [
+   "OAuth 2.0",
+   "API key",
+   "Bearer token"
+  ],
+  "gating": "partner-or-contact-sales",
+  "api": {
+   "styles": [
+    "REST",
+    "webhooks"
+   ],
+   "endpoint_mentions": 17,
+   "breadth": "small",
+   "mcp": "official",
+   "mcp_evidence": "https://docs.slack.dev/ai/slack-mcp-server/"
+  },
+  "docs_url": "https://docs.slack.dev/authentication/",
+  "evidence": [
+   "https://docs.slack.dev/authentication/",
+   "https://slack.com/pricing",
+   "https://docs.slack.dev/ai/slack-mcp-server/"
+  ],
+  "verdict": "gated",
+  "blocker": "credentials need a paid plan, partnership or admin approval",
+  "agreement": 0.0,
+  "confidence": 0.97,
+  "source": "http"
+ },
+ {
+  "n": 22,
+  "app": "Twilio",
+  "category": "3. Communications and Messaging",
+  "hint": "twilio.com",
+  "what": "Build amazing customer experiences on the Twilio platform with APIs for SMS, RCS, voice, and email, plus conversational AI for smarter engagement, and identity verification for tru",
+  "auth": [
+   "API key",
+   "OAuth 2.0",
+   "Basic auth"
+  ],
+  "gating": "trial-then-paid",
+  "api": {
+   "styles": [
+    "REST",
+    "webhooks"
+   ],
+   "endpoint_mentions": 8,
+   "breadth": "small",
+   "mcp": "official",
+   "mcp_evidence": "https://www.twilio.com/docs/ai/mcp"
+  },
+  "docs_url": "https://www.twilio.com/docs/usage/api-security-reference-guide/secure-auth",
+  "evidence": [
+   "https://www.twilio.com/docs/usage/api-security-reference-guide/secure-auth",
+   "https://twilio.com/pricing",
+   "https://www.twilio.com/docs/ai/mcp"
+  ],
+  "verdict": "buildable",
+  "blocker": "",
+  "agreement": 0.0,
+  "confidence": 0.97,
+  "source": "http"
+ },
+ {
+  "n": 23,
+  "app": "Zoho Cliq",
+  "category": "3. Communications and Messaging",
+  "hint": "zoho.com/cliq",
+  "what": "A unique and powerful software suite trusted by millions of businesses worldwide. Zoho covers your end-to-end business needs, from sales and marketing to finance, HR, and beyond.",
+  "auth": [
+   "OAuth 2.0",
+   "Bearer token"
+  ],
+  "gating": "partner-or-contact-sales",
+  "api": {
+   "styles": [
+    "REST",
+    "webhooks"
+   ],
+   "endpoint_mentions": 21,
+   "breadth": "medium",
+   "mcp": "official",
+   "mcp_evidence": "https://www.zoho.com/cliq/mcp-server.html"
+  },
+  "docs_url": "https://www.zoho.com/cliq/help/restapi/v3/oauth/",
+  "evidence": [
+   "https://www.zoho.com/cliq/help/restapi/v3/oauth/",
+   "https://www.zoho.com/cliq/mcp-server.html"
+  ],
+  "verdict": "gated",
+  "blocker": "credentials need a paid plan, partnership or admin approval",
+  "agreement": 1.0,
+  "confidence": 0.97,
+  "source": "http"
+ },
+ {
+  "n": 24,
+  "app": "Lark (Larksuite)",
+  "category": "3. Communications and Messaging",
+  "hint": "open.larksuite.com",
+  "what": "\u5e94\u7528\u654f\u6377\u5f00\u53d1\uff0c\u670d\u52a1\u9ad8\u6548\u5165\u9a7b\u3002Lark \u5f00\u653e\u5e73\u53f0\u81f4\u529b\u4e8e\u4ee5\u5148\u8fdb\u7684\u534f\u540c\u529e\u516c\u7406\u5ff5\u548c\u4ea7\u54c1\u52a9\u529b\u4f01\u4e1a\u6210\u957f\uff0c\u5e2e\u52a9\u4f01\u4e1a\u6253\u9020\u6109\u60a6\u9ad8\u6548\u7684\u4e13\u5c5e\u529e\u516c\u5e73\u53f0\u3002",
+  "auth": [],
+  "gating": "unknown",
+  "api": {
+   "styles": [],
+   "endpoint_mentions": 2,
+   "breadth": "small",
+   "mcp": "official",
+   "mcp_evidence": "https://open.larksuite.com/document/uAjLw4CM/ukTMukTMukTM/mcp_integration/mcp_introduction"
+  },
+  "docs_url": "https://open.larksuite.com/document/server-docs/getting-started/api-access-token/app-access-token-development-guide",
+  "evidence": [
+   "https://open.larksuite.com/document/server-docs/getting-started/api-access-token/app-access-token-development-guide",
+   "https://open.larksuite.com/document/uAjLw4CM/ukTMukTMukTM/mcp_integration/mcp_introduction"
+  ],
+  "verdict": "unclear",
+  "blocker": "auth documented, but no public self-serve path found",
+  "agreement": null,
+  "confidence": 0.55,
+  "source": "browser+search"
+ },
+ {
+  "n": 25,
+  "app": "Pumble",
+  "category": "3. Communications and Messaging",
+  "hint": "pumble.com",
+  "what": "Business communication and team messaging software. Unlimited users, direct and group messages, and unlimited message history.",
+  "auth": [
+   "API key"
+  ],
+  "gating": "trial-then-paid",
+  "api": {
+   "styles": [
+    "REST",
+    "webhooks"
+   ],
+   "endpoint_mentions": 6,
+   "breadth": "small",
+   "mcp": "official",
+   "mcp_evidence": "https://pumble.com/mcp"
+  },
+  "docs_url": "https://pumble.com/help/integrations/automation-workflow-integrations/api-keys-integration/",
+  "evidence": [
+   "https://pumble.com/help/integrations/automation-workflow-integrations/api-keys-integration/",
+   "https://pumble.com/pricing",
+   "https://pumble.com/mcp"
+  ],
+  "verdict": "buildable",
+  "blocker": "",
+  "agreement": null,
+  "confidence": 0.97,
+  "source": "http"
+ },
+ {
+  "n": 26,
+  "app": "Discord",
+  "category": "3. Communications and Messaging",
+  "hint": "discord.com",
+  "what": "Discord is great for playing games and chilling with friends, or even building a worldwide community. Customize your own space to talk, play, and hang out.",
+  "auth": [
+   "OAuth 2.0",
+   "Bearer token",
+   "API key"
+  ],
+  "gating": "partner-or-contact-sales",
+  "api": {
+   "styles": [
+    "REST",
+    "webhooks"
+   ],
+   "endpoint_mentions": 2,
+   "breadth": "small",
+   "mcp": "community",
+   "mcp_evidence": "https://github.com/saseq/discord-mcp"
+  },
+  "docs_url": "https://docs.discord.com/developers/topics/oauth2",
+  "evidence": [
+   "https://docs.discord.com/developers/topics/oauth2",
+   "https://github.com/saseq/discord-mcp"
+  ],
+  "verdict": "gated",
+  "blocker": "credentials need a paid plan, partnership or admin approval",
+  "agreement": 1.0,
+  "confidence": 0.97,
+  "source": "http"
+ },
+ {
+  "n": 27,
+  "app": "Telegram",
+  "category": "3. Communications and Messaging",
+  "hint": "core.telegram.org",
+  "what": "We offer three kinds of APIs for developers. The Bot API allows you to easily create programs that use Telegram messages\u2026",
+  "auth": [
+   "API key"
+  ],
+  "gating": "trial-then-paid",
+  "api": {
+   "styles": [],
+   "endpoint_mentions": 0,
+   "breadth": "small",
+   "mcp": "community",
+   "mcp_evidence": "https://github.com/mcp-telegram/mcp-telegram/"
+  },
+  "docs_url": "https://core.telegram.org/api/auth",
+  "evidence": [
+   "https://core.telegram.org/api/auth",
+   "https://core.telegram.org/pricing",
+   "https://github.com/mcp-telegram/mcp-telegram/"
+  ],
+  "verdict": "unclear",
+  "blocker": "docs found but no REST/GraphQL surface described",
+  "agreement": 1.0,
+  "confidence": 0.97,
+  "source": "http"
+ },
+ {
+  "n": 28,
+  "app": "WhatsApp Business",
+  "category": "3. Communications and Messaging",
+  "hint": "developers.facebook.com/docs/whatsapp",
+  "what": "Access Tokens Guide The platform supports the following access token types. The type you use depends on who uses your application, and whether you are a partner. - If you are a dir",
+  "auth": [
+   "Bearer token",
+   "OAuth 2.0"
+  ],
+  "gating": "trial-then-paid",
+  "api": {
+   "styles": [
+    "REST",
+    "webhooks"
+   ],
+   "endpoint_mentions": 1,
+   "breadth": "small",
+   "mcp": "official",
+   "mcp_evidence": "https://developers.facebook.com/documentation/mcp/whatsapp-business-tools-mcp"
+  },
+  "docs_url": "",
+  "evidence": [
+   "https://developers.facebook.com/documentation/mcp/whatsapp-business-tools-mcp"
+  ],
+  "verdict": "buildable",
+  "blocker": "",
+  "agreement": null,
+  "confidence": 0.85,
+  "source": "search"
+ },
+ {
+  "n": 29,
+  "app": "Aircall",
+  "category": "3. Communications and Messaging",
+  "hint": "aircall.io",
+  "what": "AI-powered customer communications platform to unify channels, automate tasks, & provide insights. Integrate with CRM & helpdesk. 250+ integrations like Hubspot, Salesforce.",
+  "auth": [
+   "OAuth 2.0",
+   "Bearer token",
+   "Basic auth"
+  ],
+  "gating": "partner-or-contact-sales",
+  "api": {
+   "styles": [
+    "REST",
+    "webhooks"
+   ],
+   "endpoint_mentions": 503,
+   "breadth": "large",
+   "mcp": "official",
+   "mcp_evidence": "https://developer.aircall.io/docs/aircall-mcp-server-overview"
+  },
+  "docs_url": "https://developer.aircall.io/docs/basic-authentication",
+  "evidence": [
+   "https://developer.aircall.io/docs/basic-authentication",
+   "https://aircall.io/pricing",
+   "https://developer.aircall.io/docs/aircall-mcp-server-overview"
+  ],
+  "verdict": "gated",
+  "blocker": "credentials need a paid plan, partnership or admin approval",
+  "agreement": 0.0,
+  "confidence": 0.97,
+  "source": "http"
+ },
+ {
+  "n": 30,
+  "app": "Vonage",
+  "category": "3. Communications and Messaging",
+  "hint": "developer.vonage.com",
+  "what": "Get guides and code snippets, browse reference documentation, and more to develop connected applications with Vonage APIs and SDKs.",
+  "auth": [
+   "JWT",
+   "Basic auth",
+   "API key"
+  ],
+  "gating": "trial-then-paid",
+  "api": {
+   "styles": [
+    "REST",
+    "webhooks"
+   ],
+   "endpoint_mentions": 10,
+   "breadth": "small",
+   "mcp": "official",
+   "mcp_evidence": "https://developer.vonage.com/en/mcp-server/conceptual-guides/introduction-to-vonage-mcp"
+  },
+  "docs_url": "https://developer.vonage.com/en/getting-started/concepts/authentication",
+  "evidence": [
+   "https://developer.vonage.com/en/getting-started/concepts/authentication",
+   "https://developer.vonage.com/pricing",
+   "https://developer.vonage.com/en/mcp-server/conceptual-guides/introduction-to-vonage-mcp"
+  ],
+  "verdict": "buildable",
+  "blocker": "",
+  "agreement": 1.0,
+  "confidence": 0.97,
+  "source": "http"
+ },
+ {
+  "n": 31,
+  "app": "Google Ads",
+  "category": "4. Marketing, Ads, Email and Social",
+  "hint": "developers.google.com/google-ads",
+  "what": "From AI and Cloud to Mobile and Web: Explore developer resources and community events to help you build with Gemini.",
+  "auth": [
+   "OAuth 2.0",
+   "Bearer token",
+   "JWT"
+  ],
+  "gating": "unknown",
+  "api": {
+   "styles": [
+    "REST"
+   ],
+   "endpoint_mentions": 8,
+   "breadth": "small",
+   "mcp": "official",
+   "mcp_evidence": "https://developers.google.com/google-ads/api/docs/developer-toolkit/mcp-server"
+  },
+  "docs_url": "https://developers.google.com/google-ads/api/docs/oauth/overview",
+  "evidence": [
+   "https://developers.google.com/google-ads/api/docs/oauth/overview",
+   "https://developers.google.com/google-ads/api/docs/developer-toolkit/mcp-server"
+  ],
+  "verdict": "unclear",
+  "blocker": "auth documented, but no public self-serve path found",
+  "agreement": 1.0,
+  "confidence": 0.95,
+  "source": "http"
+ },
+ {
+  "n": 32,
+  "app": "Meta Ads",
+  "category": "4. Marketing, Ads, Email and Social",
+  "hint": "developers.facebook.com/docs/marketing-apis",
+  "what": "An access token is an opaque string that identifies a user, app, or Facebook Page and can be used by the app to make Graph API calls. The token includes information about when it e",
+  "auth": [
+   "OAuth 2.0"
+  ],
+  "gating": "partner-or-contact-sales",
+  "api": {
+   "styles": [
+    "REST"
+   ],
+   "endpoint_mentions": 0,
+   "breadth": "small",
+   "mcp": "official",
+   "mcp_evidence": "https://developers.facebook.com/documentation/ads-commerce/ads-ai-connectors/ads-mcp-server/ads-mcp-server-overview"
+  },
+  "docs_url": "",
+  "evidence": [
+   "https://developers.facebook.com/documentation/ads-commerce/ads-ai-connectors/ads-mcp-server/ads-mcp-server-overview"
+  ],
+  "verdict": "gated",
+  "blocker": "credentials need a paid plan, partnership or admin approval",
+  "agreement": null,
+  "confidence": 0.85,
+  "source": "search"
+ },
+ {
+  "n": 33,
+  "app": "LinkedIn Ads",
+  "category": "4. Marketing, Ads, Email and Social",
+  "hint": "learn.microsoft.com/linkedin/marketing",
+  "what": "Find official documentation, practical know-how, and expert guidance for builders working and troubleshooting in Microsoft products.",
+  "auth": [
+   "OAuth 2.0",
+   "API key"
+  ],
+  "gating": "partner-or-contact-sales",
+  "api": {
+   "styles": [
+    "REST",
+    "webhooks"
+   ],
+   "endpoint_mentions": 13,
+   "breadth": "small",
+   "mcp": "none",
+   "mcp_evidence": ""
+  },
+  "docs_url": "https://learn.microsoft.com/en-us/linkedin/shared/authentication/getting-access",
+  "evidence": [
+   "https://learn.microsoft.com/en-us/linkedin/shared/authentication/getting-access"
+  ],
+  "verdict": "gated",
+  "blocker": "credentials need a paid plan, partnership or admin approval",
+  "agreement": 1.0,
+  "confidence": 0.97,
+  "source": "http"
+ },
+ {
+  "n": 34,
+  "app": "GoHighLevel",
+  "category": "4. Marketing, Ads, Email and Social",
+  "hint": "highlevel.stoplight.io",
+  "what": "OAuth 2.0 Documentation for OAuth 2.0 API ## Authentication \u200b - HTTP: Bearer Auth - HTTP: Bearer Auth - HTTP: Bearer Auth - HTTP: Bearer Auth - HTTP: Bearer Auth Use the Access Tok",
+  "auth": [
+   "OAuth 2.0",
+   "Bearer token",
+   "API key"
+  ],
+  "gating": "self-serve",
+  "api": {
+   "styles": [
+    "REST",
+    "webhooks"
+   ],
+   "endpoint_mentions": 4,
+   "breadth": "small",
+   "mcp": "none",
+   "mcp_evidence": ""
+  },
+  "docs_url": "https://marketplace.gohighlevel.com/docs/Authorization/OAuth2.0/",
+  "evidence": [
+   "https://marketplace.gohighlevel.com/docs/Authorization/OAuth2.0/"
+  ],
+  "verdict": "buildable",
+  "blocker": "",
+  "agreement": 1.0,
+  "confidence": 0.97,
+  "source": "http"
+ },
+ {
+  "n": 35,
+  "app": "Mailchimp",
+  "category": "4. Marketing, Ads, Email and Social",
+  "hint": "mailchimp.com/developer",
+  "what": "Utilize real-time user behavior data and artificial intelligence to convert more customers. Easy to use, get started for free!",
+  "auth": [
+   "OAuth 2.0",
+   "API key",
+   "Bearer token"
+  ],
+  "gating": "partner-or-contact-sales",
+  "api": {
+   "styles": [
+    "REST",
+    "webhooks"
+   ],
+   "endpoint_mentions": 0,
+   "breadth": "small",
+   "mcp": "official",
+   "mcp_evidence": "https://mailchimp.com/developer/mcp"
+  },
+  "docs_url": "https://mailchimp.com/developer/marketing/api-concepts/authentication",
+  "evidence": [
+   "https://mailchimp.com/developer/marketing/api-concepts/authentication",
+   "https://mailchimp.com/pricing",
+   "https://mailchimp.com/developer/mcp"
+  ],
+  "verdict": "gated",
+  "blocker": "credentials need a paid plan, partnership or admin approval",
+  "agreement": 1.0,
+  "confidence": 0.97,
+  "source": "http"
+ },
+ {
+  "n": 36,
+  "app": "Klaviyo",
+  "category": "4. Marketing, Ads, Email and Social",
+  "hint": "developers.klaviyo.com",
+  "what": "Guides, API reference and developer tools for building apps and integrations with Klaviyo.",
+  "auth": [
+   "OAuth 2.0",
+   "API key",
+   "Bearer token"
+  ],
+  "gating": "self-serve",
+  "api": {
+   "styles": [
+    "REST",
+    "webhooks"
+   ],
+   "endpoint_mentions": 4,
+   "breadth": "small",
+   "mcp": "official",
+   "mcp_evidence": "https://developers.klaviyo.com/en/docs/klaviyo_mcp_server"
+  },
+  "docs_url": "https://developers.klaviyo.com/en/docs/authenticate_",
+  "evidence": [
+   "https://developers.klaviyo.com/en/docs/authenticate_",
+   "https://developers.klaviyo.com/en/docs/klaviyo_mcp_server"
+  ],
+  "verdict": "buildable",
+  "blocker": "",
+  "agreement": 0.0,
+  "confidence": 0.97,
+  "source": "http"
+ },
+ {
+  "n": 37,
+  "app": "systeme.io",
+  "category": "4. Marketing, Ads, Email and Social",
+  "hint": "systeme.io",
+  "what": "Systeme.io has all the tools you need to grow your online business. Click here to create your FREE account!",
+  "auth": [
+   "API key"
+  ],
+  "gating": "self-serve",
+  "api": {
+   "styles": [
+    "REST",
+    "webhooks"
+   ],
+   "endpoint_mentions": 0,
+   "breadth": "small",
+   "mcp": "official",
+   "mcp_evidence": "https://systeme.io/mcp"
+  },
+  "docs_url": "https://developer.systeme.io/docs/api-recipes-and-how-to-use-them",
+  "evidence": [
+   "https://developer.systeme.io/docs/api-recipes-and-how-to-use-them",
+   "https://systeme.io/pricing",
+   "https://systeme.io/mcp"
+  ],
+  "verdict": "buildable",
+  "blocker": "",
+  "agreement": 1.0,
+  "confidence": 0.97,
+  "source": "http"
+ },
+ {
+  "n": 38,
+  "app": "Pinterest",
+  "category": "4. Marketing, Ads, Email and Social",
+  "hint": "developers.pinterest.com",
+  "what": "Pinterest API services are only available to authenticated and authorized users. Make sure your API requests on a user\"s behalf include a current access token that identifies the u",
+  "auth": [
+   "OAuth 2.0",
+   "API key",
+   "Bearer token"
+  ],
+  "gating": "self-serve",
+  "api": {
+   "styles": [
+    "REST"
+   ],
+   "endpoint_mentions": 10,
+   "breadth": "small",
+   "mcp": "official",
+   "mcp_evidence": "https://developers.pinterest.com/about-pinterest-mcp/"
+  },
+  "docs_url": "https://developers.pinterest.com/docs/getting-started/set-up-authentication-and-authorization/",
+  "evidence": [
+   "https://developers.pinterest.com/docs/getting-started/set-up-authentication-and-authorization/",
+   "https://developers.pinterest.com/pricing",
+   "https://developers.pinterest.com/about-pinterest-mcp/"
+  ],
+  "verdict": "buildable",
+  "blocker": "",
+  "agreement": 1.0,
+  "confidence": 0.97,
+  "source": "http"
+ },
+ {
+  "n": 39,
+  "app": "Threads (Meta)",
+  "category": "4. Marketing, Ads, Email and Social",
+  "hint": "developers.facebook.com/docs/threads",
+  "what": "Get started with the Threads API Warning: To access the Threads API, create an app and pick the Threads use case. This guide provides information on what you need to get started us",
+  "auth": [],
+  "gating": "unknown",
+  "api": {
+   "styles": [
+    "REST"
+   ],
+   "endpoint_mentions": 5,
+   "breadth": "small",
+   "mcp": "community",
+   "mcp_evidence": "https://github.com/MetaThreads/meta-threads-mcp"
+  },
+  "docs_url": "https://www.postman.com/meta/threads/documentation/dht3nzz/threads-api",
+  "evidence": [
+   "https://www.postman.com/meta/threads/documentation/dht3nzz/threads-api",
+   "https://github.com/MetaThreads/meta-threads-mcp"
+  ],
+  "verdict": "unclear",
+  "blocker": "auth documented, but no public self-serve path found",
+  "agreement": null,
+  "confidence": 0.65,
+  "source": "browser+search"
+ },
+ {
+  "n": 40,
+  "app": "SendGrid",
+  "category": "4. Marketing, Ads, Email and Social",
+  "hint": "sendgrid.com",
+  "what": "SendGrid's trusted email API and marketing campaigns platform is now available through Twilio.com.",
+  "auth": [
+   "API key",
+   "SAML / SSO",
+   "Bearer token"
+  ],
+  "gating": "trial-then-paid",
+  "api": {
+   "styles": [
+    "REST",
+    "webhooks"
+   ],
+   "endpoint_mentions": 8,
+   "breadth": "small",
+   "mcp": "community",
+   "mcp_evidence": "https://github.com/deyikong/sendgrid-mcp"
+  },
+  "docs_url": "https://www.twilio.com/docs/sendgrid/api-reference/how-to-use-the-sendgrid-v3-api/authentication",
+  "evidence": [
+   "https://www.twilio.com/docs/sendgrid/api-reference/how-to-use-the-sendgrid-v3-api/authentication",
+   "https://sendgrid.com/pricing",
+   "https://github.com/deyikong/sendgrid-mcp"
+  ],
+  "verdict": "buildable",
+  "blocker": "",
+  "agreement": 1.0,
+  "confidence": 0.97,
+  "source": "http"
+ },
+ {
+  "n": 41,
+  "app": "Shopify",
+  "category": "5. Ecommerce",
+  "hint": "shopify.dev",
+  "what": "Learn how to build an app, theme, custom storefront, or marketplace. Whether you're just getting started, deep in the development process, or ready to distribute and monetize your ",
+  "auth": [
+   "OAuth 2.0",
+   "JWT"
+  ],
+  "gating": "self-serve",
+  "api": {
+   "styles": [
+    "REST",
+    "GraphQL",
+    "webhooks"
+   ],
+   "endpoint_mentions": 0,
+   "breadth": "small",
+   "mcp": "official",
+   "mcp_evidence": "https://shopify.dev/docs/api/shopify-mcp"
+  },
+  "docs_url": "https://shopify.dev/docs/api/usage/authentication",
+  "evidence": [
+   "https://shopify.dev/docs/api/usage/authentication",
+   "https://shopify.dev/docs/api/shopify-mcp"
+  ],
+  "verdict": "buildable",
+  "blocker": "",
+  "agreement": 1.0,
+  "confidence": 0.97,
+  "source": "http"
+ },
+ {
+  "n": 42,
+  "app": "WooCommerce",
+  "category": "5. Ecommerce",
+  "hint": "woocommerce.com/document/woocommerce-rest-api",
+  "what": "WooCommerce is the open-source ecommerce platform that helps merchants and developers build successful businesses for the long term.",
+  "auth": [
+   "API key",
+   "OAuth 2.0",
+   "HMAC / signed request"
+  ],
+  "gating": "self-serve",
+  "api": {
+   "styles": [
+    "REST",
+    "GraphQL",
+    "webhooks"
+   ],
+   "endpoint_mentions": 1230,
+   "breadth": "large",
+   "mcp": "official",
+   "mcp_evidence": "https://developer.woocommerce.com/docs/features/mcp/"
+  },
+  "docs_url": "https://developer.woocommerce.com/docs/apis/rest-api/authentication/",
+  "evidence": [
+   "https://developer.woocommerce.com/docs/apis/rest-api/authentication/",
+   "https://woocommerce.com/pricing",
+   "https://developer.woocommerce.com/docs/features/mcp/"
+  ],
+  "verdict": "buildable",
+  "blocker": "",
+  "agreement": 1.0,
+  "confidence": 0.97,
+  "source": "http"
+ },
+ {
+  "n": 43,
+  "app": "BigCommerce",
+  "category": "5. Ecommerce",
+  "hint": "developer.bigcommerce.com",
+  "what": "Get started building storefronts, apps, and integrations on BigCommerce with sandbox setup and first API call steps.",
+  "auth": [
+   "OAuth 2.0",
+   "JWT",
+   "Bearer token"
+  ],
+  "gating": "self-serve",
+  "api": {
+   "styles": [
+    "REST",
+    "GraphQL",
+    "webhooks"
+   ],
+   "endpoint_mentions": 30,
+   "breadth": "medium",
+   "mcp": "official",
+   "mcp_evidence": "https://docs.bigcommerce.com/developer/api-reference/mcp/storefront"
+  },
+  "docs_url": "https://docs.bigcommerce.com/developer/docs/overview/api-fundamentals/api-accounts",
+  "evidence": [
+   "https://docs.bigcommerce.com/developer/docs/overview/api-fundamentals/api-accounts",
+   "https://docs.bigcommerce.com/developer/api-reference/mcp/storefront"
+  ],
+  "verdict": "buildable",
+  "blocker": "",
+  "agreement": 1.0,
+  "confidence": 0.97,
+  "source": "http"
+ },
+ {
+  "n": 44,
+  "app": "Salesforce Commerce Cloud",
+  "category": "5. Ecommerce",
+  "hint": "developer.salesforce.com/docs/commerce",
+  "what": "Authorization for the B2C Commerce API resources is handled not through user permissions, but through client permissions. A client for the B2C Commerce API can take many forms: any",
+  "auth": [
+   "OAuth 2.0",
+   "API key",
+   "Bearer token"
+  ],
+  "gating": "unknown",
+  "api": {
+   "styles": [
+    "REST"
+   ],
+   "endpoint_mentions": 1,
+   "breadth": "small",
+   "mcp": "official",
+   "mcp_evidence": "https://developer.salesforce.com/docs/commerce/b2c-commerce/guide/mcp-dx-intro.html"
+  },
+  "docs_url": "https://developer.salesforce.com/docs/commerce/commerce-api/guide/authorization.html",
+  "evidence": [
+   "https://developer.salesforce.com/docs/commerce/commerce-api/guide/authorization.html",
+   "https://developer.salesforce.com/docs/commerce/b2c-commerce/guide/mcp-dx-intro.html"
+  ],
+  "verdict": "unclear",
+  "blocker": "auth documented, but no public self-serve path found",
+  "agreement": null,
+  "confidence": 0.85,
+  "source": "browser+search"
+ },
+ {
+  "n": 45,
+  "app": "Magento (Adobe Commerce)",
+  "category": "5. Ecommerce",
+  "hint": "developer.adobe.com/commerce",
+  "what": "Adobe for creativity brings capabilities across the creative cloud into a unified, creative connector. Access 50+ tools across Photoshop, Lightroom, Illustrator, Firefly, Premiere,",
+  "auth": [
+   "OAuth 2.0",
+   "Bearer token"
+  ],
+  "gating": "trial-then-paid",
+  "api": {
+   "styles": [
+    "REST",
+    "GraphQL"
+   ],
+   "endpoint_mentions": 35,
+   "breadth": "medium",
+   "mcp": "community",
+   "mcp_evidence": "https://github.com/magenable/magento-adobe-commerce-mcp-server"
+  },
+  "docs_url": "https://developer.adobe.com/commerce/webapi/get-started/authentication/",
+  "evidence": [
+   "https://developer.adobe.com/commerce/webapi/get-started/authentication/",
+   "https://github.com/magenable/magento-adobe-commerce-mcp-server"
+  ],
+  "verdict": "buildable",
+  "blocker": "",
+  "agreement": 1.0,
+  "confidence": 0.97,
+  "source": "http"
+ },
+ {
+  "n": 46,
+  "app": "Squarespace",
+  "category": "5. Ecommerce",
+  "hint": "developers.squarespace.com",
+  "what": "Build and publish apps on the Squarespace Developer Platform. Use Commerce APIs, webhooks, a custom code spec, and MCP support for Claude and ChatGPT.",
+  "auth": [
+   "OAuth 2.0",
+   "API key",
+   "Bearer token"
+  ],
+  "gating": "partner-or-contact-sales",
+  "api": {
+   "styles": [
+    "REST",
+    "webhooks"
+   ],
+   "endpoint_mentions": 22,
+   "breadth": "medium",
+   "mcp": "official",
+   "mcp_evidence": "https://developers.squarespace.com/mcp/overview"
+  },
+  "docs_url": "https://developers.squarespace.com/commerce-apis/authentication-and-permissions",
+  "evidence": [
+   "https://developers.squarespace.com/commerce-apis/authentication-and-permissions",
+   "https://developers.squarespace.com/mcp/overview"
+  ],
+  "verdict": "gated",
+  "blocker": "credentials need a paid plan, partnership or admin approval",
+  "agreement": 1.0,
+  "confidence": 0.97,
+  "source": "http"
+ },
+ {
+  "n": 47,
+  "app": "Ecwid",
+  "category": "5. Ecommerce",
+  "hint": "api-docs.ecwid.com",
+  "what": "External apps** work outside of the Ecwid Control Panel on an external website or in the background with no setup required. These applications need to handle the oAuth process them",
+  "auth": [
+   "OAuth 2.0",
+   "Bearer token"
+  ],
+  "gating": "unknown",
+  "api": {
+   "styles": [
+    "REST",
+    "webhooks"
+   ],
+   "endpoint_mentions": 1,
+   "breadth": "small",
+   "mcp": "none",
+   "mcp_evidence": ""
+  },
+  "docs_url": "https://docs.ecwid.com/get-started/make-your-first-api-request",
+  "evidence": [
+   "https://docs.ecwid.com/get-started/make-your-first-api-request",
+   "https://api-docs.ecwid.com/pricing"
+  ],
+  "verdict": "unclear",
+  "blocker": "auth documented, but no public self-serve path found",
+  "agreement": 1.0,
+  "confidence": 0.95,
+  "source": "http"
+ },
+ {
+  "n": 48,
+  "app": "Gumroad",
+  "category": "5. Ecommerce",
+  "hint": "gumroad.com/api",
+  "what": "Start selling what you know, see what sticks, and get paid. Simple and effective.",
+  "auth": [
+   "OAuth 2.0"
+  ],
+  "gating": "self-serve",
+  "api": {
+   "styles": [
+    "REST",
+    "GraphQL",
+    "webhooks"
+   ],
+   "endpoint_mentions": 6,
+   "breadth": "small",
+   "mcp": "official",
+   "mcp_evidence": "https://gumroad.com/mcp"
+  },
+  "docs_url": "https://apis.io/security/gumroad/gumroad-authentication/",
+  "evidence": [
+   "https://apis.io/security/gumroad/gumroad-authentication/",
+   "https://gumroad.com/pricing",
+   "https://gumroad.com/mcp"
+  ],
+  "verdict": "buildable",
+  "blocker": "",
+  "agreement": null,
+  "confidence": 0.97,
+  "source": "http"
+ },
+ {
+  "n": 49,
+  "app": "Amazon Selling Partner",
+  "category": "5. Ecommerce",
+  "hint": "developer-docs.amazon.com/sp-api",
+  "what": "Amazon API Services for Selling Partners and Shippers.",
+  "auth": [
+   "OAuth 2.0",
+   "API key",
+   "Bearer token"
+  ],
+  "gating": "self-serve",
+  "api": {
+   "styles": [
+    "REST",
+    "GraphQL"
+   ],
+   "endpoint_mentions": 5,
+   "breadth": "small",
+   "mcp": "none",
+   "mcp_evidence": ""
+  },
+  "docs_url": "https://developer-docs.amazon/sp-api/docs/connecting-to-the-selling-partner-api",
+  "evidence": [
+   "https://developer-docs.amazon/sp-api/docs/connecting-to-the-selling-partner-api",
+   "https://developer-docs.amazon.com/pricing"
+  ],
+  "verdict": "buildable",
+  "blocker": "",
+  "agreement": 0.0,
+  "confidence": 0.97,
+  "source": "http"
+ },
+ {
+  "n": 50,
+  "app": "fanbasis",
+  "category": "5. Ecommerce",
+  "hint": "fanbasis.com",
+  "what": "Fanbasis Gateway ... > **API Reference:** apidocs.fan --- ## Setup ```env FANBASIS_API_KEY=your-api-key FANBASIS_WEBHOOK_SECRET=whsec_your-secret FANBASIS_CREATOR_HANDLE=your-handl",
+  "auth": [
+   "API key",
+   "HMAC / signed request"
+  ],
+  "gating": "unknown",
+  "api": {
+   "styles": [
+    "REST",
+    "webhooks"
+   ],
+   "endpoint_mentions": 5,
+   "breadth": "small",
+   "mcp": "none",
+   "mcp_evidence": ""
+  },
+  "docs_url": "https://github.com/subtain-haider/laravel-payments/blob/main/docs/gateways/fanbasis.md",
+  "evidence": [
+   "https://github.com/subtain-haider/laravel-payments/blob/main/docs/gateways/fanbasis.md"
+  ],
+  "verdict": "unclear",
+  "blocker": "auth documented, but no public self-serve path found",
+  "agreement": null,
+  "confidence": 0.85,
+  "source": "http"
+ },
+ {
+  "n": 51,
+  "app": "DataForSEO",
+  "category": "6. Data, SEO and Scraping",
+  "hint": "docs.dataforseo.com",
+  "what": "Official DataForSEO API v3 docs: SERP, Keywords Data, Backlinks, DataForSEO Labs, On-Page and more. Endpoints, parameters and code samples in PHP, Python, C#.",
+  "auth": [
+   "API key",
+   "Basic auth"
+  ],
+  "gating": "self-serve",
+  "api": {
+   "styles": [
+    "REST",
+    "webhooks"
+   ],
+   "endpoint_mentions": 11,
+   "breadth": "small",
+   "mcp": "community",
+   "mcp_evidence": "https://github.com/dataforseo/mcp-server-typescript/"
+  },
+  "docs_url": "https://docs.dataforseo.com/v3/auth/",
+  "evidence": [
+   "https://docs.dataforseo.com/v3/auth/",
+   "https://github.com/dataforseo/mcp-server-typescript/"
+  ],
+  "verdict": "buildable",
+  "blocker": "",
+  "agreement": 0.0,
+  "confidence": 0.97,
+  "source": "http"
+ },
+ {
+  "n": 52,
+  "app": "SE Ranking",
+  "category": "6. Data, SEO and Scraping",
+  "hint": "seranking.com/api",
+  "what": "SEO software for agencies and in-house teams. Research keywords, track rankings, audit sites, and report on performance with data that holds up.",
+  "auth": [
+   "API key",
+   "OAuth 2.0",
+   "Bearer token"
+  ],
+  "gating": "partner-or-contact-sales",
+  "api": {
+   "styles": [
+    "REST"
+   ],
+   "endpoint_mentions": 46,
+   "breadth": "medium",
+   "mcp": "official",
+   "mcp_evidence": "https://seranking.com/api/integrations/mcp/"
+  },
+  "docs_url": "https://github.com/seranking/seo-skills/blob/main/skills/seo-api/references/auth-and-keys.md",
+  "evidence": [
+   "https://github.com/seranking/seo-skills/blob/main/skills/seo-api/references/auth-and-keys.md",
+   "https://seranking.com/pricing",
+   "https://seranking.com/api/integrations/mcp/"
+  ],
+  "verdict": "gated",
+  "blocker": "credentials need a paid plan, partnership or admin approval",
+  "agreement": 0.0,
+  "confidence": 0.97,
+  "source": "http"
+ },
+ {
+  "n": 53,
+  "app": "Ahrefs",
+  "category": "6. Data, SEO and Scraping",
+  "hint": "ahrefs.com/api",
+  "what": "We help marketers drive visibility across AI search, SEO, content, and social \u2013 with the largest AI and search databases online.",
+  "auth": [
+   "API key",
+   "OAuth 2.0",
+   "Bearer token"
+  ],
+  "gating": "partner-or-contact-sales",
+  "api": {
+   "styles": [
+    "REST"
+   ],
+   "endpoint_mentions": 9,
+   "breadth": "small",
+   "mcp": "official",
+   "mcp_evidence": "https://docs.ahrefs.com/en/mcp"
+  },
+  "docs_url": "https://docs.ahrefs.com/",
+  "evidence": [
+   "https://docs.ahrefs.com/",
+   "https://ahrefs.com/pricing",
+   "https://docs.ahrefs.com/en/mcp"
+  ],
+  "verdict": "gated",
+  "blocker": "credentials need a paid plan, partnership or admin approval",
+  "agreement": 0.0,
+  "confidence": 0.97,
+  "source": "http"
+ },
+ {
+  "n": 54,
+  "app": "MrScraper",
+  "category": "6. Data, SEO and Scraping",
+  "hint": "docs.mrscraper.com",
+  "what": "Your all-in-one guide to understanding, configuring, and using the MrScraper platform, from your first scrape to AI agents, integrations, and APIs.",
+  "auth": [
+   "API key",
+   "Bearer token"
+  ],
+  "gating": "unknown",
+  "api": {
+   "styles": [
+    "REST"
+   ],
+   "endpoint_mentions": 16,
+   "breadth": "small",
+   "mcp": "official",
+   "mcp_evidence": "https://docs.mrscraper.com/docs/getting-started/mcp-server"
+  },
+  "docs_url": "https://docs.mrscraper.com/docs/api/authentication",
+  "evidence": [
+   "https://docs.mrscraper.com/docs/api/authentication",
+   "https://docs.mrscraper.com/docs/getting-started/mcp-server"
+  ],
+  "verdict": "unclear",
+  "blocker": "auth documented, but no public self-serve path found",
+  "agreement": 1.0,
+  "confidence": 0.95,
+  "source": "http"
+ },
+ {
+  "n": 55,
+  "app": "Apify",
+  "category": "6. Data, SEO and Scraping",
+  "hint": "docs.apify.com",
+  "what": "Documentation for the Apify platform: build, run, and share Actors (web scraping and automation tools), with API reference, SDKs, and Academy courses.",
+  "auth": [
+   "API key",
+   "Bearer token",
+   "OAuth 2.0"
+  ],
+  "gating": "self-serve",
+  "api": {
+   "styles": [
+    "REST",
+    "webhooks"
+   ],
+   "endpoint_mentions": 10,
+   "breadth": "small",
+   "mcp": "official",
+   "mcp_evidence": "https://mcp.apify.com/"
+  },
+  "docs_url": "https://docs.apify.com/api/v2",
+  "evidence": [
+   "https://docs.apify.com/api/v2",
+   "https://mcp.apify.com/"
+  ],
+  "verdict": "buildable",
+  "blocker": "",
+  "agreement": 1.0,
+  "confidence": 0.97,
+  "source": "http"
+ },
+ {
+  "n": 56,
+  "app": "Firecrawl",
+  "category": "6. Data, SEO and Scraping",
+  "hint": "firecrawl.dev",
+  "what": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+  "auth": [
+   "API key",
+   "OAuth 2.0",
+   "Bearer token"
+  ],
+  "gating": "trial-then-paid",
+  "api": {
+   "styles": [
+    "REST",
+    "webhooks"
+   ],
+   "endpoint_mentions": 46,
+   "breadth": "medium",
+   "mcp": "official",
+   "mcp_evidence": "https://docs.firecrawl.dev/mcp-server"
+  },
+  "docs_url": "https://docs.firecrawl.dev/authentication",
+  "evidence": [
+   "https://docs.firecrawl.dev/authentication",
+   "https://firecrawl.dev/pricing",
+   "https://docs.firecrawl.dev/mcp-server"
+  ],
+  "verdict": "buildable",
+  "blocker": "",
+  "agreement": 1.0,
+  "confidence": 0.97,
+  "source": "http"
+ },
+ {
+  "n": 57,
+  "app": "Bright Data",
+  "category": "6. Data, SEO and Scraping",
+  "hint": "brightdata.com",
+  "what": "World\u2019s #1 web data infrastructure for humans and AI agents to search, crawl, extract and act across the public web. Trusted by 50,000+ organizations.",
+  "auth": [
+   "API key",
+   "Bearer token"
+  ],
+  "gating": "trial-then-paid",
+  "api": {
+   "styles": [
+    "REST",
+    "webhooks"
+   ],
+   "endpoint_mentions": 7,
+   "breadth": "small",
+   "mcp": "official",
+   "mcp_evidence": "https://docs.brightdata.com/products/mcp-server/overview"
+  },
+  "docs_url": "https://docs.brightdata.com/api-reference/authentication",
+  "evidence": [
+   "https://docs.brightdata.com/api-reference/authentication",
+   "https://brightdata.com/pricing",
+   "https://docs.brightdata.com/products/mcp-server/overview"
+  ],
+  "verdict": "buildable",
+  "blocker": "",
+  "agreement": 1.0,
+  "confidence": 0.97,
+  "source": "http"
+ },
+ {
+  "n": 58,
+  "app": "Sherlock",
+  "category": "6. Data, SEO and Scraping",
+  "hint": "github.com/sherlock-project/sherlock",
+  "what": "Join the world's most widely adopted, AI-powered developer platform where millions of developers, businesses, and the largest open source community build software that advances hum",
+  "auth": [
+   "OAuth 2.0",
+   "Bearer token"
+  ],
+  "gating": "trial-then-paid",
+  "api": {
+   "styles": [
+    "REST",
+    "webhooks"
+   ],
+   "endpoint_mentions": 3,
+   "breadth": "small",
+   "mcp": "official",
+   "mcp_evidence": "https://docs.sherlocklabs.dev/explore/mcp"
+  },
+  "docs_url": "https://docs.sherlocklabs.dev/explore/mcp",
+  "evidence": [
+   "https://docs.sherlocklabs.dev/explore/mcp",
+   "https://github.com/pricing",
+   "https://docs.sherlocklabs.dev/explore/mcp"
+  ],
+  "verdict": "buildable",
+  "blocker": "",
+  "agreement": 0.0,
+  "confidence": 0.97,
+  "source": "http"
+ },
+ {
+  "n": 59,
+  "app": "waterfall.io (contact/company intel)",
+  "category": "6. Data, SEO and Scraping",
+  "hint": "waterfall.io (contact/company intel)",
+  "what": "Waterfall.io is the Waterfall\u00ae enrichment API: 30+ B2B data vendors behind one schema, so you maximize contact, email and mobile coverage and optimize cost.",
+  "auth": [
+   "API key"
+  ],
+  "gating": "unknown",
+  "api": {
+   "styles": [
+    "REST",
+    "webhooks"
+   ],
+   "endpoint_mentions": 9,
+   "breadth": "small",
+   "mcp": "official",
+   "mcp_evidence": "https://docs.waterfall.io/v1/mcp-connect"
+  },
+  "docs_url": "https://docs.waterfall.io/v1/authentication",
+  "evidence": [
+   "https://docs.waterfall.io/v1/authentication",
+   "https://waterfall.io/pricing",
+   "https://docs.waterfall.io/v1/mcp-connect"
+  ],
+  "verdict": "unclear",
+  "blocker": "auth documented, but no public self-serve path found",
+  "agreement": 1.0,
+  "confidence": 0.95,
+  "source": "http"
+ },
+ {
+  "n": 60,
+  "app": "Clay",
+  "category": "6. Data, SEO and Scraping",
+  "hint": "clay.com",
+  "what": "Infrastructure to get any data, run agentic workflows, and launch GTM plays.",
+  "auth": [
+   "API key"
+  ],
+  "gating": "self-serve",
+  "api": {
+   "styles": [
+    "REST",
+    "webhooks"
+   ],
+   "endpoint_mentions": 23,
+   "breadth": "medium",
+   "mcp": "official",
+   "mcp_evidence": "https://university.clay.com/docs/connect-to-clay-mcp"
+  },
+  "docs_url": "https://developers.clay.com/public-api/authentication",
+  "evidence": [
+   "https://developers.clay.com/public-api/authentication",
+   "https://clay.com/pricing",
+   "https://university.clay.com/docs/connect-to-clay-mcp"
+  ],
+  "verdict": "buildable",
+  "blocker": "",
+  "agreement": 1.0,
+  "confidence": 0.97,
+  "source": "http"
+ },
+ {
+  "n": 61,
+  "app": "GitHub",
+  "category": "7. Developer, Infra and Data platforms",
+  "hint": "docs.github.com/rest",
+  "what": "Get started, troubleshoot, and make the most of GitHub. Documentation for new users, developers, administrators, and all of GitHub's products.",
+  "auth": [
+   "Personal access token",
+   "SAML / SSO",
+   "OAuth 2.0"
+  ],
+  "gating": "unknown",
+  "api": {
+   "styles": [
+    "REST",
+    "GraphQL",
+    "webhooks"
+   ],
+   "endpoint_mentions": 0,
+   "breadth": "small",
+   "mcp": "official",
+   "mcp_evidence": "https://docs.github.com/en/copilot/how-tos/copilot-in-your-ide/customize-copilot/extend-copilot-with-tools-and-context/set-up-the-github-mcp-server"
+  },
+  "docs_url": "https://docs.github.com/en/rest/authentication/authenticating-to-the-rest-api",
+  "evidence": [
+   "https://docs.github.com/en/rest/authentication/authenticating-to-the-rest-api",
+   "https://docs.github.com/en/copilot/how-tos/copilot-in-your-ide/customize-copilot/extend-copilot-with-tools-and-context/set-up-the-github-mcp-server"
+  ],
+  "verdict": "unclear",
+  "blocker": "auth documented, but no public self-serve path found",
+  "agreement": 1.0,
+  "confidence": 0.95,
+  "source": "http"
+ },
+ {
+  "n": 62,
+  "app": "Vercel",
+  "category": "7. Developer, Infra and Data platforms",
+  "hint": "vercel.com/docs/rest-api",
+  "what": "The autonomous stack for every app and agent.",
+  "auth": [
+   "Bearer token",
+   "OAuth 2.0"
+  ],
+  "gating": "trial-then-paid",
+  "api": {
+   "styles": [
+    "REST",
+    "webhooks"
+   ],
+   "endpoint_mentions": 18,
+   "breadth": "small",
+   "mcp": "official",
+   "mcp_evidence": "https://vercel.com/docs/agent-resources/vercel-mcp"
+  },
+  "docs_url": "https://vercel.com/docs/rest-api/authentication/create-an-auth-token",
+  "evidence": [
+   "https://vercel.com/docs/rest-api/authentication/create-an-auth-token",
+   "https://vercel.com/pricing",
+   "https://vercel.com/docs/agent-resources/vercel-mcp"
+  ],
+  "verdict": "buildable",
+  "blocker": "",
+  "agreement": 1.0,
+  "confidence": 0.97,
+  "source": "http"
+ },
+ {
+  "n": 63,
+  "app": "Netlify",
+  "category": "7. Developer, Infra and Data platforms",
+  "hint": "docs.netlify.com/api",
+  "what": "Build & deploy faster with any modern frontend stack or AI agent.",
+  "auth": [
+   "OAuth 2.0",
+   "Personal access token",
+   "Bearer token"
+  ],
+  "gating": "partner-or-contact-sales",
+  "api": {
+   "styles": [
+    "REST",
+    "webhooks"
+   ],
+   "endpoint_mentions": 118,
+   "breadth": "medium",
+   "mcp": "community",
+   "mcp_evidence": "https://github.com/netlify/netlify-mcp/"
+  },
+  "docs_url": "https://developers.netlify.com/guides/generating-personal-access-tokens-with-netlify-oauth/",
+  "evidence": [
+   "https://developers.netlify.com/guides/generating-personal-access-tokens-with-netlify-oauth/",
+   "https://docs.netlify.com/pricing",
+   "https://github.com/netlify/netlify-mcp/"
+  ],
+  "verdict": "gated",
+  "blocker": "credentials need a paid plan, partnership or admin approval",
+  "agreement": 1.0,
+  "confidence": 0.97,
+  "source": "http"
+ },
+ {
+  "n": 64,
+  "app": "Cloudflare",
+  "category": "7. Developer, Infra and Data platforms",
+  "hint": "developers.cloudflare.com/api",
+  "what": "Connect, protect, and build everywhere.",
+  "auth": [
+   "API key",
+   "OAuth 2.0",
+   "Bearer token"
+  ],
+  "gating": "partner-or-contact-sales",
+  "api": {
+   "styles": [
+    "REST",
+    "GraphQL",
+    "webhooks"
+   ],
+   "endpoint_mentions": 22,
+   "breadth": "medium",
+   "mcp": "official",
+   "mcp_evidence": "https://developers.cloudflare.com/agents/model-context-protocol/cloudflare/servers-for-cloudflare/"
+  },
+  "docs_url": "https://developers.cloudflare.com/fundamentals/api/get-started/",
+  "evidence": [
+   "https://developers.cloudflare.com/fundamentals/api/get-started/",
+   "https://developers.cloudflare.com/agents/model-context-protocol/cloudflare/servers-for-cloudflare/"
+  ],
+  "verdict": "gated",
+  "blocker": "credentials need a paid plan, partnership or admin approval",
+  "agreement": 1.0,
+  "confidence": 0.97,
+  "source": "http"
+ },
+ {
+  "n": 65,
+  "app": "Supabase",
+  "category": "7. Developer, Infra and Data platforms",
+  "hint": "supabase.com/docs",
+  "what": "Build production-grade applications with a Postgres database, Authentication, instant APIs, Realtime, Functions, Storage and Vector embeddings. Start for free.",
+  "auth": [
+   "API key",
+   "JWT",
+   "OAuth 2.0"
+  ],
+  "gating": "trial-then-paid",
+  "api": {
+   "styles": [
+    "REST",
+    "GraphQL",
+    "webhooks"
+   ],
+   "endpoint_mentions": 2,
+   "breadth": "small",
+   "mcp": "official",
+   "mcp_evidence": "https://supabase.com/docs/guides/ai-tools/mcp"
+  },
+  "docs_url": "https://supabase.com/docs/guides/auth",
+  "evidence": [
+   "https://supabase.com/docs/guides/auth",
+   "https://supabase.com/pricing",
+   "https://supabase.com/docs/guides/ai-tools/mcp"
+  ],
+  "verdict": "buildable",
+  "blocker": "",
+  "agreement": 0.0,
+  "confidence": 0.97,
+  "source": "http"
+ },
+ {
+  "n": 66,
+  "app": "Neo4j",
+  "category": "7. Developer, Infra and Data platforms",
+  "hint": "neo4j.com/docs/api",
+  "what": "Connect data as it's stored with Neo4j. Perform powerful, complex queries at scale and speed with our graph data platform.",
+  "auth": [
+   "Bearer token",
+   "Basic auth",
+   "SAML / SSO"
+  ],
+  "gating": "trial-then-paid",
+  "api": {
+   "styles": [
+    "REST",
+    "GraphQL"
+   ],
+   "endpoint_mentions": 0,
+   "breadth": "small",
+   "mcp": "official",
+   "mcp_evidence": "https://neo4j.com/docs/mcp/current/"
+  },
+  "docs_url": "https://neo4j.com/docs/query-api/current/authentication-authorization/",
+  "evidence": [
+   "https://neo4j.com/docs/query-api/current/authentication-authorization/",
+   "https://neo4j.com/pricing",
+   "https://neo4j.com/docs/mcp/current/"
+  ],
+  "verdict": "buildable",
+  "blocker": "",
+  "agreement": 1.0,
+  "confidence": 0.97,
+  "source": "http"
+ },
+ {
+  "n": 67,
+  "app": "Snowflake",
+  "category": "7. Developer, Infra and Data platforms",
+  "hint": "docs.snowflake.com",
+  "what": "Authenticating Snowflake REST APIs with Snowflake \u00b6 This topic describes how to authenticate to the server when using the Snowflake REST APIs. When you send a request, the request ",
+  "auth": [
+   "JWT",
+   "OAuth 2.0",
+   "Bearer token"
+  ],
+  "gating": "self-serve",
+  "api": {
+   "styles": [
+    "REST"
+   ],
+   "endpoint_mentions": 10,
+   "breadth": "small",
+   "mcp": "official",
+   "mcp_evidence": "https://docs.snowflake.com/en/user-guide/snowflake-cortex/cortex-agents-mcp"
+  },
+  "docs_url": "https://docs.snowflake.com/en/developer-guide/snowflake-rest-api/authentication",
+  "evidence": [
+   "https://docs.snowflake.com/en/developer-guide/snowflake-rest-api/authentication",
+   "https://docs.snowflake.com/en/user-guide/snowflake-cortex/cortex-agents-mcp"
+  ],
+  "verdict": "buildable",
+  "blocker": "",
+  "agreement": 0.0,
+  "confidence": 0.97,
+  "source": "http"
+ },
+ {
+  "n": 68,
+  "app": "MongoDB Atlas",
+  "category": "7. Developer, Infra and Data platforms",
+  "hint": "mongodb.com/docs/atlas/api",
+  "what": "MongoDB is the intelligent data platform for the AI era. Get your ideas to market faster with flexible, real-time data that scales across any cloud.",
+  "auth": [
+   "API key",
+   "OAuth 2.0",
+   "Bearer token"
+  ],
+  "gating": "self-serve",
+  "api": {
+   "styles": [
+    "REST",
+    "GraphQL"
+   ],
+   "endpoint_mentions": 4,
+   "breadth": "small",
+   "mcp": "official",
+   "mcp_evidence": "https://www.mongodb.com/products/tools/mcp-server"
+  },
+  "docs_url": "https://www.mongodb.com/docs/atlas/api/api-authentication/",
+  "evidence": [
+   "https://www.mongodb.com/docs/atlas/api/api-authentication/",
+   "https://mongodb.com/pricing",
+   "https://www.mongodb.com/products/tools/mcp-server"
+  ],
+  "verdict": "buildable",
+  "blocker": "",
+  "agreement": 1.0,
+  "confidence": 0.97,
+  "source": "http"
+ },
+ {
+  "n": 69,
+  "app": "Datadog",
+  "category": "7. Developer, Infra and Data platforms",
+  "hint": "docs.datadoghq.com/api",
+  "what": "Datadog, the leading service for cloud-scale monitoring.",
+  "auth": [
+   "API key",
+   "SAML / SSO",
+   "OAuth 2.0"
+  ],
+  "gating": "self-serve",
+  "api": {
+   "styles": [
+    "REST",
+    "webhooks"
+   ],
+   "endpoint_mentions": 37,
+   "breadth": "medium",
+   "mcp": "official",
+   "mcp_evidence": "https://docs.datadoghq.com/mcp_server/"
+  },
+  "docs_url": "https://docs.datadoghq.com/api/latest/authentication",
+  "evidence": [
+   "https://docs.datadoghq.com/api/latest/authentication",
+   "https://docs.datadoghq.com/mcp_server/"
+  ],
+  "verdict": "buildable",
+  "blocker": "",
+  "agreement": 1.0,
+  "confidence": 0.97,
+  "source": "http"
+ },
+ {
+  "n": 70,
+  "app": "Sentry",
+  "category": "7. Developer, Infra and Data platforms",
+  "hint": "docs.sentry.io/api",
+  "what": "Self-hosted and cloud-based application performance monitoring & error tracking that helps software teams see clearer, solve quicker, and learn continuously.",
+  "auth": [
+   "OAuth 2.0",
+   "Bearer token",
+   "API key"
+  ],
+  "gating": "trial-then-paid",
+  "api": {
+   "styles": [
+    "REST"
+   ],
+   "endpoint_mentions": 1,
+   "breadth": "small",
+   "mcp": "official",
+   "mcp_evidence": "https://mcp.sentry.dev/"
+  },
+  "docs_url": "https://docs.sentry.io/api/auth/",
+  "evidence": [
+   "https://docs.sentry.io/api/auth/",
+   "https://docs.sentry.io/pricing",
+   "https://mcp.sentry.dev/"
+  ],
+  "verdict": "buildable",
+  "blocker": "",
+  "agreement": null,
+  "confidence": 0.97,
+  "source": "http"
+ },
+ {
+  "n": 71,
+  "app": "Notion",
+  "category": "8. Productivity and Project Management",
+  "hint": "developers.notion.com",
+  "what": "Create a page in your Notion workspace with a personal access token and a single API request.",
+  "auth": [
+   "OAuth 2.0",
+   "Bearer token",
+   "API key"
+  ],
+  "gating": "self-serve",
+  "api": {
+   "styles": [
+    "REST",
+    "webhooks"
+   ],
+   "endpoint_mentions": 30,
+   "breadth": "medium",
+   "mcp": "official",
+   "mcp_evidence": "https://developers.notion.com/guides/mcp/get-started-with-mcp"
+  },
+  "docs_url": "https://developers.notion.com/reference/authentication",
+  "evidence": [
+   "https://developers.notion.com/reference/authentication",
+   "https://developers.notion.com/guides/mcp/get-started-with-mcp"
+  ],
+  "verdict": "buildable",
+  "blocker": "",
+  "agreement": 0.0,
+  "confidence": 0.97,
+  "source": "http"
+ },
+ {
+  "n": 72,
+  "app": "Airtable",
+  "category": "8. Productivity and Project Management",
+  "hint": "airtable.com/developers",
+  "what": "500,000+ brands use Airtable to enable real-time collaboration, automate repetitive tasks & manual work, and streamline business processes in minutes. Join them.",
+  "auth": [
+   "Bearer token"
+  ],
+  "gating": "trial-then-paid",
+  "api": {
+   "styles": [
+    "REST"
+   ],
+   "endpoint_mentions": 6,
+   "breadth": "small",
+   "mcp": "official",
+   "mcp_evidence": "https://airtable.com/developers/agents/mcp/getting-started"
+  },
+  "docs_url": "https://airtable.com/developers/web/api/authentication.md",
+  "evidence": [
+   "https://airtable.com/developers/web/api/authentication.md",
+   "https://airtable.com/pricing",
+   "https://airtable.com/developers/agents/mcp/getting-started"
+  ],
+  "verdict": "buildable",
+  "blocker": "",
+  "agreement": null,
+  "confidence": 0.97,
+  "source": "browser+search"
+ },
+ {
+  "n": 73,
+  "app": "Linear",
+  "category": "8. Productivity and Project Management",
+  "hint": "developers.linear.app",
+  "what": "Learn about building apps and integrations for Linear using the GraphQL API and TypeScript SDK.",
+  "auth": [
+   "OAuth 2.0",
+   "API key",
+   "Bearer token"
+  ],
+  "gating": "partner-or-contact-sales",
+  "api": {
+   "styles": [
+    "REST",
+    "GraphQL",
+    "webhooks"
+   ],
+   "endpoint_mentions": 0,
+   "breadth": "small",
+   "mcp": "none",
+   "mcp_evidence": ""
+  },
+  "docs_url": "https://linear.app/developers/oauth-2-0-authentication",
+  "evidence": [
+   "https://linear.app/developers/oauth-2-0-authentication",
+   "https://developers.linear.app/pricing"
+  ],
+  "verdict": "gated",
+  "blocker": "credentials need a paid plan, partnership or admin approval",
+  "agreement": 1.0,
+  "confidence": 0.97,
+  "source": "http"
+ },
+ {
+  "n": 74,
+  "app": "Jira",
+  "category": "8. Productivity and Project Management",
+  "hint": "developer.atlassian.com",
+  "what": "Basic auth for REST APIs This page shows you how REST clients can authenticate themselves using basic authentication with an Atlassian account email address and API token. Authenti",
+  "auth": [
+   "OAuth 2.0",
+   "API key",
+   "Basic auth"
+  ],
+  "gating": "unknown",
+  "api": {
+   "styles": [
+    "REST"
+   ],
+   "endpoint_mentions": 3,
+   "breadth": "small",
+   "mcp": "none",
+   "mcp_evidence": ""
+  },
+  "docs_url": "https://developer.atlassian.com/cloud/jira/platform/basic-auth-for-rest-apis/",
+  "evidence": [
+   "https://developer.atlassian.com/cloud/jira/platform/basic-auth-for-rest-apis/"
+  ],
+  "verdict": "unclear",
+  "blocker": "auth documented, but no public self-serve path found",
+  "agreement": 0.0,
+  "confidence": 0.85,
+  "source": "http"
+ },
+ {
+  "n": 75,
+  "app": "Asana",
+  "category": "8. Productivity and Project Management",
+  "hint": "developers.asana.com",
+  "what": "Authentication Asana\u2019s API has several options for authenticating. The purpose of your app, who uses it, and its features will dictate the method of auth that\u2019s best for your app. ",
+  "auth": [
+   "OAuth 2.0",
+   "Personal access token",
+   "Bearer token"
+  ],
+  "gating": "self-serve",
+  "api": {
+   "styles": [
+    "REST",
+    "webhooks"
+   ],
+   "endpoint_mentions": 1,
+   "breadth": "small",
+   "mcp": "official",
+   "mcp_evidence": "https://developers.asana.com/docs/using-asanas-mcp-server"
+  },
+  "docs_url": "https://developers.asana.com/docs/authentication",
+  "evidence": [
+   "https://developers.asana.com/docs/authentication",
+   "https://developers.asana.com/docs/using-asanas-mcp-server"
+  ],
+  "verdict": "buildable",
+  "blocker": "",
+  "agreement": 1.0,
+  "confidence": 0.97,
+  "source": "http"
+ },
+ {
+  "n": 76,
+  "app": "developer.monday.com",
+  "category": "8. Productivity and Project Management",
+  "hint": "developer.monday.com",
+  "what": "Authentication Learn about monday platform API token permissions, how to access tokens, and how to authenticate requests The monday.com platform API utilizes personal V2 API tokens",
+  "auth": [
+   "API key",
+   "OAuth 2.0",
+   "Personal access token"
+  ],
+  "gating": "self-serve",
+  "api": {
+   "styles": [
+    "REST",
+    "GraphQL",
+    "webhooks"
+   ],
+   "endpoint_mentions": 0,
+   "breadth": "small",
+   "mcp": "official",
+   "mcp_evidence": "https://developer.monday.com/api-reference/docs/mondaycom-mcp"
+  },
+  "docs_url": "https://developer.monday.com/api-reference/docs/authentication",
+  "evidence": [
+   "https://developer.monday.com/api-reference/docs/authentication",
+   "https://developer.monday.com/pricing",
+   "https://developer.monday.com/api-reference/docs/mondaycom-mcp"
+  ],
+  "verdict": "buildable",
+  "blocker": "",
+  "agreement": 1.0,
+  "confidence": 0.97,
+  "source": "http"
+ },
+ {
+  "n": 77,
+  "app": "ClickUp",
+  "category": "8. Productivity and Project Management",
+  "hint": "clickup.com/api",
+  "what": "Our mission is to make the world more productive. To do this, we built the everything app for work - Tasks, Docs, Goals, and Chat.",
+  "auth": [
+   "OAuth 2.0",
+   "API key",
+   "Personal access token"
+  ],
+  "gating": "trial-then-paid",
+  "api": {
+   "styles": [
+    "REST",
+    "webhooks"
+   ],
+   "endpoint_mentions": 3,
+   "breadth": "small",
+   "mcp": "official",
+   "mcp_evidence": "https://developer.clickup.com/docs/connect-an-ai-assistant-to-clickups-mcp-server"
+  },
+  "docs_url": "https://developer.clickup.com/docs/authentication",
+  "evidence": [
+   "https://developer.clickup.com/docs/authentication",
+   "https://clickup.com/pricing",
+   "https://developer.clickup.com/docs/connect-an-ai-assistant-to-clickups-mcp-server"
+  ],
+  "verdict": "buildable",
+  "blocker": "",
+  "agreement": 0.0,
+  "confidence": 0.97,
+  "source": "http"
+ },
+ {
+  "n": 78,
+  "app": "Coda",
+  "category": "8. Productivity and Project Management",
+  "hint": "coda.io/developers",
+  "what": "Coda is an all-in-one platform that blends the flexibility of docs, structure of spreadsheets, power of applications, and intelligence of AI.",
+  "auth": [
+   "API key",
+   "Bearer token",
+   "OAuth 2.0"
+  ],
+  "gating": "self-serve",
+  "api": {
+   "styles": [
+    "REST",
+    "GraphQL",
+    "webhooks"
+   ],
+   "endpoint_mentions": 169,
+   "breadth": "large",
+   "mcp": "official",
+   "mcp_evidence": "https://help.coda.io/hc/en-us/articles/44722756780173-Using-the-Coda-MCP"
+  },
+  "docs_url": "https://apis.io/security/coda/coda-authentication/",
+  "evidence": [
+   "https://apis.io/security/coda/coda-authentication/",
+   "https://help.coda.io/hc/en-us/articles/44722756780173-Using-the-Coda-MCP"
+  ],
+  "verdict": "buildable",
+  "blocker": "",
+  "agreement": 0.0,
+  "confidence": 0.97,
+  "source": "http"
+ },
+ {
+  "n": 79,
+  "app": "Smartsheet",
+  "category": "8. Productivity and Project Management",
+  "hint": "smartsheet.com/developers",
+  "what": "Smartsheet is the Execution Hub where people and AI get work done together, with the governance and visibility enterprises need.",
+  "auth": [
+   "OAuth 2.0",
+   "API key",
+   "Bearer token"
+  ],
+  "gating": "self-serve",
+  "api": {
+   "styles": [
+    "REST",
+    "webhooks"
+   ],
+   "endpoint_mentions": 14,
+   "breadth": "small",
+   "mcp": "official",
+   "mcp_evidence": "https://help.smartsheet.com/articles/2483670-smartsheet-mcp-server"
+  },
+  "docs_url": "https://developers.smartsheet.com/api/smartsheet/guides/basics/authentication",
+  "evidence": [
+   "https://developers.smartsheet.com/api/smartsheet/guides/basics/authentication",
+   "https://smartsheet.com/pricing",
+   "https://help.smartsheet.com/articles/2483670-smartsheet-mcp-server"
+  ],
+  "verdict": "buildable",
+  "blocker": "",
+  "agreement": 0.0,
+  "confidence": 0.97,
+  "source": "http"
+ },
+ {
+  "n": 80,
+  "app": "Harvest",
+  "category": "8. Productivity and Project Management",
+  "hint": "harvestapp.com (help.getharvest.com/api-v2)",
+  "what": "Time tracking and management software with powerful easy reporting and streamlined online invoicing. Loved by 73,000 businesses. Get started for free.",
+  "auth": [
+   "OAuth 2.0",
+   "Personal access token",
+   "Bearer token"
+  ],
+  "gating": "unknown",
+  "api": {
+   "styles": [
+    "REST"
+   ],
+   "endpoint_mentions": 21,
+   "breadth": "medium",
+   "mcp": "community",
+   "mcp_evidence": "https://github.com/taiste/harvest-mcp-server"
+  },
+  "docs_url": "https://help.getharvest.com/api-v2/authentication-api/authentication/authentication/",
+  "evidence": [
+   "https://help.getharvest.com/api-v2/authentication-api/authentication/authentication/",
+   "https://github.com/taiste/harvest-mcp-server"
+  ],
+  "verdict": "unclear",
+  "blocker": "auth documented, but no public self-serve path found",
+  "agreement": 0.0,
+  "confidence": 0.85,
+  "source": "http"
+ },
+ {
+  "n": 81,
+  "app": "Stripe",
+  "category": "9. Finance and Fintech",
+  "hint": "stripe.com/docs/api",
+  "what": "Stripe is a financial services platform that helps all types of businesses accept payments, build flexible billing models, and manage money movement.",
+  "auth": [
+   "API key",
+   "OAuth 2.0",
+   "Basic auth"
+  ],
+  "gating": "trial-then-paid",
+  "api": {
+   "styles": [
+    "REST",
+    "webhooks"
+   ],
+   "endpoint_mentions": 4,
+   "breadth": "small",
+   "mcp": "official",
+   "mcp_evidence": "https://docs.stripe.com/mcp"
+  },
+  "docs_url": "https://docs.stripe.com/api/authentication",
+  "evidence": [
+   "https://docs.stripe.com/api/authentication",
+   "https://stripe.com/pricing",
+   "https://docs.stripe.com/mcp"
+  ],
+  "verdict": "buildable",
+  "blocker": "",
+  "agreement": 0.0,
+  "confidence": 0.97,
+  "source": "http"
+ },
+ {
+  "n": 82,
+  "app": "Plaid",
+  "category": "9. Finance and Fintech",
+  "hint": "plaid.com/docs",
+  "what": "Plaid helps all companies build fintech solutions by making it easy, safe and reliable for people to connect their financial data to apps and services.",
+  "auth": [
+   "OAuth 2.0",
+   "API key"
+  ],
+  "gating": "partner-or-contact-sales",
+  "api": {
+   "styles": [
+    "REST",
+    "webhooks"
+   ],
+   "endpoint_mentions": 3,
+   "breadth": "small",
+   "mcp": "official",
+   "mcp_evidence": "https://plaid.com/docs/resources/mcp/"
+  },
+  "docs_url": "https://plaid.com/docs/api/products/auth/",
+  "evidence": [
+   "https://plaid.com/docs/api/products/auth/",
+   "https://plaid.com/pricing",
+   "https://plaid.com/docs/resources/mcp/"
+  ],
+  "verdict": "gated",
+  "blocker": "credentials need a paid plan, partnership or admin approval",
+  "agreement": 0.0,
+  "confidence": 0.97,
+  "source": "http"
+ },
+ {
+  "n": 83,
+  "app": "Binance",
+  "category": "9. Finance and Fintech",
+  "hint": "binance-docs.github.io",
+  "what": "Please use whichever works best for your setup: ... - https://api1.binance.com - https://api2.binance.com ... - We support HMAC, RSA, and Ed25519 keys. For more information, please",
+  "auth": [],
+  "gating": "unknown",
+  "api": {
+   "styles": [
+    "REST"
+   ],
+   "endpoint_mentions": 2,
+   "breadth": "small",
+   "mcp": "official",
+   "mcp_evidence": "https://developers.binance.com/en/docs/agent-native/mcp-server"
+  },
+  "docs_url": "https://developers.binance.com/en/docs/products/spot/rest-api",
+  "evidence": [
+   "https://developers.binance.com/en/docs/products/spot/rest-api",
+   "https://developers.binance.com/en/docs/agent-native/mcp-server"
+  ],
+  "verdict": "unclear",
+  "blocker": "auth documented, but no public self-serve path found",
+  "agreement": null,
+  "confidence": 0.65,
+  "source": "browser+search"
+ },
+ {
+  "n": 84,
+  "app": "Paygent Connect",
+  "category": "9. Finance and Fintech",
+  "hint": "",
+  "what": "The wire protocol > The HTTP contract underneath the SDK The SDK exposes money tasks through `run()` and structured records through `forUser(id).data`. Read this page when porting ",
+  "auth": [
+   "API key",
+   "OAuth 2.0"
+  ],
+  "gating": "trial-then-paid",
+  "api": {
+   "styles": [
+    "REST"
+   ],
+   "endpoint_mentions": 24,
+   "breadth": "medium",
+   "mcp": "none",
+   "mcp_evidence": ""
+  },
+  "docs_url": "https://paymanai.mintlify.app/api-reference/connect/read-your-own-registration-with-your-app-key",
+  "evidence": [
+   "https://paymanai.mintlify.app/api-reference/connect/read-your-own-registration-with-your-app-key"
+  ],
+  "verdict": "buildable",
+  "blocker": "",
+  "agreement": 0.0,
+  "confidence": 0.97,
+  "source": "http"
+ },
+ {
+  "n": 85,
+  "app": "iPayX",
+  "category": "9. Finance and Fintech",
+  "hint": "ipayx.ai/docs",
+  "what": "FINTRAC-registered (MSB C10001283) FX forensic audit layer. One-click audit of bank or card-network rates vs live mid-market across 300+ currencies.",
+  "auth": [],
+  "gating": "unknown",
+  "api": {
+   "styles": [
+    "REST",
+    "webhooks"
+   ],
+   "endpoint_mentions": 11,
+   "breadth": "small",
+   "mcp": "official",
+   "mcp_evidence": "https://www.ipayx.ai/mcp"
+  },
+  "docs_url": "https://www.ipayx.ai/docs/api",
+  "evidence": [
+   "https://www.ipayx.ai/docs/api",
+   "https://www.ipayx.ai/mcp"
+  ],
+  "verdict": "unclear",
+  "blocker": "auth documented, but no public self-serve path found",
+  "agreement": null,
+  "confidence": 0.65,
+  "source": "browser+search"
+ },
+ {
+  "n": 86,
+  "app": "QuickBooks",
+  "category": "9. Finance and Fintech",
+  "hint": "developer.intuit.com",
+  "what": "Do I need to authorize my app to integrate it with QuickBooks? Yes. The first step is to create an app on the Intuit Developer Platform. This generates credentials you'll use to co",
+  "auth": [
+   "OAuth 2.0"
+  ],
+  "gating": "unknown",
+  "api": {
+   "styles": [],
+   "endpoint_mentions": 0,
+   "breadth": "small",
+   "mcp": "official",
+   "mcp_evidence": "https://developer.intuit.com/app/developer/qbo/docs/develop/mcp-server"
+  },
+  "docs_url": "https://developer.intuit.com/app/developer/qbo/docs/develop/authentication-and-authorization/oauth2.0",
+  "evidence": [
+   "https://developer.intuit.com/app/developer/qbo/docs/develop/authentication-and-authorization/oauth2.0",
+   "https://developer.intuit.com/app/developer/qbo/docs/develop/mcp-server"
+  ],
+  "verdict": "unclear",
+  "blocker": "auth documented, but no public self-serve path found",
+  "agreement": null,
+  "confidence": 0.75,
+  "source": "browser+search"
+ },
+ {
+  "n": 87,
+  "app": "Xero",
+  "category": "9. Finance and Fintech",
+  "hint": "developer.xero.com",
+  "what": "Join a vibrant community of developers whose integrations with Xero are shaping the future of small businesses globally. Xero Developer: Powering Your Innovation and Growth!",
+  "auth": [
+   "OAuth 2.0"
+  ],
+  "gating": "self-serve",
+  "api": {
+   "styles": [
+    "REST"
+   ],
+   "endpoint_mentions": 0,
+   "breadth": "small",
+   "mcp": "official",
+   "mcp_evidence": "https://developer.xero.com/documentation/guides/remote-mcp/overview/"
+  },
+  "docs_url": "https://developer.xero.com/documentation/guides/oauth2/overview",
+  "evidence": [
+   "https://developer.xero.com/documentation/guides/oauth2/overview",
+   "https://developer.xero.com/pricing",
+   "https://developer.xero.com/documentation/guides/remote-mcp/overview/"
+  ],
+  "verdict": "buildable",
+  "blocker": "",
+  "agreement": null,
+  "confidence": 0.97,
+  "source": "browser+search"
+ },
+ {
+  "n": 88,
+  "app": "Brex",
+  "category": "9. Finance and Fintech",
+  "hint": "developer.brex.com",
+  "what": "APIs to build on top of the Brex financial OS.",
+  "auth": [
+   "OAuth 2.0",
+   "Bearer token"
+  ],
+  "gating": "partner-or-contact-sales",
+  "api": {
+   "styles": [
+    "REST"
+   ],
+   "endpoint_mentions": 3,
+   "breadth": "small",
+   "mcp": "official",
+   "mcp_evidence": "https://developer.brex.com/docs/mcp"
+  },
+  "docs_url": "",
+  "evidence": [
+   "https://developer.brex.com/docs/mcp"
+  ],
+  "verdict": "gated",
+  "blocker": "credentials need a paid plan, partnership or admin approval",
+  "agreement": null,
+  "confidence": 0.85,
+  "source": "search"
+ },
+ {
+  "n": 89,
+  "app": "Ramp",
+  "category": "9. Finance and Fintech",
+  "hint": "docs.ramp.com",
+  "what": "Ramp uses OAuth 2.0. Your app gets an access token from `/developer/v1/token`, authenticating with its client ID and secret (typically HTTP Basic Auth), and scopes control what the",
+  "auth": [],
+  "gating": "unknown",
+  "api": {
+   "styles": [
+    "REST"
+   ],
+   "endpoint_mentions": 23,
+   "breadth": "medium",
+   "mcp": "official",
+   "mcp_evidence": "https://docs.ramp.com/developer-api/v1/ramp-mcp"
+  },
+  "docs_url": "https://docs.ramp.com/developer-api/v1/authorization",
+  "evidence": [
+   "https://docs.ramp.com/developer-api/v1/authorization",
+   "https://docs.ramp.com/pricing",
+   "https://docs.ramp.com/developer-api/v1/ramp-mcp"
+  ],
+  "verdict": "unclear",
+  "blocker": "auth documented, but no public self-serve path found",
+  "agreement": null,
+  "confidence": 0.65,
+  "source": "http"
+ },
+ {
+  "n": 90,
+  "app": "PitchBook",
+  "category": "9. Finance and Fintech",
+  "hint": "pitchbook.com (research API)",
+  "what": "PitchBook API Documentation ## Introduction The PitchBook API allows for direct, real time access to our expansive database of Companies, Deals, People, Investors, Fund, Service Pr",
+  "auth": [
+   "API key",
+   "Personal access token",
+   "OAuth 2.0"
+  ],
+  "gating": "self-serve",
+  "api": {
+   "styles": [
+    "REST",
+    "GraphQL",
+    "webhooks"
+   ],
+   "endpoint_mentions": 2,
+   "breadth": "small",
+   "mcp": "official",
+   "mcp_evidence": "https://pitchbook.com/help/getting-started-pitchbook-data-mcp"
+  },
+  "docs_url": "https://docs.clianta.com/integrations/generated/pitchbook",
+  "evidence": [
+   "https://docs.clianta.com/integrations/generated/pitchbook",
+   "https://pitchbook.com/help/getting-started-pitchbook-data-mcp"
+  ],
+  "verdict": "buildable",
+  "blocker": "",
+  "agreement": 0.0,
+  "confidence": 0.97,
+  "source": "http"
+ },
+ {
+  "n": 91,
+  "app": "NotebookLM",
+  "category": "10. AI, Research and Media-native",
+  "hint": "cloud.google.com/gemini (Enterprise API)",
+  "what": "Meet your business challenges head on with AI and cloud computing services from Google, including security, data management, and hybrid & multi-cloud.",
+  "auth": [
+   "OAuth 2.0",
+   "Bearer token"
+  ],
+  "gating": "self-serve",
+  "api": {
+   "styles": [
+    "REST"
+   ],
+   "endpoint_mentions": 19,
+   "breadth": "small",
+   "mcp": "community",
+   "mcp_evidence": "https://github.com/teng-lin/notebooklm-py/blob/main/docs/mcp-guide.md"
+  },
+  "docs_url": "https://developers.google.com/notebook/docs/authentication",
+  "evidence": [
+   "https://developers.google.com/notebook/docs/authentication",
+   "https://cloud.google.com/pricing",
+   "https://github.com/teng-lin/notebooklm-py/blob/main/docs/mcp-guide.md"
+  ],
+  "verdict": "buildable",
+  "blocker": "",
+  "agreement": 0.0,
+  "confidence": 0.97,
+  "source": "http"
+ },
+ {
+  "n": 92,
+  "app": "Otter AI",
+  "category": "10. AI, Research and Media-native",
+  "hint": "help.otter.ai (MCP server)",
+  "what": "Otter.ai Public API \u2013 Help Center # Otter.ai Public API Otter Help October 29, 2026 20:46 Updated Otter.ai\u2019s Public API provides programmatic access to retrieve channels, conversat",
+  "auth": [
+   "OAuth 2.0",
+   "Bearer token",
+   "HMAC / signed request"
+  ],
+  "gating": "self-serve",
+  "api": {
+   "styles": [
+    "REST",
+    "webhooks"
+   ],
+   "endpoint_mentions": 33,
+   "breadth": "medium",
+   "mcp": "official",
+   "mcp_evidence": "https://help.otter.ai/hc/en-us/articles/35287607569687-Otter-MCP-Server"
+  },
+  "docs_url": "https://docs.connect.tryotter.com/guides/core-concepts/authentication/",
+  "evidence": [
+   "https://docs.connect.tryotter.com/guides/core-concepts/authentication/",
+   "https://help.otter.ai/hc/en-us/articles/35287607569687-Otter-MCP-Server"
+  ],
+  "verdict": "buildable",
+  "blocker": "",
+  "agreement": 1.0,
+  "confidence": 0.97,
+  "source": "http"
+ },
+ {
+  "n": 93,
+  "app": "Fathom",
+  "category": "10. AI, Research and Media-native",
+  "hint": "fathom.video",
+  "what": "Fathom captures, transcribes, and summarizes Zoom, Google Meet, and Microsoft Teams calls. Free for individuals, with AI-powered CRM updates for teams.",
+  "auth": [
+   "OAuth 2.0",
+   "API key",
+   "Bearer token"
+  ],
+  "gating": "trial-then-paid",
+  "api": {
+   "styles": [
+    "REST",
+    "webhooks"
+   ],
+   "endpoint_mentions": 14,
+   "breadth": "small",
+   "mcp": "official",
+   "mcp_evidence": "https://developers.fathom.ai/mcp-docs"
+  },
+  "docs_url": "https://developers.fathom.ai/sdks/authentication",
+  "evidence": [
+   "https://developers.fathom.ai/sdks/authentication",
+   "https://fathom.video/pricing",
+   "https://developers.fathom.ai/mcp-docs"
+  ],
+  "verdict": "buildable",
+  "blocker": "",
+  "agreement": 0.0,
+  "confidence": 0.97,
+  "source": "http"
+ },
+ {
+  "n": 94,
+  "app": "Consensus",
+  "category": "10. AI, Research and Media-native",
+  "hint": "consensus.app (OAuth requested)",
+  "what": "Consensus is an AI academic search engine for peer-reviewed literature\u2014your research OS for finding, organizing, and analyzing science 10x faster.",
+  "auth": [
+   "API key"
+  ],
+  "gating": "partner-or-contact-sales",
+  "api": {
+   "styles": [
+    "REST"
+   ],
+   "endpoint_mentions": 39,
+   "breadth": "medium",
+   "mcp": "official",
+   "mcp_evidence": "https://docs.consensus.app/consensus-mcp"
+  },
+  "docs_url": "https://docs.consensus.app/api-get-started",
+  "evidence": [
+   "https://docs.consensus.app/api-get-started",
+   "https://consensus.app/pricing",
+   "https://docs.consensus.app/consensus-mcp"
+  ],
+  "verdict": "gated",
+  "blocker": "credentials need a paid plan, partnership or admin approval",
+  "agreement": 1.0,
+  "confidence": 0.97,
+  "source": "http"
+ },
+ {
+  "n": 95,
+  "app": "Reducto",
+  "category": "10. AI, Research and Media-native",
+  "hint": "reducto.ai (document parsing)",
+  "what": "Reducto is the agentic document platform for leading AI teams\u00e2\u0080\u0094a comprehensive toolkit for every document task, built for enterprise performance at scale.",
+  "auth": [
+   "API key",
+   "OAuth 2.0"
+  ],
+  "gating": "self-serve",
+  "api": {
+   "styles": [
+    "REST",
+    "webhooks"
+   ],
+   "endpoint_mentions": 10,
+   "breadth": "small",
+   "mcp": "official",
+   "mcp_evidence": "https://docs.reducto.ai/mcp-server"
+  },
+  "docs_url": "https://docs.reducto.ai/quickstart",
+  "evidence": [
+   "https://docs.reducto.ai/quickstart",
+   "https://reducto.ai/pricing",
+   "https://docs.reducto.ai/mcp-server"
+  ],
+  "verdict": "buildable",
+  "blocker": "",
+  "agreement": 1.0,
+  "confidence": 0.97,
+  "source": "http"
+ },
+ {
+  "n": 96,
+  "app": "Devin",
+  "category": "10. AI, Research and Media-native",
+  "hint": "docs.devin.ai (MCP)",
+  "what": "Get to know Devin, see what it can help you build and how to get access, and find out how to contact support.",
+  "auth": [
+   "API key",
+   "Bearer token",
+   "Personal access token"
+  ],
+  "gating": "trial-then-paid",
+  "api": {
+   "styles": [
+    "REST"
+   ],
+   "endpoint_mentions": 53,
+   "breadth": "medium",
+   "mcp": "official",
+   "mcp_evidence": "https://docs.devin.ai/work-with-devin/devin-mcp"
+  },
+  "docs_url": "https://docs.devin.ai/api-reference/authentication",
+  "evidence": [
+   "https://docs.devin.ai/api-reference/authentication",
+   "https://docs.devin.ai/work-with-devin/devin-mcp"
+  ],
+  "verdict": "buildable",
+  "blocker": "",
+  "agreement": 1.0,
+  "confidence": 0.97,
+  "source": "http"
+ },
+ {
+  "n": 97,
+  "app": "higgsfield",
+  "category": "10. AI, Research and Media-native",
+  "hint": "higgsfield.ai/cli (content suite)",
+  "what": "Create images, videos, and voice content with Higgsfield AI from text prompts or references. Edit and upscale media, automate creative workflows with its AI agent, and generate con",
+  "auth": [
+   "API key"
+  ],
+  "gating": "unknown",
+  "api": {
+   "styles": [
+    "REST",
+    "webhooks"
+   ],
+   "endpoint_mentions": 3,
+   "breadth": "small",
+   "mcp": "official",
+   "mcp_evidence": "https://higgsfield.ai/mcp"
+  },
+  "docs_url": "https://docs.higgsfield.ai/docs/authentication",
+  "evidence": [
+   "https://docs.higgsfield.ai/docs/authentication",
+   "https://higgsfield.ai/pricing",
+   "https://higgsfield.ai/mcp"
+  ],
+  "verdict": "unclear",
+  "blocker": "auth documented, but no public self-serve path found",
+  "agreement": 1.0,
+  "confidence": 0.95,
+  "source": "http"
+ },
+ {
+  "n": 98,
+  "app": "Mermaid CLI",
+  "category": "10. AI, Research and Media-native",
+  "hint": "github.com/mermaid-js/mermaid-cli",
+  "what": "Join the world's most widely adopted, AI-powered developer platform where millions of developers, businesses, and the largest open source community build software that advances hum",
+  "auth": [
+   "API key",
+   "Bearer token"
+  ],
+  "gating": "partner-or-contact-sales",
+  "api": {
+   "styles": [
+    "REST"
+   ],
+   "endpoint_mentions": 36,
+   "breadth": "medium",
+   "mcp": "none",
+   "mcp_evidence": ""
+  },
+  "docs_url": "https://mermaid.ai/docs/guides/mermaid-api-skill",
+  "evidence": [
+   "https://mermaid.ai/docs/guides/mermaid-api-skill",
+   "https://github.com/pricing"
+  ],
+  "verdict": "gated",
+  "blocker": "credentials need a paid plan, partnership or admin approval",
+  "agreement": null,
+  "confidence": 0.97,
+  "source": "http"
+ },
+ {
+  "n": 99,
+  "app": "YouTube Transcript",
+  "category": "10. AI, Research and Media-native",
+  "hint": "transcriptapi.com",
+  "what": "100 free credits to start. YouTube transcript API with video search, channel browsing, and playlist extraction. REST API, YouTube MCP for ChatGPT & Claude, and AI agent skills. Pow",
+  "auth": [
+   "Bearer token",
+   "API key"
+  ],
+  "gating": "trial-then-paid",
+  "api": {
+   "styles": [
+    "REST",
+    "webhooks"
+   ],
+   "endpoint_mentions": 122,
+   "breadth": "medium",
+   "mcp": "official",
+   "mcp_evidence": "https://youtubetranscriptapi.com/docs/mcp.md"
+  },
+  "docs_url": "https://youtubetranscriptapi.com/docs/authentication",
+  "evidence": [
+   "https://youtubetranscriptapi.com/docs/authentication",
+   "https://transcriptapi.com/pricing",
+   "https://youtubetranscriptapi.com/docs/mcp.md"
+  ],
+  "verdict": "buildable",
+  "blocker": "",
+  "agreement": 1.0,
+  "confidence": 0.97,
+  "source": "http"
+ },
+ {
+  "n": 100,
+  "app": "Grain",
+  "category": "10. AI, Research and Media-native",
+  "hint": "grain.com (meeting notes)",
+  "what": "Grain gives you accurate meeting summaries, account insights, and coaching suggestions in an easy-to-use product built for growing teams.",
+  "auth": [
+   "OAuth 2.0",
+   "Personal access token",
+   "Bearer token"
+  ],
+  "gating": "partner-or-contact-sales",
+  "api": {
+   "styles": [
+    "REST",
+    "webhooks"
+   ],
+   "endpoint_mentions": 66,
+   "breadth": "medium",
+   "mcp": "official",
+   "mcp_evidence": "https://support.grain.com/en/articles/14811968-grain-mcp"
+  },
+  "docs_url": "https://developers.grain.com/",
+  "evidence": [
+   "https://developers.grain.com/",
+   "https://grain.com/pricing",
+   "https://support.grain.com/en/articles/14811968-grain-mcp"
+  ],
+  "verdict": "gated",
+  "blocker": "credentials need a paid plan, partnership or admin approval",
+  "agreement": 0.0,
+  "confidence": 0.97,
+  "source": "http"
+ }
+]

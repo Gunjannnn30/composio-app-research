@@ -1,0 +1,20 @@
+{
+  "method": "15 of 100 apps sampled across all 10 categories (every ~6th app). For each, the doc page the agent cited was opened and read by hand, plus the vendor pricing page where access was in question. Fields judged: primary auth method, access (self-serve vs gated), whether an MCP server exists.",
+  "apps": [
+    {"n": 3,  "app": "Pipedrive",     "auth": ["OAuth 2.0"],            "access": "self-serve", "mcp": true,  "checked": "https://developers.pipedrive.com/docs/api/v1/Oauth"},
+    {"n": 8,  "app": "Close",         "auth": ["API key"],              "access": "self-serve", "mcp": true,  "checked": "https://developer.close.com/api/overview/api-key-authentication"},
+    {"n": 13, "app": "Freshdesk",     "auth": ["API key"],              "access": "self-serve", "mcp": true,  "checked": "https://developers.freshdesk.com/api/"},
+    {"n": 18, "app": "Help Scout",    "auth": ["OAuth 2.0"],            "access": "self-serve", "mcp": true,  "checked": "https://developer.helpscout.com/mailbox-api/overview/authentication/"},
+    {"n": 22, "app": "Twilio",        "auth": ["API key", "OAuth 2.0"], "access": "self-serve", "mcp": true,  "checked": "https://www.twilio.com/docs/usage/api-security-reference-guide/secure-auth"},
+    {"n": 27, "app": "Telegram",      "auth": ["API key"],              "access": "self-serve", "mcp": true,  "checked": "https://core.telegram.org/api/auth"},
+    {"n": 33, "app": "LinkedIn Ads",  "auth": ["OAuth 2.0"],            "access": "gated",      "mcp": false, "checked": "https://learn.microsoft.com/en-us/linkedin/shared/authentication/getting-access"},
+    {"n": 37, "app": "systeme.io",    "auth": ["API key"],              "access": "self-serve", "mcp": true,  "checked": "https://developer.systeme.io/docs/api-recipes-and-how-to-use-them"},
+    {"n": 43, "app": "BigCommerce",   "auth": ["OAuth 2.0"],            "access": "self-serve", "mcp": true,  "checked": "https://docs.bigcommerce.com/developer/docs/overview/api-fundamentals/api-accounts"},
+    {"n": 48, "app": "Gumroad",       "auth": ["OAuth 2.0"],            "access": "self-serve", "mcp": true,  "checked": "https://gumroad.com/api"},
+    {"n": 53, "app": "Ahrefs",        "auth": ["API key"],              "access": "gated",      "mcp": true,  "checked": "https://docs.ahrefs.com/docs/api/reference/introduction"},
+    {"n": 57, "app": "Bright Data",   "auth": ["API key"],              "access": "self-serve", "mcp": true,  "checked": "https://docs.brightdata.com/api-reference/authentication"},
+    {"n": 65, "app": "Supabase",      "auth": ["API key"],              "access": "self-serve", "mcp": true,  "checked": "https://supabase.com/docs/guides/api/api-keys"},
+    {"n": 79, "app": "Smartsheet",    "auth": ["OAuth 2.0"],            "access": "self-serve", "mcp": true,  "checked": "https://developers.smartsheet.com/api/smartsheet/guides/basics/authentication"},
+    {"n": 88, "app": "Brex",          "auth": ["OAuth 2.0"],            "access": "gated",      "mcp": true,  "checked": "https://developer.brex.com/docs/ (crawl blocked; read via search excerpts + Brex MCP docs)"}
+  ]
+}

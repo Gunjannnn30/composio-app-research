@@ -1,0 +1,3054 @@
+[
+ {
+  "n": 1,
+  "app": "Salesforce",
+  "category": "1. CRM and Sales",
+  "hint": "salesforce.com",
+  "verdict": "blocked",
+  "blocker": "no public documentation found by the agent",
+  "auth": [],
+  "gating": "unknown",
+  "api": {
+   "styles": [],
+   "breadth": "unknown",
+   "mcp": false
+  },
+  "confidence": 0.0,
+  "agreement": 0.0,
+  "docs_url": "",
+  "pricing_used": "https://salesforce.com/pricing"
+ },
+ {
+  "n": 2,
+  "app": "HubSpot",
+  "category": "1. CRM and Sales",
+  "hint": "hubspot.com",
+  "what": "Learn more about using OAuth or private access tokens to make authenticated API requests to HubSpot.",
+  "auth": [
+   "OAuth 2.0",
+   "Bearer token",
+   "API key"
+  ],
+  "gating": "self-serve",
+  "api": {
+   "styles": [
+    "REST",
+    "webhooks"
+   ],
+   "endpoint_mentions": 2,
+   "breadth": "small",
+   "mcp": true
+  },
+  "verdict": "buildable",
+  "blocker": "",
+  "confidence": 0.95,
+  "agreement": 0.5,
+  "docs_url": "https://developers.hubspot.com/docs/apps/legacy-apps/authentication/intro-to-auth",
+  "pages_used": [
+   "https://developers.hubspot.com/docs/apps/legacy-apps/authentication/intro-to-auth",
+   "https://developers.hubspot.com/docs/apps/developer-platform/build-apps/authentication/overview",
+   "https://developers.hubspot.com/docs/api-reference/latest/authentication/manage-oauth-tokens"
+  ],
+  "pricing_used": "https://hubspot.com/pricing"
+ },
+ {
+  "n": 3,
+  "app": "Pipedrive",
+  "category": "1. CRM and Sales",
+  "hint": "pipedrive.com",
+  "what": "Authorization via OAuth 2.0 is a stable way to get fine-grained access to an API. To retrieve OAuth2 tokens, send requests to the Pipedrive Oauth domain. See more now.",
+  "auth": [
+   "OAuth 2.0",
+   "API key",
+   "Bearer token"
+  ],
+  "gating": "self-serve",
+  "api": {
+   "styles": [
+    "REST",
+    "webhooks"
+   ],
+   "endpoint_mentions": 7,
+   "breadth": "small",
+   "mcp": false
+  },
+  "verdict": "buildable",
+  "blocker": "",
+  "confidence": 0.97,
+  "agreement": 1.0,
+  "docs_url": "https://developers.pipedrive.com/docs/api/v1/Oauth",
+  "pages_used": [
+   "https://developers.pipedrive.com/docs/api/v1/Oauth",
+   "https://developers.pipedrive.com/docs/api/v1",
+   "https://pipedrive.readme.io/docs/core-api-concepts-authentication"
+  ],
+  "pricing_used": "https://pipedrive.com/pricing"
+ },
+ {
+  "n": 4,
+  "app": "Attio",
+  "category": "1. CRM and Sales",
+  "hint": "attio.com",
+  "what": "How to generate access tokens and make requests",
+  "auth": [
+   "OAuth 2.0",
+   "API key",
+   "Bearer token"
+  ],
+  "gating": "partner-or-contact-sales",
+  "api": {
+   "styles": [
+    "REST",
+    "webhooks"
+   ],
+   "endpoint_mentions": 2,
+   "breadth": "small",
+   "mcp": false
+  },
+  "verdict": "gated",
+  "blocker": "credentials need a paid plan, partnership or admin approval",
+  "confidence": 0.95,
+  "agreement": 0.5,
+  "docs_url": "https://docs.attio.com/rest-api/guides/authentication",
+  "pages_used": [
+   "https://docs.attio.com/rest-api/guides/authentication",
+   "https://docs.attio.com/rest-api/tutorials/connect-an-app-through-oauth",
+   "https://docs.attio.com/docs/oauth/token"
+  ],
+  "pricing_used": "https://attio.com/pricing"
+ },
+ {
+  "n": 5,
+  "app": "Twenty",
+  "category": "1. CRM and Sales",
+  "hint": "twenty.com (open-source CRM)",
+  "what": "Authorization code flow with PKCE and client credentials for server-to-server access.",
+  "auth": [
+   "OAuth 2.0",
+   "API key",
+   "Bearer token"
+  ],
+  "gating": "self-serve",
+  "api": {
+   "styles": [
+    "REST",
+    "GraphQL",
+    "webhooks"
+   ],
+   "endpoint_mentions": 13,
+   "breadth": "small",
+   "mcp": false
+  },
+  "verdict": "buildable",
+  "blocker": "",
+  "confidence": 0.95,
+  "agreement": 0.5,
+  "docs_url": "https://docs.twenty.com/developers/extend/oauth",
+  "pages_used": [
+   "https://docs.twenty.com/developers/extend/oauth",
+   "https://docs.twenty.com/developers/extend/api",
+   "https://docs.twenty.com/user-guide/data-migration/how-tos/import-data-via-api"
+  ],
+  "pricing_used": "https://twenty.com/pricing"
+ },
+ {
+  "n": 6,
+  "app": "Podio",
+  "category": "1. CRM and Sales",
+  "hint": "podio.com",
+  "what": "Podio is the online work platform. Manage, share, and get your work done smarter together with tools that work like you. Free for 5 Users.",
+  "auth": [
+   "OAuth 2.0",
+   "API key",
+   "Bearer token"
+  ],
+  "gating": "self-serve",
+  "api": {
+   "styles": [
+    "REST"
+   ],
+   "endpoint_mentions": 1,
+   "breadth": "small",
+   "mcp": false
+  },
+  "verdict": "buildable",
+  "blocker": "",
+  "confidence": 0.95,
+  "agreement": 0.5,
+  "docs_url": "https://developers.podio.com/authentication",
+  "pages_used": [
+   "https://developers.podio.com/authentication",
+   "https://developers.podio.com/authentication/server_side",
+   "https://developers.podio.com/doc/oauth-authorization"
+  ],
+  "pricing_used": "https://podio.com/pricing"
+ },
+ {
+  "n": 7,
+  "app": "Zoho CRM",
+  "category": "1. CRM and Sales",
+  "hint": "zoho.com/crm",
+  "what": "Learn more on how to authenticate services and clients with Zoho, using the OAuth 2.0 mechanism.",
+  "auth": [
+   "OAuth 2.0",
+   "Bearer token"
+  ],
+  "gating": "unknown",
+  "api": {
+   "styles": [
+    "REST"
+   ],
+   "endpoint_mentions": 2,
+   "breadth": "small",
+   "mcp": false
+  },
+  "verdict": "unclear",
+  "blocker": "auth and access documented but no public self-serve path found",
+  "confidence": 0.8,
+  "agreement": 0.5,
+  "docs_url": "https://www.zoho.com/crm/developer/docs/api/v8/oauth-overview.html",
+  "pages_used": [
+   "https://www.zoho.com/crm/developer/docs/api/v8/oauth-overview.html",
+   "https://www.zoho.com/crm/developer/docs/api/v8/auth-request.html",
+   "https://www.zoho.com/crm/developer/docs/api/v8/access-refresh.html"
+  ],
+  "pricing_used": null
+ },
+ {
+  "n": 8,
+  "app": "Close",
+  "category": "1. CRM and Sales",
+  "hint": "close.com",
+  "what": "How to authenticate Close API requests using API keys with HTTP Basic Auth.",
+  "auth": [
+   "API key",
+   "OAuth 2.0",
+   "Bearer token"
+  ],
+  "gating": "partner-or-contact-sales",
+  "api": {
+   "styles": [
+    "REST",
+    "webhooks"
+   ],
+   "endpoint_mentions": 9,
+   "breadth": "small",
+   "mcp": true
+  },
+  "verdict": "gated",
+  "blocker": "credentials need a paid plan, partnership or admin approval",
+  "confidence": 0.9,
+  "agreement": 0.0,
+  "docs_url": "https://developer.close.com/api/overview/api-key-authentication",
+  "pages_used": [
+   "https://developer.close.com/api/overview/api-key-authentication",
+   "https://developer.close.com/api/overview/oauth-authentication",
+   "https://help.close.com/integrations/api-keys-oauth"
+  ],
+  "pricing_used": "https://close.com/pricing"
+ },
+ {
+  "n": 9,
+  "app": "Copper",
+  "category": "1. CRM and Sales",
+  "hint": "copper.com",
+  "what": "The Copper Developer API provides a RESTful interface with JSON-formatted responses to access most Copper resources",
+  "auth": [
+   "API key",
+   "OAuth 2.0",
+   "HMAC / signed request"
+  ],
+  "gating": "self-serve",
+  "api": {
+   "styles": [
+    "REST",
+    "webhooks"
+   ],
+   "endpoint_mentions": 0,
+   "breadth": "small",
+   "mcp": false
+  },
+  "verdict": "buildable",
+  "blocker": "",
+  "confidence": 0.97,
+  "agreement": 1.0,
+  "docs_url": "https://developer.copper.com/introduction/authentication.html",
+  "pages_used": [
+   "https://developer.copper.com/introduction/authentication.html",
+   "https://developer.copper.co/api-reference/authentication",
+   "https://developer.copper.com/introduction/requests.html"
+  ],
+  "pricing_used": "https://copper.com/pricing"
+ },
+ {
+  "n": 10,
+  "app": "DealCloud",
+  "category": "1. CRM and Sales",
+  "hint": "api.docs.dealcloud.com",
+  "what": "Learn about the DealCloud APIs",
+  "auth": [
+   "API key",
+   "OAuth 2.0",
+   "Bearer token"
+  ],
+  "gating": "unknown",
+  "api": {
+   "styles": [
+    "REST"
+   ],
+   "endpoint_mentions": 7,
+   "breadth": "small",
+   "mcp": true
+  },
+  "verdict": "unclear",
+  "blocker": "auth and access documented but no public self-serve path found",
+  "confidence": 0.8,
+  "agreement": 0.5,
+  "docs_url": "https://api.docs.dealcloud.com/docs/token",
+  "pages_used": [
+   "https://api.docs.dealcloud.com/docs/token",
+   "https://api.docs.dealcloud.com/sdk/python/authentication",
+   "https://api.docs.dealcloud.com/sdk/python-1.X/configuration/authentication"
+  ],
+  "pricing_used": null
+ },
+ {
+  "n": 11,
+  "app": "Zendesk",
+  "category": "2. Support and Helpdesk",
+  "hint": "zendesk.com",
+  "what": "Developer documentation for products at Zendesk",
+  "auth": [
+   "OAuth 2.0",
+   "API key",
+   "Bearer token"
+  ],
+  "gating": "partner-or-contact-sales",
+  "api": {
+   "styles": [
+    "REST"
+   ],
+   "endpoint_mentions": 3,
+   "breadth": "small",
+   "mcp": false
+  },
+  "verdict": "gated",
+  "blocker": "credentials need a paid plan, partnership or admin approval",
+  "confidence": 0.95,
+  "agreement": 0.5,
+  "docs_url": "https://developer.zendesk.com/documentation/authentication/api-tokens-to-oauth/",
+  "pages_used": [
+   "https://developer.zendesk.com/documentation/authentication/api-tokens-to-oauth/",
+   "https://developer.zendesk.com/api-reference/introduction/security-and-auth/",
+   "https://developer.zendesk.com/documentation/authentication/oauth-vs-api-tokens/"
+  ],
+  "pricing_used": "https://zendesk.com/pricing"
+ },
+ {
+  "n": 12,
+  "app": "Intercom",
+  "category": "2. Support and Helpdesk",
+  "hint": "intercom.com",
+  "what": "Faster resolutions, higher CSAT, and lighter support volumes with the only platform to combine the power of automation and human customer support.",
+  "auth": [
+   "OAuth 2.0",
+   "Bearer token",
+   "API key"
+  ],
+  "gating": "trial-then-paid",
+  "api": {
+   "styles": [
+    "REST",
+    "webhooks"
+   ],
+   "endpoint_mentions": 6,
+   "breadth": "small",
+   "mcp": true
+  },
+  "verdict": "buildable",
+  "blocker": "",
+  "confidence": 0.95,
+  "agreement": 0.5,
+  "docs_url": "https://developers.intercom.com/docs/build-an-integration/learn-more/authentication",
+  "pages_used": [
+   "https://developers.intercom.com/docs/build-an-integration/learn-more/authentication",
+   "https://developers.intercom.com/docs/build-an-integration/learn-more/authentication/setting-up-oauth",
+   "https://developers.intercom.com/docs/build-an-integration/learn-more/rest-apis/make-an-api-call"
+  ],
+  "pricing_used": "https://intercom.com/pricing"
+ },
+ {
+  "n": 13,
+  "app": "Freshdesk",
+  "category": "2. Support and Helpdesk",
+  "hint": "freshdesk.com",
+  "what": "Freshdesk API",
+  "auth": [
+   "OAuth 2.0",
+   "API key",
+   "HMAC / signed request"
+  ],
+  "gating": "partner-or-contact-sales",
+  "api": {
+   "styles": [
+    "REST",
+    "webhooks"
+   ],
+   "endpoint_mentions": 1123,
+   "breadth": "large",
+   "mcp": true
+  },
+  "verdict": "gated",
+  "blocker": "credentials need a paid plan, partnership or admin approval",
+  "confidence": 0.9,
+  "agreement": 0.0,
+  "docs_url": "https://developers.freshdesk.com/api/",
+  "pages_used": [
+   "https://developers.freshdesk.com/api/",
+   "https://developers.freshworks.com/freshdesk-sdk/",
+   "https://support.freshdesk.com/support/solutions/articles/225435-where-can-i-find-my-api-key-"
+  ],
+  "pricing_used": "https://freshdesk.com/pricing"
+ },
+ {
+  "n": 14,
+  "app": "Front",
+  "category": "2. Support and Helpdesk",
+  "hint": "front.com",
+  "what": "The Core API uses Bearer tokens to authenticate its user. You MUST send the token for each request in the Authorization header. The token MUST be preceded by Bearer . See the Autho",
+  "auth": [
+   "OAuth 2.0",
+   "API key",
+   "Bearer token"
+  ],
+  "gating": "partner-or-contact-sales",
+  "api": {
+   "styles": [
+    "REST",
+    "webhooks"
+   ],
+   "endpoint_mentions": 0,
+   "breadth": "small",
+   "mcp": true
+  },
+  "verdict": "gated",
+  "blocker": "credentials need a paid plan, partnership or admin approval",
+  "confidence": 0.9,
+  "agreement": 0.0,
+  "docs_url": "https://dev.frontapp.com/docs/authentication",
+  "pages_used": [
+   "https://dev.frontapp.com/docs/authentication",
+   "https://dev.frontapp.com/docs/create-and-revoke-api-tokens",
+   "https://dev.frontapp.com/docs/oauth"
+  ],
+  "pricing_used": "https://front.com/pricing"
+ },
+ {
+  "n": 15,
+  "app": "Pylon",
+  "category": "2. Support and Helpdesk",
+  "hint": "usepylon.com",
+  "what": "How to authenticate with Pylon's API",
+  "auth": [
+   "API key",
+   "Bearer token",
+   "Personal access token"
+  ],
+  "gating": "partner-or-contact-sales",
+  "api": {
+   "styles": [
+    "REST",
+    "webhooks"
+   ],
+   "endpoint_mentions": 11,
+   "breadth": "small",
+   "mcp": false
+  },
+  "verdict": "gated",
+  "blocker": "credentials need a paid plan, partnership or admin approval",
+  "confidence": 0.97,
+  "agreement": 1.0,
+  "docs_url": "https://docs.usepylon.com/pylon-docs/developer/api/authentication",
+  "pages_used": [
+   "https://docs.usepylon.com/pylon-docs/developer/api/authentication",
+   "https://docs.usepylon.com/pylon-docs/developer/api",
+   "https://docs.usepylon.com/pylon-docs/developer/api/errors"
+  ],
+  "pricing_used": "https://usepylon.com/pricing"
+ },
+ {
+  "n": 16,
+  "app": "LiveAgent",
+  "category": "2. Support and Helpdesk",
+  "hint": "liveagent.com",
+  "what": "This article explains the differences between API v1 and API v3 authentication in LiveAgent, how to obtain the correct API key for each version, and what to do if you encounter a 4",
+  "auth": [
+   "API key"
+  ],
+  "gating": "partner-or-contact-sales",
+  "api": {
+   "styles": [
+    "REST"
+   ],
+   "endpoint_mentions": 3,
+   "breadth": "small",
+   "mcp": false
+  },
+  "verdict": "gated",
+  "blocker": "credentials need a paid plan, partnership or admin approval",
+  "confidence": 0.95,
+  "agreement": 0.5,
+  "docs_url": "https://faq.liveagent.com/535002-LiveAgent-API-v1-vs-v3-Authentication-Differences-API-Key-Management-and-Resolving-403-Errors",
+  "pages_used": [
+   "https://faq.liveagent.com/535002-LiveAgent-API-v1-vs-v3-Authentication-Differences-API-Key-Management-and-Resolving-403-Errors",
+   "https://faq.liveagent.com/916372-API-v1-vs-API-v3-in-LiveAgent-Key-Differences-Authentication-and-Resolving-ApiKey-Errors",
+   "https://support.liveagent.com/741982-API-key"
+  ],
+  "pricing_used": "https://liveagent.com/pricing"
+ },
+ {
+  "n": 17,
+  "app": "Plain",
+  "category": "2. Support and Helpdesk",
+  "hint": "plain.com",
+  "what": "Call the API as a user in your workspace after they sign in to your OAuth app.",
+  "auth": [
+   "OAuth 2.0",
+   "API key",
+   "Basic auth"
+  ],
+  "gating": "partner-or-contact-sales",
+  "api": {
+   "styles": [
+    "REST",
+    "GraphQL",
+    "webhooks"
+   ],
+   "endpoint_mentions": 2,
+   "breadth": "small",
+   "mcp": true
+  },
+  "verdict": "gated",
+  "blocker": "credentials need a paid plan, partnership or admin approval",
+  "confidence": 0.95,
+  "agreement": 0.5,
+  "docs_url": "https://plain.mintlify.app/graphql/oauth",
+  "pages_used": [
+   "https://plain.mintlify.app/graphql/oauth",
+   "https://apis.io/security/plain/plain-authentication/",
+   "https://nango.dev/docs/api-integrations/plain/connect"
+  ],
+  "pricing_used": "https://plain.com/pricing"
+ },
+ {
+  "n": 18,
+  "app": "Help Scout",
+  "category": "2. Support and Helpdesk",
+  "hint": "helpscout.com",
+  "what": "",
+  "auth": [
+   "OAuth 2.0",
+   "API key",
+   "Bearer token"
+  ],
+  "gating": "trial-then-paid",
+  "api": {
+   "styles": [
+    "REST",
+    "webhooks"
+   ],
+   "endpoint_mentions": 6,
+   "breadth": "small",
+   "mcp": false
+  },
+  "verdict": "buildable",
+  "blocker": "",
+  "confidence": 0.9,
+  "agreement": 0.0,
+  "docs_url": "https://developer.helpscout.com/mailbox-api/overview/authentication/",
+  "pages_used": [
+   "https://developer.helpscout.com/mailbox-api/overview/authentication/",
+   "https://developer.helpscout.com/docs-api/",
+   "https://developer.helpscout.com/"
+  ],
+  "pricing_used": "https://helpscout.com/pricing"
+ },
+ {
+  "n": 19,
+  "app": "Gorgias",
+  "category": "2. Support and Helpdesk",
+  "hint": "gorgias.com",
+  "what": "The Gorgias API supports two authentication methods: \ud83d\udd10 Private app \u2192 API key \ud83d\udc65 Public app \u2192 OAuth2 Using OAuth2 is mandatory for public apps. For testing purposes, you can perform ",
+  "auth": [
+   "API key",
+   "OAuth 2.0",
+   "Bearer token"
+  ],
+  "gating": "partner-or-contact-sales",
+  "api": {
+   "styles": [
+    "REST"
+   ],
+   "endpoint_mentions": 0,
+   "breadth": "small",
+   "mcp": false
+  },
+  "verdict": "gated",
+  "blocker": "credentials need a paid plan, partnership or admin approval",
+  "confidence": 0.95,
+  "agreement": 0.5,
+  "docs_url": "https://developers.gorgias.com/reference/authentication",
+  "pages_used": [
+   "https://developers.gorgias.com/reference/authentication",
+   "https://developers.gorgias.com/docs/access-tokens-api-keys",
+   "https://docs.gorgias.com/en-US/rest-api-208286"
+  ],
+  "pricing_used": "https://gorgias.com/pricing"
+ },
+ {
+  "n": 20,
+  "app": "Gladly",
+  "category": "2. Support and Helpdesk",
+  "hint": "gladly.com",
+  "what": "Learn about basic authentication for the Lookup Adaptor and how it can be used for custom integrations and troubleshooting.",
+  "auth": [
+   "API key",
+   "Basic auth",
+   "JWT"
+  ],
+  "gating": "trial-then-paid",
+  "api": {
+   "styles": [
+    "REST",
+    "webhooks"
+   ],
+   "endpoint_mentions": 269,
+   "breadth": "large",
+   "mcp": false
+  },
+  "verdict": "buildable",
+  "blocker": "",
+  "confidence": 0.9,
+  "agreement": 0.0,
+  "docs_url": "https://developer.gladly.com/rest/",
+  "pages_used": [
+   "https://developer.gladly.com/rest/",
+   "https://help.gladly.com/developer-tutorials/docs/authentication",
+   "https://help.gladly.com/developer-tutorials/docs/setup-and-testing"
+  ],
+  "pricing_used": "https://gladly.com/pricing"
+ },
+ {
+  "n": 21,
+  "app": "Slack",
+  "category": "3. Communications and Messaging",
+  "hint": "slack.com",
+  "what": "Authentication is a critical part of the development process, but it doesn\u2019t have to be daunting. With the right tools and best practices, you\u2019ll have a secure, smooth authenticati",
+  "auth": [
+   "OAuth 2.0",
+   "API key",
+   "Bearer token"
+  ],
+  "gating": "partner-or-contact-sales",
+  "api": {
+   "styles": [
+    "REST",
+    "webhooks"
+   ],
+   "endpoint_mentions": 10,
+   "breadth": "small",
+   "mcp": true
+  },
+  "verdict": "gated",
+  "blocker": "credentials need a paid plan, partnership or admin approval",
+  "confidence": 0.9,
+  "agreement": 0.0,
+  "docs_url": "https://docs.slack.dev/authentication/",
+  "pages_used": [
+   "https://docs.slack.dev/authentication/",
+   "https://docs.slack.dev/authentication/tokens/",
+   "https://docs.slack.dev/authentication/installing-with-oauth/"
+  ],
+  "pricing_used": "https://slack.com/pricing"
+ },
+ {
+  "n": 22,
+  "app": "Twilio",
+  "category": "3. Communications and Messaging",
+  "hint": "twilio.com",
+  "what": "Learn about Twilio authentication methods including OAuth 2.0, API keys, and Auth Token authentication for securing your API integrations.",
+  "auth": [
+   "API key",
+   "OAuth 2.0",
+   "Basic auth"
+  ],
+  "gating": "self-serve",
+  "api": {
+   "styles": [
+    "REST",
+    "webhooks"
+   ],
+   "endpoint_mentions": 4,
+   "breadth": "small",
+   "mcp": false
+  },
+  "verdict": "buildable",
+  "blocker": "",
+  "confidence": 0.9,
+  "agreement": 0.0,
+  "docs_url": "https://www.twilio.com/docs/usage/api-security-reference-guide/secure-auth",
+  "pages_used": [
+   "https://www.twilio.com/docs/usage/api-security-reference-guide/secure-auth",
+   "https://www.twilio.com/docs/usage/requests-to-twilio",
+   "https://www.twilio.com/docs/iam/api-keys"
+  ],
+  "pricing_used": "https://twilio.com/pricing"
+ },
+ {
+  "n": 23,
+  "app": "Zoho Cliq",
+  "category": "3. Communications and Messaging",
+  "hint": "zoho.com/cliq",
+  "what": "",
+  "auth": [
+   "OAuth 2.0",
+   "Bearer token",
+   "API key"
+  ],
+  "gating": "self-serve",
+  "api": {
+   "styles": [
+    "REST",
+    "webhooks"
+   ],
+   "endpoint_mentions": 11,
+   "breadth": "small",
+   "mcp": false
+  },
+  "verdict": "buildable",
+  "blocker": "",
+  "confidence": 0.95,
+  "agreement": 0.5,
+  "docs_url": "https://www.zoho.com/cliq/help/restapi/v3/oauth/",
+  "pages_used": [
+   "https://www.zoho.com/cliq/help/restapi/v3/oauth/",
+   "https://www.zoho.com/cliq/help/restapi/v3/introduction/",
+   "https://www.zoho.com/cliq/help/restapi/v2/registerclient/"
+  ],
+  "pricing_used": null
+ },
+ {
+  "n": 24,
+  "app": "Lark (Larksuite)",
+  "category": "3. Communications and Messaging",
+  "hint": "open.larksuite.com",
+  "verdict": "blocked",
+  "blocker": "no public documentation found by the agent",
+  "auth": [],
+  "gating": "unknown",
+  "api": {
+   "styles": [],
+   "breadth": "unknown",
+   "mcp": false
+  },
+  "confidence": 0.0,
+  "agreement": 0.0,
+  "docs_url": "",
+  "pricing_used": "https://open.larksuite.com/pricing"
+ },
+ {
+  "n": 25,
+  "app": "Pumble",
+  "category": "3. Communications and Messaging",
+  "hint": "pumble.com",
+  "what": "Pumble's public API lets you interact with Pumble. You can generate an API key, and use it to send messages and more.",
+  "auth": [
+   "API key"
+  ],
+  "gating": "partner-or-contact-sales",
+  "api": {
+   "styles": [
+    "webhooks"
+   ],
+   "endpoint_mentions": 0,
+   "breadth": "small",
+   "mcp": false
+  },
+  "verdict": "gated",
+  "blocker": "credentials need a paid plan, partnership or admin approval",
+  "confidence": 0.9,
+  "agreement": 0.0,
+  "docs_url": "https://pumble.com/help/integrations/automation-workflow-integrations/api-keys-integration/",
+  "pages_used": [
+   "https://pumble.com/help/integrations/automation-workflow-integrations/api-keys-integration/",
+   "https://cake-com.github.io/pumble-node-sdk/api-client.html"
+  ],
+  "pricing_used": "https://pumble.com/pricing"
+ },
+ {
+  "n": 26,
+  "app": "Discord",
+  "category": "3. Communications and Messaging",
+  "hint": "discord.com",
+  "what": "How OAuth2, scopes, and permissions work across the Discord platform.",
+  "auth": [
+   "OAuth 2.0",
+   "Bearer token",
+   "API key"
+  ],
+  "gating": "self-serve",
+  "api": {
+   "styles": [
+    "REST",
+    "webhooks"
+   ],
+   "endpoint_mentions": 0,
+   "breadth": "small",
+   "mcp": false
+  },
+  "verdict": "buildable",
+  "blocker": "",
+  "confidence": 0.97,
+  "agreement": 1.0,
+  "docs_url": "https://docs.discord.com/developers/topics/oauth2",
+  "pages_used": [
+   "https://docs.discord.com/developers/topics/oauth2",
+   "https://docs.discord.com/developers/platform/oauth2-and-permissions",
+   "https://docs.discord.com/developers/reference"
+  ],
+  "pricing_used": null
+ },
+ {
+  "n": 27,
+  "app": "Telegram",
+  "category": "3. Communications and Messaging",
+  "hint": "core.telegram.org",
+  "what": "How to register a user's phone to start using the API.",
+  "auth": [
+   "API key"
+  ],
+  "gating": "unknown",
+  "api": {
+   "styles": [],
+   "endpoint_mentions": 0,
+   "breadth": "small",
+   "mcp": false
+  },
+  "verdict": "blocked",
+  "blocker": "no documented public API surface found",
+  "confidence": 0.65,
+  "agreement": 0.0,
+  "docs_url": "https://core.telegram.org/api/auth",
+  "pages_used": [
+   "https://core.telegram.org/api/auth",
+   "https://core.telegram.org/api/",
+   "https://core.telegram.org/api/obtaining_api_id/"
+  ],
+  "pricing_used": "https://core.telegram.org/pricing"
+ },
+ {
+  "n": 28,
+  "app": "WhatsApp Business",
+  "category": "3. Communications and Messaging",
+  "hint": "developers.facebook.com/docs/whatsapp",
+  "verdict": "blocked",
+  "blocker": "no public documentation found by the agent",
+  "auth": [],
+  "gating": "unknown",
+  "api": {
+   "styles": [],
+   "breadth": "unknown",
+   "mcp": false
+  },
+  "confidence": 0.0,
+  "agreement": 0.0,
+  "docs_url": "",
+  "pricing_used": null
+ },
+ {
+  "n": 29,
+  "app": "Aircall",
+  "category": "3. Communications and Messaging",
+  "hint": "aircall.io",
+  "what": "Step-by-step guide to creating Aircall API keys, encoding credentials in Base64, and authenticating requests to the Aircall Public API.",
+  "auth": [
+   "OAuth 2.0",
+   "Basic auth",
+   "Bearer token"
+  ],
+  "gating": "partner-or-contact-sales",
+  "api": {
+   "styles": [
+    "REST",
+    "webhooks"
+   ],
+   "endpoint_mentions": 492,
+   "breadth": "large",
+   "mcp": true
+  },
+  "verdict": "gated",
+  "blocker": "credentials need a paid plan, partnership or admin approval",
+  "confidence": 0.95,
+  "agreement": 0.5,
+  "docs_url": "https://developer.aircall.io/docs/basic-authentication",
+  "pages_used": [
+   "https://developer.aircall.io/docs/basic-authentication",
+   "https://developer.aircall.io/docs/authentication",
+   "https://developers.aircall.io/api-references"
+  ],
+  "pricing_used": "https://aircall.io/pricing"
+ },
+ {
+  "n": 30,
+  "app": "Vonage",
+  "category": "3. Communications and Messaging",
+  "hint": "developer.vonage.com",
+  "what": "Vonage APIs support different authentication methods depending on which product you are using: Learn more in Vonage's API documentation.",
+  "auth": [
+   "JWT",
+   "Basic auth",
+   "API key"
+  ],
+  "gating": "trial-then-paid",
+  "api": {
+   "styles": [
+    "REST",
+    "webhooks"
+   ],
+   "endpoint_mentions": 7,
+   "breadth": "small",
+   "mcp": false
+  },
+  "verdict": "buildable",
+  "blocker": "",
+  "confidence": 0.95,
+  "agreement": 0.5,
+  "docs_url": "https://developer.vonage.com/en/getting-started/concepts/authentication",
+  "pages_used": [
+   "https://developer.vonage.com/en/getting-started/concepts/authentication",
+   "https://developer.vonage.com/en/verify/concepts/authentication",
+   "https://developer.vonage.com/en/getting-started/overview"
+  ],
+  "pricing_used": "https://developer.vonage.com/pricing"
+ },
+ {
+  "n": 31,
+  "app": "Google Ads",
+  "category": "4. Marketing, Ads, Email and Social",
+  "hint": "developers.google.com/google-ads",
+  "what": "",
+  "auth": [
+   "OAuth 2.0",
+   "Bearer token",
+   "JWT"
+  ],
+  "gating": "unknown",
+  "api": {
+   "styles": [
+    "REST"
+   ],
+   "endpoint_mentions": 4,
+   "breadth": "small",
+   "mcp": true
+  },
+  "verdict": "unclear",
+  "blocker": "auth and access documented but no public self-serve path found",
+  "confidence": 0.85,
+  "agreement": 1.0,
+  "docs_url": "https://developers.google.com/google-ads/api/docs/oauth/overview",
+  "pages_used": [
+   "https://developers.google.com/google-ads/api/docs/oauth/overview",
+   "https://developers.google.com/google-ads/api/rest/auth",
+   "https://developers.google.com/google-ads/api/docs/oauth/user-authentication"
+  ],
+  "pricing_used": null
+ },
+ {
+  "n": 32,
+  "app": "Meta Ads",
+  "category": "4. Marketing, Ads, Email and Social",
+  "hint": "developers.facebook.com/docs/marketing-apis",
+  "verdict": "blocked",
+  "blocker": "no public documentation found by the agent",
+  "auth": [],
+  "gating": "unknown",
+  "api": {
+   "styles": [],
+   "breadth": "unknown",
+   "mcp": false
+  },
+  "confidence": 0.0,
+  "agreement": 0.0,
+  "docs_url": "",
+  "pricing_used": null
+ },
+ {
+  "n": 33,
+  "app": "LinkedIn Ads",
+  "category": "4. Marketing, Ads, Email and Social",
+  "hint": "learn.microsoft.com/linkedin/marketing",
+  "what": "Overview of LinkedIn's available OAuth permissions and how to request them.",
+  "auth": [
+   "OAuth 2.0",
+   "API key",
+   "Bearer token"
+  ],
+  "gating": "partner-or-contact-sales",
+  "api": {
+   "styles": [
+    "REST",
+    "webhooks"
+   ],
+   "endpoint_mentions": 10,
+   "breadth": "small",
+   "mcp": false
+  },
+  "verdict": "gated",
+  "blocker": "credentials need a paid plan, partnership or admin approval",
+  "confidence": 0.95,
+  "agreement": 0.5,
+  "docs_url": "https://learn.microsoft.com/en-us/linkedin/shared/authentication/getting-access",
+  "pages_used": [
+   "https://learn.microsoft.com/en-us/linkedin/shared/authentication/getting-access",
+   "https://learn.microsoft.com/en-us/linkedin/shared/authentication/authorization-code-flow",
+   "https://learn.microsoft.com/en-us/linkedin/marketing/quick-start?view=li-lms-2025-06"
+  ],
+  "pricing_used": null
+ },
+ {
+  "n": 34,
+  "app": "GoHighLevel",
+  "category": "4. Marketing, Ads, Email and Social",
+  "hint": "highlevel.stoplight.io",
+  "what": "OAuth 2.0 is a standard protocol that authorizes a client application (like a third-party app) to access specific resources on behalf of a user, without sharing the user\u00e2\u0080\u0099s passwo",
+  "auth": [
+   "OAuth 2.0",
+   "Bearer token",
+   "API key"
+  ],
+  "gating": "self-serve",
+  "api": {
+   "styles": [
+    "REST",
+    "webhooks"
+   ],
+   "endpoint_mentions": 2,
+   "breadth": "small",
+   "mcp": true
+  },
+  "verdict": "buildable",
+  "blocker": "",
+  "confidence": 0.95,
+  "agreement": 0.5,
+  "docs_url": "https://marketplace.gohighlevel.com/docs/Authorization/OAuth2.0/",
+  "pages_used": [
+   "https://marketplace.gohighlevel.com/docs/Authorization/OAuth2.0/",
+   "https://marketplace.gohighlevel.com/docs/Authorization/PrivateIntegrationsToken/index.html"
+  ],
+  "pricing_used": null
+ },
+ {
+  "n": 35,
+  "app": "Mailchimp",
+  "category": "4. Marketing, Ads, Email and Social",
+  "hint": "mailchimp.com/developer",
+  "what": "Choose between an API key and an OAuth 2 access token, then attach it to a request.",
+  "auth": [
+   "OAuth 2.0",
+   "API key",
+   "Bearer token"
+  ],
+  "gating": "trial-then-paid",
+  "api": {
+   "styles": [
+    "REST",
+    "webhooks"
+   ],
+   "endpoint_mentions": 0,
+   "breadth": "small",
+   "mcp": false
+  },
+  "verdict": "buildable",
+  "blocker": "",
+  "confidence": 0.95,
+  "agreement": 0.5,
+  "docs_url": "https://mailchimp.com/developer/marketing/api-concepts/authentication",
+  "pages_used": [
+   "https://mailchimp.com/developer/marketing/api-concepts/authentication",
+   "https://mailchimp.com/developer/marketing/api-concepts/authentication/api-keys",
+   "https://mailchimp.com/developer/marketing/api-concepts/authentication/oauth-2"
+  ],
+  "pricing_used": "https://mailchimp.com/pricing"
+ },
+ {
+  "n": 36,
+  "app": "Klaviyo",
+  "category": "4. Marketing, Ads, Email and Social",
+  "hint": "developers.klaviyo.com",
+  "what": "Learn how to authenticate requests to Klaviyo's server- and client-side endpoints.",
+  "auth": [
+   "OAuth 2.0",
+   "API key",
+   "Bearer token"
+  ],
+  "gating": "unknown",
+  "api": {
+   "styles": [
+    "REST",
+    "webhooks"
+   ],
+   "endpoint_mentions": 4,
+   "breadth": "small",
+   "mcp": true
+  },
+  "verdict": "unclear",
+  "blocker": "auth and access documented but no public self-serve path found",
+  "confidence": 0.75,
+  "agreement": 0.0,
+  "docs_url": "https://developers.klaviyo.com/en/docs/authenticate_",
+  "pages_used": [
+   "https://developers.klaviyo.com/en/docs/authenticate_",
+   "https://developers.klaviyo.com/en/docs/set_up_oauth",
+   "https://developers.klaviyo.com/en/docs/migrate_to_oauth_from_private_key_authentication"
+  ],
+  "pricing_used": null
+ },
+ {
+  "n": 37,
+  "app": "systeme.io",
+  "category": "4. Marketing, Ads, Email and Social",
+  "hint": "systeme.io",
+  "what": "Learn how to use our API through recipes",
+  "auth": [
+   "API key"
+  ],
+  "gating": "self-serve",
+  "api": {
+   "styles": [
+    "REST",
+    "webhooks"
+   ],
+   "endpoint_mentions": 0,
+   "breadth": "small",
+   "mcp": true
+  },
+  "verdict": "buildable",
+  "blocker": "",
+  "confidence": 0.95,
+  "agreement": 0.5,
+  "docs_url": "https://developer.systeme.io/docs/api-recipes-and-how-to-use-them",
+  "pages_used": [
+   "https://developer.systeme.io/docs/api-recipes-and-how-to-use-them",
+   "https://developer.systeme.io/reference/api",
+   "https://developer.systeme.io/reference"
+  ],
+  "pricing_used": "https://systeme.io/pricing"
+ },
+ {
+  "n": 38,
+  "app": "Pinterest",
+  "category": "4. Marketing, Ads, Email and Social",
+  "hint": "developers.pinterest.com",
+  "what": "",
+  "auth": [
+   "OAuth 2.0",
+   "API key",
+   "Bearer token"
+  ],
+  "gating": "self-serve",
+  "api": {
+   "styles": [
+    "REST"
+   ],
+   "endpoint_mentions": 7,
+   "breadth": "small",
+   "mcp": false
+  },
+  "verdict": "buildable",
+  "blocker": "",
+  "confidence": 0.97,
+  "agreement": 1.0,
+  "docs_url": "https://developers.pinterest.com/docs/getting-started/set-up-authentication-and-authorization/",
+  "pages_used": [
+   "https://developers.pinterest.com/docs/getting-started/set-up-authentication-and-authorization/",
+   "https://developers.pinterest.com/docs/getting-started/connect-app/"
+  ],
+  "pricing_used": "https://developers.pinterest.com/pricing"
+ },
+ {
+  "n": 39,
+  "app": "Threads (Meta)",
+  "category": "4. Marketing, Ads, Email and Social",
+  "hint": "developers.facebook.com/docs/threads",
+  "verdict": "blocked",
+  "blocker": "no public documentation found by the agent",
+  "auth": [],
+  "gating": "unknown",
+  "api": {
+   "styles": [],
+   "breadth": "unknown",
+   "mcp": false
+  },
+  "confidence": 0.0,
+  "agreement": 0.0,
+  "docs_url": "",
+  "pricing_used": null
+ },
+ {
+  "n": 40,
+  "app": "SendGrid",
+  "category": "4. Marketing, Ads, Email and Social",
+  "hint": "sendgrid.com",
+  "what": "Explore the Twilio SendGrid Web API v3, a REST API with SDK support in seven languages. Ensure secure, controllable account access with API keys.",
+  "auth": [
+   "API key",
+   "SAML / SSO",
+   "Bearer token"
+  ],
+  "gating": "partner-or-contact-sales",
+  "api": {
+   "styles": [
+    "REST",
+    "webhooks"
+   ],
+   "endpoint_mentions": 4,
+   "breadth": "small",
+   "mcp": false
+  },
+  "verdict": "gated",
+  "blocker": "credentials need a paid plan, partnership or admin approval",
+  "confidence": 0.95,
+  "agreement": 0.5,
+  "docs_url": "https://www.twilio.com/docs/sendgrid/api-reference/how-to-use-the-sendgrid-v3-api/authentication",
+  "pages_used": [
+   "https://www.twilio.com/docs/sendgrid/api-reference/how-to-use-the-sendgrid-v3-api/authentication",
+   "https://www.twilio.com/docs/sendgrid/api-reference/api-keys",
+   "https://www.twilio.com/docs/sendgrid/api-reference/api-keys/create-api-keys"
+  ],
+  "pricing_used": "https://sendgrid.com/pricing"
+ },
+ {
+  "n": 41,
+  "app": "Shopify",
+  "category": "5. Ecommerce",
+  "hint": "shopify.dev",
+  "what": "How authentication works across Shopify's APIs, the difference between authenticating an app and authenticating a buyer, and which token and header each API uses.",
+  "auth": [
+   "OAuth 2.0",
+   "JWT",
+   "Bearer token"
+  ],
+  "gating": "unknown",
+  "api": {
+   "styles": [
+    "REST",
+    "GraphQL",
+    "webhooks"
+   ],
+   "endpoint_mentions": 0,
+   "breadth": "small",
+   "mcp": false
+  },
+  "verdict": "unclear",
+  "blocker": "auth and access documented but no public self-serve path found",
+  "confidence": 0.8,
+  "agreement": 0.5,
+  "docs_url": "https://shopify.dev/docs/api/usage/authentication",
+  "pages_used": [
+   "https://shopify.dev/docs/api/usage/authentication",
+   "https://shopify.dev/docs/apps/build/authentication-authorization/access-tokens",
+   "https://shopify.dev/docs/apps/build/authentication-authorization"
+  ],
+  "pricing_used": null
+ },
+ {
+  "n": 42,
+  "app": "WooCommerce",
+  "category": "5. Ecommerce",
+  "hint": "woocommerce.com/document/woocommerce-rest-api",
+  "what": "WooCommerce includes two ways to authenticate with the WP REST API. It is also possible to authenticate using any WP REST API authentication plugin or method.",
+  "auth": [
+   "API key",
+   "OAuth 2.0",
+   "HMAC / signed request"
+  ],
+  "gating": "trial-then-paid",
+  "api": {
+   "styles": [
+    "REST",
+    "GraphQL",
+    "webhooks"
+   ],
+   "endpoint_mentions": 1227,
+   "breadth": "large",
+   "mcp": false
+  },
+  "verdict": "buildable",
+  "blocker": "",
+  "confidence": 0.95,
+  "agreement": 0.5,
+  "docs_url": "https://developer.woocommerce.com/docs/apis/rest-api/authentication/",
+  "pages_used": [
+   "https://developer.woocommerce.com/docs/apis/rest-api/authentication/",
+   "https://developer.woocommerce.com/docs/apis/rest-api/",
+   "https://woocommerce.github.io/woocommerce-rest-api-docs/"
+  ],
+  "pricing_used": "https://woocommerce.com/pricing"
+ },
+ {
+  "n": 43,
+  "app": "BigCommerce",
+  "category": "5. Ecommerce",
+  "hint": "developer.bigcommerce.com",
+  "what": "Create API accounts, authenticate requests, and configure OAuth scopes and access tokens for BigCommerce APIs.",
+  "auth": [
+   "OAuth 2.0",
+   "JWT",
+   "Bearer token"
+  ],
+  "gating": "self-serve",
+  "api": {
+   "styles": [
+    "REST",
+    "GraphQL",
+    "webhooks"
+   ],
+   "endpoint_mentions": 22,
+   "breadth": "medium",
+   "mcp": true
+  },
+  "verdict": "buildable",
+  "blocker": "",
+  "confidence": 0.9,
+  "agreement": 0.0,
+  "docs_url": "https://docs.bigcommerce.com/developer/docs/overview/api-fundamentals/api-accounts",
+  "pages_used": [
+   "https://docs.bigcommerce.com/developer/docs/overview/api-fundamentals/api-accounts",
+   "https://docs.bigcommerce.com/developer/api-reference/rest/admin/overview",
+   "https://docs.bigcommerce.com/developer/api-reference/rest/overview"
+  ],
+  "pricing_used": null
+ },
+ {
+  "n": 44,
+  "app": "Salesforce Commerce Cloud",
+  "category": "5. Ecommerce",
+  "hint": "developer.salesforce.com/docs/commerce",
+  "verdict": "blocked",
+  "blocker": "no public documentation found by the agent",
+  "auth": [],
+  "gating": "unknown",
+  "api": {
+   "styles": [],
+   "breadth": "unknown",
+   "mcp": false
+  },
+  "confidence": 0.0,
+  "agreement": 0.0,
+  "docs_url": "",
+  "pricing_used": null
+ },
+ {
+  "n": 45,
+  "app": "Magento (Adobe Commerce)",
+  "category": "5. Ecommerce",
+  "hint": "developer.adobe.com/commerce",
+  "what": "Overview of authentication methods in web APIs.",
+  "auth": [
+   "OAuth 2.0",
+   "Bearer token",
+   "HMAC / signed request"
+  ],
+  "gating": "unknown",
+  "api": {
+   "styles": [
+    "REST",
+    "GraphQL"
+   ],
+   "endpoint_mentions": 25,
+   "breadth": "medium",
+   "mcp": false
+  },
+  "verdict": "unclear",
+  "blocker": "auth and access documented but no public self-serve path found",
+  "confidence": 0.85,
+  "agreement": 1.0,
+  "docs_url": "https://developer.adobe.com/commerce/webapi/get-started/authentication/",
+  "pages_used": [
+   "https://developer.adobe.com/commerce/webapi/get-started/authentication/",
+   "https://developer.adobe.com/commerce/webapi/get-started/authentication/gs-authentication-token",
+   "https://developer.adobe.com/commerce/webapi/rest/"
+  ],
+  "pricing_used": null
+ },
+ {
+  "n": 46,
+  "app": "Squarespace",
+  "category": "5. Ecommerce",
+  "hint": "developers.squarespace.com",
+  "what": "To keep Squarespace merchant site data private and secure, every request to Commerce APIs must be authenticated and have minimum permissions. However, authenticated requests automa",
+  "auth": [
+   "OAuth 2.0",
+   "API key",
+   "Bearer token"
+  ],
+  "gating": "unknown",
+  "api": {
+   "styles": [
+    "REST",
+    "webhooks"
+   ],
+   "endpoint_mentions": 12,
+   "breadth": "small",
+   "mcp": false
+  },
+  "verdict": "unclear",
+  "blocker": "auth and access documented but no public self-serve path found",
+  "confidence": 0.85,
+  "agreement": 1.0,
+  "docs_url": "https://developers.squarespace.com/commerce-apis/authentication-and-permissions",
+  "pages_used": [
+   "https://developers.squarespace.com/commerce-apis/authentication-and-permissions",
+   "https://developers.squarespace.com/commerce-apis/making-requests",
+   "https://developers.squarespace.com/commerce-apis/oauth"
+  ],
+  "pricing_used": null
+ },
+ {
+  "n": 47,
+  "app": "Ecwid",
+  "category": "5. Ecommerce",
+  "hint": "api-docs.ecwid.com",
+  "what": "",
+  "auth": [
+   "OAuth 2.0",
+   "Bearer token"
+  ],
+  "gating": "unknown",
+  "api": {
+   "styles": [
+    "REST",
+    "webhooks"
+   ],
+   "endpoint_mentions": 1,
+   "breadth": "small",
+   "mcp": false
+  },
+  "verdict": "unclear",
+  "blocker": "auth and access documented but no public self-serve path found",
+  "confidence": 0.85,
+  "agreement": 1.0,
+  "docs_url": "https://docs.ecwid.com/get-started/make-your-first-api-request",
+  "pages_used": [
+   "https://docs.ecwid.com/get-started/make-your-first-api-request",
+   "https://docs.ecwid.com/launch-apps/native-and-external-apps",
+   "https://docs.ecwid.com/api-reference"
+  ],
+  "pricing_used": "https://api-docs.ecwid.com/pricing"
+ },
+ {
+  "n": 48,
+  "app": "Gumroad",
+  "category": "5. Ecommerce",
+  "hint": "gumroad.com/api",
+  "what": "Gumroad declares 1 security scheme(s) across its OpenAPI definitions.",
+  "auth": [
+   "OAuth 2.0"
+  ],
+  "gating": "self-serve",
+  "api": {
+   "styles": [
+    "REST",
+    "GraphQL",
+    "webhooks"
+   ],
+   "endpoint_mentions": 2,
+   "breadth": "small",
+   "mcp": true
+  },
+  "verdict": "buildable",
+  "blocker": "",
+  "confidence": 0.9,
+  "agreement": 0.0,
+  "docs_url": "https://apis.io/security/gumroad/gumroad-authentication/",
+  "pages_used": [
+   "https://apis.io/security/gumroad/gumroad-authentication/"
+  ],
+  "pricing_used": "https://gumroad.com/pricing"
+ },
+ {
+  "n": 49,
+  "app": "Amazon Selling Partner",
+  "category": "5. Ecommerce",
+  "hint": "developer-docs.amazon.com/sp-api",
+  "what": "Connect to the SP-API.",
+  "auth": [
+   "OAuth 2.0",
+   "API key",
+   "Bearer token"
+  ],
+  "gating": "self-serve",
+  "api": {
+   "styles": [
+    "REST",
+    "GraphQL"
+   ],
+   "endpoint_mentions": 3,
+   "breadth": "small",
+   "mcp": false
+  },
+  "verdict": "buildable",
+  "blocker": "",
+  "confidence": 0.95,
+  "agreement": 0.5,
+  "docs_url": "https://developer-docs.amazon/sp-api/docs/connecting-to-the-selling-partner-api",
+  "pages_used": [
+   "https://developer-docs.amazon/sp-api/docs/connecting-to-the-selling-partner-api",
+   "https://developer-docs.amazon/sp-api/docs/authorizing-selling-partner-api-applications",
+   "https://developer-docs.amazon/sp-api/docs/authorize-public-applications"
+  ],
+  "pricing_used": "https://developer-docs.amazon.com/pricing"
+ },
+ {
+  "n": 50,
+  "app": "fanbasis",
+  "category": "5. Ecommerce",
+  "hint": "fanbasis.com",
+  "what": "Multi-gateway payment SDK for Laravel. Fanbasis, PremiumPay, Match2Pay \u2014 one interface for any gateway. - laravel-payments/docs/gateways/fanbasis.md at main \u00b7 subtain-haider/larave",
+  "auth": [
+   "API key",
+   "HMAC / signed request"
+  ],
+  "gating": "unknown",
+  "api": {
+   "styles": [
+    "webhooks"
+   ],
+   "endpoint_mentions": 0,
+   "breadth": "small",
+   "mcp": false
+  },
+  "verdict": "unclear",
+  "blocker": "auth and access documented but no public self-serve path found",
+  "confidence": 0.75,
+  "agreement": 0.0,
+  "docs_url": "https://github.com/subtain-haider/laravel-payments/blob/main/docs/gateways/fanbasis.md",
+  "pages_used": [
+   "https://github.com/subtain-haider/laravel-payments/blob/main/docs/gateways/fanbasis.md"
+  ],
+  "pricing_used": null
+ },
+ {
+  "n": 51,
+  "app": "DataForSEO",
+  "category": "6. Data, SEO and Scraping",
+  "hint": "docs.dataforseo.com",
+  "what": "Authentication: request parameters, response fields and code examples.Authentication # Instead of 'login' and 'password' use your credentials from https://app.dataforseo.com/api-ac",
+  "auth": [
+   "API key",
+   "Basic auth"
+  ],
+  "gating": "trial-then-paid",
+  "api": {
+   "styles": [
+    "REST",
+    "webhooks"
+   ],
+   "endpoint_mentions": 7,
+   "breadth": "small",
+   "mcp": false
+  },
+  "verdict": "buildable",
+  "blocker": "",
+  "confidence": 0.9,
+  "agreement": 0.0,
+  "docs_url": "https://docs.dataforseo.com/v3/auth/",
+  "pages_used": [
+   "https://docs.dataforseo.com/v3/auth/",
+   "https://dataforseo.com/help-center/how-to-authenticate-with-dataforseo-google-search-serp-api-api-key-setup-and-code-examples",
+   "https://dataforseo.com/help-center/account-and-api-key-security"
+  ],
+  "pricing_used": null
+ },
+ {
+  "n": 52,
+  "app": "SE Ranking",
+  "category": "6. Data, SEO and Scraping",
+  "hint": "seranking.com/api",
+  "what": "Claude SEO Skills \u2014 production Claude Agent Skills for the SE Ranking MCP server. Content briefs, AI Search share of voice, audits, backlink gaps, keyword clusters, schema, sitemap",
+  "auth": [
+   "API key",
+   "OAuth 2.0",
+   "Bearer token"
+  ],
+  "gating": "partner-or-contact-sales",
+  "api": {
+   "styles": [
+    "REST"
+   ],
+   "endpoint_mentions": 22,
+   "breadth": "medium",
+   "mcp": true
+  },
+  "verdict": "gated",
+  "blocker": "credentials need a paid plan, partnership or admin approval",
+  "confidence": 0.95,
+  "agreement": 0.5,
+  "docs_url": "https://github.com/seranking/seo-skills/blob/main/skills/seo-api/references/auth-and-keys.md",
+  "pages_used": [
+   "https://github.com/seranking/seo-skills/blob/main/skills/seo-api/references/auth-and-keys.md",
+   "https://seranking.com/api/data/getting-started/",
+   "https://seranking.com/api/project/getting-started/"
+  ],
+  "pricing_used": "https://seranking.com/pricing"
+ },
+ {
+  "n": 53,
+  "app": "Ahrefs",
+  "category": "6. Data, SEO and Scraping",
+  "hint": "ahrefs.com/api",
+  "what": "Access Ahrefs marketing and search data through our APIs and developer tools to build custom integrations and workflows.",
+  "auth": [
+   "API key",
+   "OAuth 2.0",
+   "Bearer token"
+  ],
+  "gating": "partner-or-contact-sales",
+  "api": {
+   "styles": [
+    "REST"
+   ],
+   "endpoint_mentions": 5,
+   "breadth": "small",
+   "mcp": false
+  },
+  "verdict": "gated",
+  "blocker": "credentials need a paid plan, partnership or admin approval",
+  "confidence": 0.9,
+  "agreement": 0.0,
+  "docs_url": "https://docs.ahrefs.com/",
+  "pages_used": [
+   "https://docs.ahrefs.com/",
+   "https://docs.ahrefs.com/en/api/reference/subscription-info/get-limits-and-usage"
+  ],
+  "pricing_used": "https://ahrefs.com/pricing"
+ },
+ {
+  "n": 54,
+  "app": "MrScraper",
+  "category": "6. Data, SEO and Scraping",
+  "hint": "docs.mrscraper.com",
+  "what": "Learn how to authenticate requests to the MrScraper API using API tokens and request headers.",
+  "auth": [
+   "API key",
+   "Bearer token"
+  ],
+  "gating": "unknown",
+  "api": {
+   "styles": [
+    "REST"
+   ],
+   "endpoint_mentions": 9,
+   "breadth": "small",
+   "mcp": false
+  },
+  "verdict": "unclear",
+  "blocker": "auth and access documented but no public self-serve path found",
+  "confidence": 0.85,
+  "agreement": 1.0,
+  "docs_url": "https://docs.mrscraper.com/docs/api/authentication",
+  "pages_used": [
+   "https://docs.mrscraper.com/docs/api/authentication",
+   "https://docs.mrscraper.com/docs/api/v3/authentication/verify-token",
+   "https://docs.mrscraper.com/docs/api/overview"
+  ],
+  "pricing_used": null
+ },
+ {
+  "n": 55,
+  "app": "Apify",
+  "category": "6. Data, SEO and Scraping",
+  "hint": "docs.apify.com",
+  "what": "The Apify API (version 2) provides programmatic access to the [Apify",
+  "auth": [
+   "API key",
+   "Bearer token",
+   "Personal access token"
+  ],
+  "gating": "trial-then-paid",
+  "api": {
+   "styles": [
+    "REST",
+    "webhooks"
+   ],
+   "endpoint_mentions": 6,
+   "breadth": "small",
+   "mcp": false
+  },
+  "verdict": "buildable",
+  "blocker": "",
+  "confidence": 0.97,
+  "agreement": 1.0,
+  "docs_url": "https://docs.apify.com/api/v2",
+  "pages_used": [
+   "https://docs.apify.com/api/v2",
+   "https://docs.apify.com/account/api-tokens",
+   "https://docs.apify.com/integrations/api"
+  ],
+  "pricing_used": null
+ },
+ {
+  "n": 56,
+  "app": "Firecrawl",
+  "category": "6. Data, SEO and Scraping",
+  "hint": "firecrawl.dev",
+  "what": "Choose between API keys, hosted MCP and OAuth for calling Firecrawl",
+  "auth": [
+   "API key",
+   "OAuth 2.0",
+   "Bearer token"
+  ],
+  "gating": "partner-or-contact-sales",
+  "api": {
+   "styles": [
+    "REST",
+    "webhooks"
+   ],
+   "endpoint_mentions": 25,
+   "breadth": "medium",
+   "mcp": true
+  },
+  "verdict": "gated",
+  "blocker": "credentials need a paid plan, partnership or admin approval",
+  "confidence": 0.95,
+  "agreement": 0.5,
+  "docs_url": "https://docs.firecrawl.dev/authentication",
+  "pages_used": [
+   "https://docs.firecrawl.dev/authentication",
+   "https://docs.firecrawl.dev/api-reference/v2-introduction",
+   "https://docs.firecrawl.dev/api-reference/errors"
+  ],
+  "pricing_used": "https://firecrawl.dev/pricing"
+ },
+ {
+  "n": 57,
+  "app": "Bright Data",
+  "category": "6. Data, SEO and Scraping",
+  "hint": "brightdata.com",
+  "what": "Authenticate with Bright Data using 1 of 2 methods: API Access with an API key or Native Access with proxy username and password. Billed at the same rate.",
+  "auth": [
+   "API key",
+   "Bearer token"
+  ],
+  "gating": "self-serve",
+  "api": {
+   "styles": [
+    "REST",
+    "webhooks"
+   ],
+   "endpoint_mentions": 3,
+   "breadth": "small",
+   "mcp": true
+  },
+  "verdict": "buildable",
+  "blocker": "",
+  "confidence": 0.97,
+  "agreement": 1.0,
+  "docs_url": "https://docs.brightdata.com/api-reference/authentication",
+  "pages_used": [
+   "https://docs.brightdata.com/api-reference/authentication",
+   "https://docs.brightdata.com/quickstart",
+   "https://docs.brightdata.com/products/serp-api/send-your-first-request"
+  ],
+  "pricing_used": "https://brightdata.com/pricing"
+ },
+ {
+  "n": 58,
+  "app": "Sherlock",
+  "category": "6. Data, SEO and Scraping",
+  "hint": "github.com/sherlock-project/sherlock",
+  "what": "Connect an AI client to Sherlock through the MCP server and analyze logs, traces, and metrics in conversation.",
+  "auth": [
+   "OAuth 2.0",
+   "Bearer token"
+  ],
+  "gating": "trial-then-paid",
+  "api": {
+   "styles": [
+    "REST"
+   ],
+   "endpoint_mentions": 0,
+   "breadth": "small",
+   "mcp": true
+  },
+  "verdict": "buildable",
+  "blocker": "",
+  "confidence": 0.9,
+  "agreement": 0.0,
+  "docs_url": "https://docs.sherlocklabs.dev/explore/mcp",
+  "pages_used": [
+   "https://docs.sherlocklabs.dev/explore/mcp",
+   "https://docs.sherlocklabs.dev/get-started/getting-started"
+  ],
+  "pricing_used": "https://github.com/pricing"
+ },
+ {
+  "n": 59,
+  "app": "waterfall.io (contact/company intel)",
+  "category": "6. Data, SEO and Scraping",
+  "hint": "waterfall.io (contact/company intel)",
+  "what": "Get access to the Waterfall API, send your API key in the x-api-key header, and manage keys for separate workflows.",
+  "auth": [
+   "API key"
+  ],
+  "gating": "unknown",
+  "api": {
+   "styles": [
+    "REST",
+    "webhooks"
+   ],
+   "endpoint_mentions": 3,
+   "breadth": "small",
+   "mcp": false
+  },
+  "verdict": "unclear",
+  "blocker": "auth and access documented but no public self-serve path found",
+  "confidence": 0.85,
+  "agreement": 1.0,
+  "docs_url": "https://docs.waterfall.io/v1/authentication",
+  "pages_used": [
+   "https://docs.waterfall.io/v1/authentication",
+   "https://docs.waterfall.io/v1/overview",
+   "https://docs.waterfall.io/v1/quickstart"
+  ],
+  "pricing_used": "https://waterfall.io/pricing"
+ },
+ {
+  "n": 60,
+  "app": "Clay",
+  "category": "6. Data, SEO and Scraping",
+  "hint": "clay.com",
+  "what": "Authenticate requests with a Clay API key.",
+  "auth": [
+   "API key"
+  ],
+  "gating": "self-serve",
+  "api": {
+   "styles": [
+    "REST",
+    "webhooks"
+   ],
+   "endpoint_mentions": 8,
+   "breadth": "small",
+   "mcp": false
+  },
+  "verdict": "buildable",
+  "blocker": "",
+  "confidence": 0.95,
+  "agreement": 0.5,
+  "docs_url": "https://developers.clay.com/public-api/authentication",
+  "pages_used": [
+   "https://developers.clay.com/public-api/authentication",
+   "https://developers.clay.com/api-reference/me/get-the-authenticated-user",
+   "https://developers.clay.com/quickstart"
+  ],
+  "pricing_used": "https://clay.com/pricing"
+ },
+ {
+  "n": 61,
+  "app": "GitHub",
+  "category": "7. Developer, Infra and Data platforms",
+  "hint": "docs.github.com/rest",
+  "verdict": "blocked",
+  "blocker": "no public documentation found by the agent",
+  "auth": [],
+  "gating": "unknown",
+  "api": {
+   "styles": [],
+   "breadth": "unknown",
+   "mcp": false
+  },
+  "confidence": 0.0,
+  "agreement": 0.0,
+  "docs_url": "",
+  "pricing_used": null
+ },
+ {
+  "n": 62,
+  "app": "Vercel",
+  "category": "7. Developer, Infra and Data platforms",
+  "hint": "vercel.com/docs/rest-api",
+  "what": "Creates and returns a new authentication token for the currently authenticated User. The `bearerToken` property is only provided once, in the response body, so be sure to save it o",
+  "auth": [
+   "Bearer token",
+   "OAuth 2.0",
+   "SAML / SSO"
+  ],
+  "gating": "trial-then-paid",
+  "api": {
+   "styles": [
+    "REST",
+    "webhooks"
+   ],
+   "endpoint_mentions": 6,
+   "breadth": "small",
+   "mcp": false
+  },
+  "verdict": "buildable",
+  "blocker": "",
+  "confidence": 0.97,
+  "agreement": 1.0,
+  "docs_url": "https://vercel.com/docs/rest-api/authentication/create-an-auth-token",
+  "pages_used": [
+   "https://vercel.com/docs/rest-api/authentication/create-an-auth-token",
+   "https://vercel.com/docs/rest-api",
+   "https://vercel.com/docs/rest-api/sdk"
+  ],
+  "pricing_used": "https://vercel.com/pricing"
+ },
+ {
+  "n": 63,
+  "app": "Netlify",
+  "category": "7. Developer, Infra and Data platforms",
+  "hint": "docs.netlify.com/api",
+  "what": "Learn how to use Netlify's API to generate Personal Access Tokens (PATs) on behalf of your application's users.",
+  "auth": [
+   "OAuth 2.0",
+   "Personal access token",
+   "Bearer token"
+  ],
+  "gating": "self-serve",
+  "api": {
+   "styles": [
+    "REST",
+    "webhooks"
+   ],
+   "endpoint_mentions": 112,
+   "breadth": "medium",
+   "mcp": false
+  },
+  "verdict": "buildable",
+  "blocker": "",
+  "confidence": 0.95,
+  "agreement": 0.5,
+  "docs_url": "https://developers.netlify.com/guides/generating-personal-access-tokens-with-netlify-oauth/",
+  "pages_used": [
+   "https://developers.netlify.com/guides/generating-personal-access-tokens-with-netlify-oauth/",
+   "https://docs.netlify.com/api-and-cli-guides/api-guides/get-started-with-api/",
+   "https://developers.netlify.com/guides/deploying-sites-from-ai-tools/"
+  ],
+  "pricing_used": "https://docs.netlify.com/pricing"
+ },
+ {
+  "n": 64,
+  "app": "Cloudflare",
+  "category": "7. Developer, Infra and Data platforms",
+  "hint": "developers.cloudflare.com/api",
+  "what": "Set up authentication for the Cloudflare API by creating API tokens, retrieving API keys, or configuring Origin CA keys.",
+  "auth": [
+   "API key",
+   "OAuth 2.0",
+   "Bearer token"
+  ],
+  "gating": "partner-or-contact-sales",
+  "api": {
+   "styles": [
+    "REST",
+    "GraphQL"
+   ],
+   "endpoint_mentions": 18,
+   "breadth": "small",
+   "mcp": true
+  },
+  "verdict": "gated",
+  "blocker": "credentials need a paid plan, partnership or admin approval",
+  "confidence": 0.97,
+  "agreement": 1.0,
+  "docs_url": "https://developers.cloudflare.com/fundamentals/api/get-started/",
+  "pages_used": [
+   "https://developers.cloudflare.com/fundamentals/api/get-started/",
+   "https://developers.cloudflare.com/fundamentals/api/get-started/create-token/",
+   "https://developers.cloudflare.com/fundamentals/api/how-to/make-api-calls/"
+  ],
+  "pricing_used": null
+ },
+ {
+  "n": 65,
+  "app": "Supabase",
+  "category": "7. Developer, Infra and Data platforms",
+  "hint": "supabase.com/docs",
+  "what": "Use Supabase to authenticate and authorize your users.",
+  "auth": [
+   "API key",
+   "JWT",
+   "OAuth 2.0"
+  ],
+  "gating": "trial-then-paid",
+  "api": {
+   "styles": [
+    "REST",
+    "GraphQL",
+    "webhooks"
+   ],
+   "endpoint_mentions": 0,
+   "breadth": "small",
+   "mcp": true
+  },
+  "verdict": "buildable",
+  "blocker": "",
+  "confidence": 0.9,
+  "agreement": 0.0,
+  "docs_url": "https://supabase.com/docs/guides/auth",
+  "pages_used": [
+   "https://supabase.com/docs/guides/auth",
+   "https://supabase.com/docs/guides/functions/auth-headers"
+  ],
+  "pricing_used": "https://supabase.com/pricing"
+ },
+ {
+  "n": 66,
+  "app": "Neo4j",
+  "category": "7. Developer, Infra and Data platforms",
+  "hint": "neo4j.com/docs/api",
+  "what": "Authorize requests - Query API",
+  "auth": [
+   "Bearer token",
+   "Basic auth",
+   "SAML / SSO"
+  ],
+  "gating": "partner-or-contact-sales",
+  "api": {
+   "styles": [
+    "REST",
+    "GraphQL"
+   ],
+   "endpoint_mentions": 0,
+   "breadth": "small",
+   "mcp": true
+  },
+  "verdict": "gated",
+  "blocker": "credentials need a paid plan, partnership or admin approval",
+  "confidence": 0.95,
+  "agreement": 0.5,
+  "docs_url": "https://neo4j.com/docs/query-api/current/authentication-authorization/",
+  "pages_used": [
+   "https://neo4j.com/docs/query-api/current/authentication-authorization/",
+   "https://neo4j.com/docs/api/python-driver/current/api.html",
+   "https://neo4j.com/docs/developer-manual/current/http-api/authentication/"
+  ],
+  "pricing_used": "https://neo4j.com/pricing"
+ },
+ {
+  "n": 67,
+  "app": "Snowflake",
+  "category": "7. Developer, Infra and Data platforms",
+  "hint": "docs.snowflake.com",
+  "what": "",
+  "auth": [
+   "JWT",
+   "OAuth 2.0",
+   "Bearer token"
+  ],
+  "gating": "trial-then-paid",
+  "api": {
+   "styles": [
+    "REST"
+   ],
+   "endpoint_mentions": 6,
+   "breadth": "small",
+   "mcp": false
+  },
+  "verdict": "buildable",
+  "blocker": "",
+  "confidence": 0.95,
+  "agreement": 0.5,
+  "docs_url": "https://docs.snowflake.com/en/developer-guide/snowflake-rest-api/authentication",
+  "pages_used": [
+   "https://docs.snowflake.com/en/developer-guide/snowflake-rest-api/authentication",
+   "https://docs.snowflake.com/en/developer-guide/sql-api/authenticating",
+   "https://docs.snowflake.com/en/user-guide/programmatic-access-tokens"
+  ],
+  "pricing_used": null
+ },
+ {
+  "n": 68,
+  "app": "MongoDB Atlas",
+  "category": "7. Developer, Infra and Data platforms",
+  "hint": "mongodb.com/docs/atlas/api",
+  "what": "Learn how to authenticate Atlas Administration API requests using Service Accounts with OAuth 2.0 or API Keys with HTTP Digest Authentication to manage Atlas.",
+  "auth": [
+   "API key",
+   "OAuth 2.0",
+   "Bearer token"
+  ],
+  "gating": "self-serve",
+  "api": {
+   "styles": [
+    "REST",
+    "GraphQL"
+   ],
+   "endpoint_mentions": 2,
+   "breadth": "small",
+   "mcp": false
+  },
+  "verdict": "buildable",
+  "blocker": "",
+  "confidence": 0.95,
+  "agreement": 0.5,
+  "docs_url": "https://www.mongodb.com/docs/atlas/api/api-authentication/",
+  "pages_used": [
+   "https://www.mongodb.com/docs/atlas/api/api-authentication/",
+   "https://www.mongodb.com/docs/api/doc/atlas-admin-api-v2/authentication",
+   "https://www.mongodb.com/docs/api/doc/atlas-admin-api-v2"
+  ],
+  "pricing_used": "https://mongodb.com/pricing"
+ },
+ {
+  "n": 69,
+  "app": "Datadog",
+  "category": "7. Developer, Infra and Data platforms",
+  "hint": "docs.datadoghq.com/api",
+  "what": "All requests to Datadog\u00e2\u0080\u0099s API must be authenticated.",
+  "auth": [
+   "API key",
+   "OAuth 2.0",
+   "SAML / SSO"
+  ],
+  "gating": "self-serve",
+  "api": {
+   "styles": [
+    "REST",
+    "webhooks"
+   ],
+   "endpoint_mentions": 11,
+   "breadth": "small",
+   "mcp": true
+  },
+  "verdict": "buildable",
+  "blocker": "",
+  "confidence": 0.97,
+  "agreement": 1.0,
+  "docs_url": "https://docs.datadoghq.com/api/latest/authentication",
+  "pages_used": [
+   "https://docs.datadoghq.com/api/latest/authentication",
+   "https://docs.datadoghq.com/account_management/api-app-keys/"
+  ],
+  "pricing_used": null
+ },
+ {
+  "n": 70,
+  "app": "Sentry",
+  "category": "7. Developer, Infra and Data platforms",
+  "hint": "docs.sentry.io/api",
+  "what": "Learn about the different kinds of Auth Tokens Sentry provides, and when to use which.",
+  "auth": [
+   "OAuth 2.0",
+   "Bearer token",
+   "API key"
+  ],
+  "gating": "trial-then-paid",
+  "api": {
+   "styles": [
+    "REST"
+   ],
+   "endpoint_mentions": 0,
+   "breadth": "small",
+   "mcp": false
+  },
+  "verdict": "buildable",
+  "blocker": "",
+  "confidence": 0.9,
+  "agreement": 0.0,
+  "docs_url": "https://docs.sentry.io/api/auth/",
+  "pages_used": [
+   "https://docs.sentry.io/api/auth/",
+   "https://docs.sentry.io/api/guides/create-auth-token/",
+   "https://docs.sentry.io/account/auth-tokens/"
+  ],
+  "pricing_used": "https://docs.sentry.io/pricing"
+ },
+ {
+  "n": 71,
+  "app": "Notion",
+  "category": "8. Productivity and Project Management",
+  "hint": "developers.notion.com",
+  "what": "Learn how to authenticate your connection requests using bearer tokens.",
+  "auth": [
+   "OAuth 2.0",
+   "Bearer token",
+   "API key"
+  ],
+  "gating": "self-serve",
+  "api": {
+   "styles": [
+    "REST",
+    "webhooks"
+   ],
+   "endpoint_mentions": 24,
+   "breadth": "medium",
+   "mcp": false
+  },
+  "verdict": "buildable",
+  "blocker": "",
+  "confidence": 0.95,
+  "agreement": 0.5,
+  "docs_url": "https://developers.notion.com/reference/authentication",
+  "pages_used": [
+   "https://developers.notion.com/reference/authentication",
+   "https://developers.notion.com/guides/authorization/overview",
+   "https://developers.notion.com/reference/create-a-token"
+  ],
+  "pricing_used": null
+ },
+ {
+  "n": 72,
+  "app": "Airtable",
+  "category": "8. Productivity and Project Management",
+  "hint": "airtable.com/developers",
+  "verdict": "blocked",
+  "blocker": "no public documentation found by the agent",
+  "auth": [],
+  "gating": "unknown",
+  "api": {
+   "styles": [],
+   "breadth": "unknown",
+   "mcp": false
+  },
+  "confidence": 0.0,
+  "agreement": 0.0,
+  "docs_url": "",
+  "pricing_used": "https://airtable.com/pricing"
+ },
+ {
+  "n": 73,
+  "app": "Linear",
+  "category": "8. Productivity and Project Management",
+  "hint": "developers.linear.app",
+  "what": "Linear supports OAuth2 authentication, which is recommended if you\u2019re building applications to integrate with Linear.",
+  "auth": [
+   "OAuth 2.0",
+   "Bearer token",
+   "API key"
+  ],
+  "gating": "unknown",
+  "api": {
+   "styles": [
+    "REST",
+    "GraphQL",
+    "webhooks"
+   ],
+   "endpoint_mentions": 0,
+   "breadth": "small",
+   "mcp": true
+  },
+  "verdict": "unclear",
+  "blocker": "auth and access documented but no public self-serve path found",
+  "confidence": 0.85,
+  "agreement": 1.0,
+  "docs_url": "https://linear.app/developers/oauth-2-0-authentication",
+  "pages_used": [
+   "https://linear.app/developers/oauth-2-0-authentication",
+   "https://linear.app/developers/graphql",
+   "https://linear.app/docs/api-and-webhooks"
+  ],
+  "pricing_used": "https://developers.linear.app/pricing"
+ },
+ {
+  "n": 74,
+  "app": "Jira",
+  "category": "8. Productivity and Project Management",
+  "hint": "developer.atlassian.com",
+  "what": "",
+  "auth": [
+   "OAuth 2.0",
+   "API key",
+   "Basic auth"
+  ],
+  "gating": "unknown",
+  "api": {
+   "styles": [
+    "REST"
+   ],
+   "endpoint_mentions": 3,
+   "breadth": "small",
+   "mcp": false
+  },
+  "verdict": "unclear",
+  "blocker": "auth and access documented but no public self-serve path found",
+  "confidence": 0.8,
+  "agreement": 0.5,
+  "docs_url": "https://developer.atlassian.com/cloud/jira/platform/basic-auth-for-rest-apis/",
+  "pages_used": [
+   "https://developer.atlassian.com/cloud/jira/platform/basic-auth-for-rest-apis/",
+   "https://developer.atlassian.com/cloud/jira/software/rest/intro/",
+   "https://developer.atlassian.com/cloud/jira/platform/oauth-2-3lo-apps/"
+  ],
+  "pricing_used": null
+ },
+ {
+  "n": 75,
+  "app": "Asana",
+  "category": "8. Productivity and Project Management",
+  "hint": "developers.asana.com",
+  "what": "Asana\u2019s API has several options for authenticating. The purpose of your app, who uses it, and its features will dictate the method of auth that\u2019s best for your app. Here are the va",
+  "auth": [
+   "OAuth 2.0",
+   "Personal access token",
+   "Bearer token"
+  ],
+  "gating": "trial-then-paid",
+  "api": {
+   "styles": [
+    "REST",
+    "webhooks"
+   ],
+   "endpoint_mentions": 1,
+   "breadth": "small",
+   "mcp": true
+  },
+  "verdict": "buildable",
+  "blocker": "",
+  "confidence": 0.95,
+  "agreement": 0.5,
+  "docs_url": "https://developers.asana.com/docs/authentication",
+  "pages_used": [
+   "https://developers.asana.com/docs/authentication",
+   "https://developers.asana.com/docs/oauth",
+   "https://developers.asana.com/docs/personal-access-token"
+  ],
+  "pricing_used": null
+ },
+ {
+  "n": 76,
+  "app": "developer.monday.com",
+  "category": "8. Productivity and Project Management",
+  "hint": "developer.monday.com",
+  "what": "Learn how monday.com personal API tokens work, how to access your token in the Developer Center, and how to authenticate GraphQL requests.",
+  "auth": [
+   "API key",
+   "OAuth 2.0",
+   "Personal access token"
+  ],
+  "gating": "self-serve",
+  "api": {
+   "styles": [
+    "REST",
+    "GraphQL",
+    "webhooks"
+   ],
+   "endpoint_mentions": 0,
+   "breadth": "small",
+   "mcp": true
+  },
+  "verdict": "buildable",
+  "blocker": "",
+  "confidence": 0.95,
+  "agreement": 0.5,
+  "docs_url": "https://developer.monday.com/api-reference/docs/authentication",
+  "pages_used": [
+   "https://developer.monday.com/api-reference/docs/authentication",
+   "https://developer.monday.com/api-reference/docs/mcp-api-token",
+   "https://developer.monday.com/apps/docs/choosing-auth"
+  ],
+  "pricing_used": "https://developer.monday.com/pricing"
+ },
+ {
+  "n": 77,
+  "app": "ClickUp",
+  "category": "8. Productivity and Project Management",
+  "hint": "clickup.com/api",
+  "what": "Authenticate to the ClickUp API using a personal token or OAuth.",
+  "auth": [
+   "OAuth 2.0",
+   "API key",
+   "Personal access token"
+  ],
+  "gating": "trial-then-paid",
+  "api": {
+   "styles": [
+    "REST",
+    "webhooks"
+   ],
+   "endpoint_mentions": 1,
+   "breadth": "small",
+   "mcp": true
+  },
+  "verdict": "buildable",
+  "blocker": "",
+  "confidence": 0.9,
+  "agreement": 0.0,
+  "docs_url": "https://developer.clickup.com/docs/authentication",
+  "pages_used": [
+   "https://developer.clickup.com/docs/authentication",
+   "https://developer.clickup.com/docs/Getting%20Started",
+   "https://developer.clickup.com/docs/trytheapi"
+  ],
+  "pricing_used": "https://clickup.com/pricing"
+ },
+ {
+  "n": 78,
+  "app": "Coda",
+  "category": "8. Productivity and Project Management",
+  "hint": "coda.io/developers",
+  "what": "Coda secures its APIs with http across 1 declared security scheme, as derived from its OpenAPI definitions.",
+  "auth": [
+   "API key",
+   "Bearer token",
+   "OAuth 2.0"
+  ],
+  "gating": "self-serve",
+  "api": {
+   "styles": [
+    "REST",
+    "GraphQL",
+    "webhooks"
+   ],
+   "endpoint_mentions": 168,
+   "breadth": "large",
+   "mcp": true
+  },
+  "verdict": "buildable",
+  "blocker": "",
+  "confidence": 0.9,
+  "agreement": 0.0,
+  "docs_url": "https://apis.io/security/coda/coda-authentication/",
+  "pages_used": [
+   "https://apis.io/security/coda/coda-authentication/",
+   "https://docs.superhuman.com/developers/apis/v1"
+  ],
+  "pricing_used": "https://coda.io/pricing"
+ },
+ {
+  "n": 79,
+  "app": "Smartsheet",
+  "category": "8. Productivity and Project Management",
+  "hint": "smartsheet.com/developers",
+  "what": "",
+  "auth": [
+   "OAuth 2.0",
+   "API key",
+   "Bearer token"
+  ],
+  "gating": "partner-or-contact-sales",
+  "api": {
+   "styles": [
+    "REST",
+    "webhooks"
+   ],
+   "endpoint_mentions": 6,
+   "breadth": "small",
+   "mcp": true
+  },
+  "verdict": "gated",
+  "blocker": "credentials need a paid plan, partnership or admin approval",
+  "confidence": 0.9,
+  "agreement": 0.0,
+  "docs_url": "https://developers.smartsheet.com/api/smartsheet/guides/basics/authentication",
+  "pages_used": [
+   "https://developers.smartsheet.com/api/smartsheet/guides/basics/authentication",
+   "https://developers.smartsheet.com/api/smartsheet/guides/advanced-topics/oauth",
+   "https://developers.smartsheet.com/api/smartsheet/guides/getting-started"
+  ],
+  "pricing_used": "https://smartsheet.com/pricing"
+ },
+ {
+  "n": 80,
+  "app": "Harvest",
+  "category": "8. Productivity and Project Management",
+  "hint": "harvestapp.com (help.getharvest.com/api-v2)",
+  "what": "Introduction",
+  "auth": [
+   "OAuth 2.0",
+   "Personal access token",
+   "Bearer token"
+  ],
+  "gating": "unknown",
+  "api": {
+   "styles": [
+    "REST"
+   ],
+   "endpoint_mentions": 12,
+   "breadth": "small",
+   "mcp": false
+  },
+  "verdict": "unclear",
+  "blocker": "auth and access documented but no public self-serve path found",
+  "confidence": 0.85,
+  "agreement": 1.0,
+  "docs_url": "https://help.getharvest.com/api-v2/authentication-api/authentication/authentication/",
+  "pages_used": [
+   "https://help.getharvest.com/api-v2/authentication-api/authentication/authentication/",
+   "https://help.getharvest.com/api-v2/authentication-api/",
+   "https://help.getharvest.com/api-v2/introduction/overview/general/"
+  ],
+  "pricing_used": null
+ },
+ {
+  "n": 81,
+  "app": "Stripe",
+  "category": "9. Finance and Fintech",
+  "hint": "stripe.com/docs/api",
+  "what": "Select the API authentication method that works best for your app's use case.",
+  "auth": [
+   "API key",
+   "OAuth 2.0",
+   "Basic auth"
+  ],
+  "gating": "partner-or-contact-sales",
+  "api": {
+   "styles": [
+    "REST",
+    "webhooks"
+   ],
+   "endpoint_mentions": 2,
+   "breadth": "small",
+   "mcp": true
+  },
+  "verdict": "gated",
+  "blocker": "credentials need a paid plan, partnership or admin approval",
+  "confidence": 0.9,
+  "agreement": 0.0,
+  "docs_url": "https://docs.stripe.com/api/authentication",
+  "pages_used": [
+   "https://docs.stripe.com/api/authentication",
+   "https://docs.stripe.com/stripe-apps/api-authentication",
+   "https://docs.stripe.com/keys"
+  ],
+  "pricing_used": "https://stripe.com/pricing"
+ },
+ {
+  "n": 82,
+  "app": "Plaid",
+  "category": "9. Finance and Fintech",
+  "hint": "plaid.com/docs",
+  "what": "API reference for endpoints and webhooks associated with the Plaid Auth product.",
+  "auth": [
+   "OAuth 2.0",
+   "API key"
+  ],
+  "gating": "trial-then-paid",
+  "api": {
+   "styles": [
+    "REST",
+    "webhooks"
+   ],
+   "endpoint_mentions": 3,
+   "breadth": "small",
+   "mcp": true
+  },
+  "verdict": "buildable",
+  "blocker": "",
+  "confidence": 0.95,
+  "agreement": 0.5,
+  "docs_url": "https://plaid.com/docs/api/products/auth/",
+  "pages_used": [
+   "https://plaid.com/docs/api/products/auth/",
+   "https://plaid.com/docs/api/",
+   "https://plaid.com/docs/api/items/"
+  ],
+  "pricing_used": "https://plaid.com/pricing"
+ },
+ {
+  "n": 83,
+  "app": "Binance",
+  "category": "9. Finance and Fintech",
+  "hint": "binance-docs.github.io",
+  "verdict": "blocked",
+  "blocker": "no public documentation found by the agent",
+  "auth": [],
+  "gating": "unknown",
+  "api": {
+   "styles": [],
+   "breadth": "unknown",
+   "mcp": false
+  },
+  "confidence": 0.0,
+  "agreement": 0.0,
+  "docs_url": "",
+  "pricing_used": null
+ },
+ {
+  "n": 84,
+  "app": "Paygent Connect",
+  "category": "9. Finance and Fintech",
+  "hint": "",
+  "what": "The self-read: the app's own registration, answered to the credential the app already holds. Registration metadata only \u2014 the values the developer registered, plus the console orig",
+  "auth": [
+   "API key",
+   "OAuth 2.0"
+  ],
+  "gating": "trial-then-paid",
+  "api": {
+   "styles": [
+    "REST"
+   ],
+   "endpoint_mentions": 17,
+   "breadth": "small",
+   "mcp": true
+  },
+  "verdict": "buildable",
+  "blocker": "",
+  "confidence": 0.9,
+  "agreement": 0.0,
+  "docs_url": "https://paymanai.mintlify.app/api-reference/connect/read-your-own-registration-with-your-app-key",
+  "pages_used": [
+   "https://paymanai.mintlify.app/api-reference/connect/read-your-own-registration-with-your-app-key",
+   "https://paymanai.mintlify.app/reference/http-api",
+   "https://paymanai.mintlify.app/reference/keys"
+  ],
+  "pricing_used": null
+ },
+ {
+  "n": 85,
+  "app": "iPayX",
+  "category": "9. Finance and Fintech",
+  "hint": "ipayx.ai/docs",
+  "verdict": "blocked",
+  "blocker": "no public documentation found by the agent",
+  "auth": [],
+  "gating": "unknown",
+  "api": {
+   "styles": [],
+   "breadth": "unknown",
+   "mcp": false
+  },
+  "confidence": 0.0,
+  "agreement": 0.0,
+  "docs_url": "",
+  "pricing_used": "https://ipayx.ai/pricing"
+ },
+ {
+  "n": 86,
+  "app": "QuickBooks",
+  "category": "9. Finance and Fintech",
+  "hint": "developer.intuit.com",
+  "verdict": "blocked",
+  "blocker": "no public documentation found by the agent",
+  "auth": [],
+  "gating": "unknown",
+  "api": {
+   "styles": [],
+   "breadth": "unknown",
+   "mcp": false
+  },
+  "confidence": 0.0,
+  "agreement": 0.0,
+  "docs_url": "",
+  "pricing_used": null
+ },
+ {
+  "n": 87,
+  "app": "Xero",
+  "category": "9. Finance and Fintech",
+  "hint": "developer.xero.com",
+  "verdict": "blocked",
+  "blocker": "no public documentation found by the agent",
+  "auth": [],
+  "gating": "unknown",
+  "api": {
+   "styles": [],
+   "breadth": "unknown",
+   "mcp": false
+  },
+  "confidence": 0.0,
+  "agreement": 0.0,
+  "docs_url": "",
+  "pricing_used": "https://developer.xero.com/pricing"
+ },
+ {
+  "n": 88,
+  "app": "Brex",
+  "category": "9. Finance and Fintech",
+  "hint": "developer.brex.com",
+  "verdict": "blocked",
+  "blocker": "no public documentation found by the agent",
+  "auth": [],
+  "gating": "unknown",
+  "api": {
+   "styles": [],
+   "breadth": "unknown",
+   "mcp": false
+  },
+  "confidence": 0.0,
+  "agreement": 0.0,
+  "docs_url": "",
+  "pricing_used": null
+ },
+ {
+  "n": 89,
+  "app": "Ramp",
+  "category": "9. Finance and Fintech",
+  "hint": "docs.ramp.com",
+  "what": "",
+  "auth": [],
+  "gating": "unknown",
+  "api": {
+   "styles": [],
+   "endpoint_mentions": 6,
+   "breadth": "small",
+   "mcp": false
+  },
+  "verdict": "blocked",
+  "blocker": "no documented public API surface found",
+  "confidence": 0.55,
+  "agreement": 1.0,
+  "docs_url": "https://docs.ramp.com/developer-api/v1/authorization",
+  "pages_used": [
+   "https://docs.ramp.com/developer-api/v1/authorization",
+   "https://docs.ramp.com/developer-api/v1/api/authorization",
+   "https://docs.ramp.com/developer-api/v1/getting-started"
+  ],
+  "pricing_used": "https://docs.ramp.com/pricing"
+ },
+ {
+  "n": 90,
+  "app": "PitchBook",
+  "category": "9. Finance and Fintech",
+  "hint": "pitchbook.com (research API)",
+  "what": "Clianta guides and integration reference.",
+  "auth": [
+   "API key",
+   "Personal access token",
+   "OAuth 2.0"
+  ],
+  "gating": "trial-then-paid",
+  "api": {
+   "styles": [
+    "REST",
+    "GraphQL",
+    "webhooks"
+   ],
+   "endpoint_mentions": 2,
+   "breadth": "small",
+   "mcp": true
+  },
+  "verdict": "buildable",
+  "blocker": "",
+  "confidence": 0.9,
+  "agreement": 0.0,
+  "docs_url": "https://docs.clianta.com/integrations/generated/pitchbook",
+  "pages_used": [
+   "https://docs.clianta.com/integrations/generated/pitchbook",
+   "https://apis.io/security/pitchbook/pitchbook-authentication/",
+   "https://developers.frontegg.com/agen-for-work/connectors/marketplace/pitchbook"
+  ],
+  "pricing_used": null
+ },
+ {
+  "n": 91,
+  "app": "NotebookLM",
+  "category": "10. AI, Research and Media-native",
+  "hint": "cloud.google.com/gemini (Enterprise API)",
+  "what": "Authenticate requests to the Gemini Notebook API.",
+  "auth": [
+   "OAuth 2.0",
+   "Bearer token",
+   "API key"
+  ],
+  "gating": "self-serve",
+  "api": {
+   "styles": [
+    "REST"
+   ],
+   "endpoint_mentions": 8,
+   "breadth": "small",
+   "mcp": true
+  },
+  "verdict": "buildable",
+  "blocker": "",
+  "confidence": 0.9,
+  "agreement": 0.0,
+  "docs_url": "https://developers.google.com/notebook/docs/authentication",
+  "pages_used": [
+   "https://developers.google.com/notebook/docs/authentication",
+   "https://docs.cloud.google.com/gemini/enterprise/notebooklm-enterprise/docs/api-notebooks",
+   "https://docs.cloud.google.com/generative-ai-app-builder/docs/reference/rpc/google.cloud.notebooklm.v1alpha"
+  ],
+  "pricing_used": "https://cloud.google.com/pricing"
+ },
+ {
+  "n": 92,
+  "app": "Otter AI",
+  "category": "10. AI, Research and Media-native",
+  "hint": "help.otter.ai (MCP server)",
+  "what": "Client credentials in the request-body and HTTP Basic Auth are supported.",
+  "auth": [
+   "OAuth 2.0",
+   "Bearer token",
+   "HMAC / signed request"
+  ],
+  "gating": "trial-then-paid",
+  "api": {
+   "styles": [
+    "REST",
+    "webhooks"
+   ],
+   "endpoint_mentions": 8,
+   "breadth": "small",
+   "mcp": false
+  },
+  "verdict": "buildable",
+  "blocker": "",
+  "confidence": 0.95,
+  "agreement": 0.5,
+  "docs_url": "https://docs.connect.tryotter.com/guides/core-concepts/authentication/",
+  "pages_used": [
+   "https://docs.connect.tryotter.com/guides/core-concepts/authentication/",
+   "https://docs.connect.tryotter.com/api-reference/auth/requestToken/",
+   "https://docs.connect.tryotter.com/guides/getting-started/quickstart/"
+  ],
+  "pricing_used": null
+ },
+ {
+  "n": 93,
+  "app": "Fathom",
+  "category": "10. AI, Research and Media-native",
+  "hint": "fathom.video",
+  "what": "Authenticate with the Fathom SDKs using API keys",
+  "auth": [
+   "OAuth 2.0",
+   "Bearer token",
+   "API key"
+  ],
+  "gating": "trial-then-paid",
+  "api": {
+   "styles": [
+    "REST",
+    "webhooks"
+   ],
+   "endpoint_mentions": 4,
+   "breadth": "small",
+   "mcp": false
+  },
+  "verdict": "buildable",
+  "blocker": "",
+  "confidence": 0.95,
+  "agreement": 0.5,
+  "docs_url": "https://developers.fathom.ai/sdks/authentication",
+  "pages_used": [
+   "https://developers.fathom.ai/sdks/authentication",
+   "https://developers.fathom.ai/sdks/oauth",
+   "https://developers.fathom.ai/api-overview"
+  ],
+  "pricing_used": "https://fathom.video/pricing"
+ },
+ {
+  "n": 94,
+  "app": "Consensus",
+  "category": "10. AI, Research and Media-native",
+  "hint": "consensus.app (OAuth requested)",
+  "what": "Search over 400 million scholarly articles, including 350 million peer-reviewed research papers, with the Consensus REST API.",
+  "auth": [
+   "API key"
+  ],
+  "gating": "trial-then-paid",
+  "api": {
+   "styles": [
+    "REST"
+   ],
+   "endpoint_mentions": 25,
+   "breadth": "medium",
+   "mcp": true
+  },
+  "verdict": "buildable",
+  "blocker": "",
+  "confidence": 0.95,
+  "agreement": 0.5,
+  "docs_url": "https://docs.consensus.app/api-get-started",
+  "pages_used": [
+   "https://docs.consensus.app/api-get-started",
+   "https://docs.consensus.app/api-plans-and-access",
+   "https://docs.consensus.app/api-quickstart-search"
+  ],
+  "pricing_used": "https://consensus.app/pricing"
+ },
+ {
+  "n": 95,
+  "app": "Reducto",
+  "category": "10. AI, Research and Media-native",
+  "hint": "reducto.ai (document parsing)",
+  "what": "Parse your first PDF, scan, DOCX, or spreadsheet with the Reducto API in Python, Node.js, Go, or cURL in 5 minutes.",
+  "auth": [
+   "API key",
+   "OAuth 2.0"
+  ],
+  "gating": "partner-or-contact-sales",
+  "api": {
+   "styles": [
+    "REST",
+    "webhooks"
+   ],
+   "endpoint_mentions": 8,
+   "breadth": "small",
+   "mcp": true
+  },
+  "verdict": "gated",
+  "blocker": "credentials need a paid plan, partnership or admin approval",
+  "confidence": 0.95,
+  "agreement": 0.5,
+  "docs_url": "https://docs.reducto.ai/quickstart",
+  "pages_used": [
+   "https://docs.reducto.ai/quickstart",
+   "https://docs.reducto.ai/agent-guide",
+   "https://docs.reducto.ai/sdk/python/overview"
+  ],
+  "pricing_used": "https://reducto.ai/pricing"
+ },
+ {
+  "n": 96,
+  "app": "Devin",
+  "category": "10. AI, Research and Media-native",
+  "hint": "docs.devin.ai (MCP)",
+  "what": "Understand principals, tokens, and how to authenticate with the Devin API",
+  "auth": [
+   "API key",
+   "Personal access token",
+   "Bearer token"
+  ],
+  "gating": "unknown",
+  "api": {
+   "styles": [
+    "REST"
+   ],
+   "endpoint_mentions": 38,
+   "breadth": "medium",
+   "mcp": false
+  },
+  "verdict": "unclear",
+  "blocker": "auth and access documented but no public self-serve path found",
+  "confidence": 0.8,
+  "agreement": 0.5,
+  "docs_url": "https://docs.devin.ai/api-reference/authentication",
+  "pages_used": [
+   "https://docs.devin.ai/api-reference/authentication",
+   "https://docs.devin.ai/api-reference/personal-access-tokens",
+   "https://docs.devin.ai/api-reference/common-flows"
+  ],
+  "pricing_used": null
+ },
+ {
+  "n": 97,
+  "app": "higgsfield",
+  "category": "10. AI, Research and Media-native",
+  "hint": "higgsfield.ai/cli (content suite)",
+  "what": "Authenticate server-side API requests with your Higgsfield key and secret.",
+  "auth": [
+   "API key"
+  ],
+  "gating": "unknown",
+  "api": {
+   "styles": [
+    "REST",
+    "webhooks"
+   ],
+   "endpoint_mentions": 1,
+   "breadth": "small",
+   "mcp": false
+  },
+  "verdict": "unclear",
+  "blocker": "auth and access documented but no public self-serve path found",
+  "confidence": 0.85,
+  "agreement": 1.0,
+  "docs_url": "https://docs.higgsfield.ai/docs/authentication",
+  "pages_used": [
+   "https://docs.higgsfield.ai/docs/authentication",
+   "https://docs.higgsfield.ai/docs/api-reference/headers",
+   "https://docs.higgsfield.ai/docs/quickstart"
+  ],
+  "pricing_used": "https://higgsfield.ai/pricing"
+ },
+ {
+  "n": 98,
+  "app": "Mermaid CLI",
+  "category": "10. AI, Research and Media-native",
+  "hint": "github.com/mermaid-js/mermaid-cli",
+  "what": "Let Claude Code, Codex, Cursor and other coding agents validate, render, generate, store and share Mermaid diagrams through Mermaid API.",
+  "auth": [
+   "API key",
+   "Bearer token"
+  ],
+  "gating": "partner-or-contact-sales",
+  "api": {
+   "styles": [
+    "REST"
+   ],
+   "endpoint_mentions": 22,
+   "breadth": "medium",
+   "mcp": true
+  },
+  "verdict": "gated",
+  "blocker": "credentials need a paid plan, partnership or admin approval",
+  "confidence": 0.9,
+  "agreement": 0.0,
+  "docs_url": "https://mermaid.ai/docs/guides/mermaid-api-skill",
+  "pages_used": [
+   "https://mermaid.ai/docs/guides/mermaid-api-skill"
+  ],
+  "pricing_used": "https://github.com/pricing"
+ },
+ {
+  "n": 99,
+  "app": "YouTube Transcript",
+  "category": "10. AI, Research and Media-native",
+  "hint": "transcriptapi.com",
+  "what": "Authenticate YouTubeTranscriptAPI requests with a Bearer token: the tk_live_ key format, rotating keys without downtime, security tips, and 401 vs 402.",
+  "auth": [
+   "Bearer token",
+   "API key"
+  ],
+  "gating": "partner-or-contact-sales",
+  "api": {
+   "styles": [
+    "REST",
+    "webhooks"
+   ],
+   "endpoint_mentions": 111,
+   "breadth": "medium",
+   "mcp": true
+  },
+  "verdict": "gated",
+  "blocker": "credentials need a paid plan, partnership or admin approval",
+  "confidence": 0.97,
+  "agreement": 1.0,
+  "docs_url": "https://youtubetranscriptapi.com/docs/authentication",
+  "pages_used": [
+   "https://youtubetranscriptapi.com/docs/authentication",
+   "https://transcriptapi.com/docs/api/",
+   "https://transcriptapi.io/docs"
+  ],
+  "pricing_used": "https://transcriptapi.com/pricing"
+ },
+ {
+  "n": 100,
+  "app": "Grain",
+  "category": "10. AI, Research and Media-native",
+  "hint": "grain.com (meeting notes)",
+  "what": "Pull meeting recordings, transcripts, captions, and hooks from Grain across 22 endpoints. Built for AI agents via Jentic.",
+  "auth": [
+   "OAuth 2.0",
+   "Personal access token",
+   "Bearer token"
+  ],
+  "gating": "partner-or-contact-sales",
+  "api": {
+   "styles": [
+    "REST",
+    "webhooks"
+   ],
+   "endpoint_mentions": 63,
+   "breadth": "medium",
+   "mcp": true
+  },
+  "verdict": "gated",
+  "blocker": "credentials need a paid plan, partnership or admin approval",
+  "confidence": 0.95,
+  "agreement": 0.5,
+  "docs_url": "https://developers.grain.com/",
+  "pages_used": [
+   "https://developers.grain.com/",
+   "https://jentic.com/apis/grain.com/grain",
+   "https://support.grain.com/en/articles/18792556-grain-api"
+  ],
+  "pricing_used": "https://grain.com/pricing"
+ }
+]

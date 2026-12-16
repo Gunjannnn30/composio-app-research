@@ -1,0 +1,3474 @@
+[
+ {
+  "n": 1,
+  "app": "Salesforce",
+  "category": "1. CRM and Sales",
+  "hint": "salesforce.com",
+  "what": "Salesforce is the #1 AI CRM, helping companies connect with customers in a whole new way \u2014 uniting the data, apps, and agents that run the business.",
+  "auth": [],
+  "auth_evidence": {},
+  "gating": "self-serve",
+  "gating_evidence": "https://salesforce.com",
+  "gating_stats": {
+   "self_serve_hits": 7,
+   "trial_hits": 1,
+   "gated_hits": 0
+  },
+  "api": {
+   "styles": [
+    "REST"
+   ],
+   "endpoint_mentions": 0,
+   "breadth": "small",
+   "mcp": true
+  },
+  "verdict": "buildable",
+  "blocker": "",
+  "confidence": 0.75,
+  "docs_url": "https://salesforce.com",
+  "pages": [
+   {
+    "url": "https://salesforce.com",
+    "status": 200,
+    "chars": 30249
+   }
+  ]
+ },
+ {
+  "n": 2,
+  "app": "HubSpot",
+  "category": "1. CRM and Sales",
+  "hint": "hubspot.com",
+  "what": "HubSpot's customer platform includes all the marketing, sales, customer service, and CRM software you need to grow your business.",
+  "auth": [],
+  "auth_evidence": {},
+  "gating": "partner-or-contact-sales",
+  "gating_evidence": "https://hubspot.com",
+  "gating_stats": {
+   "self_serve_hits": 0,
+   "trial_hits": 0,
+   "gated_hits": 18
+  },
+  "api": {
+   "styles": [],
+   "endpoint_mentions": 0,
+   "breadth": "small",
+   "mcp": false
+  },
+  "verdict": "blocked",
+  "blocker": "no documented public API surface found",
+  "confidence": 0.6,
+  "docs_url": "https://hubspot.com",
+  "pages": [
+   {
+    "url": "https://hubspot.com",
+    "status": 200,
+    "chars": 14518
+   }
+  ]
+ },
+ {
+  "n": 3,
+  "app": "Pipedrive",
+  "category": "1. CRM and Sales",
+  "hint": "pipedrive.com",
+  "what": "Pipedrive is the easy-to-use, #1 user-rated CRM tool. Get more qualified leads and grow your business with our sales CRM. Sign up for a 14-day free trial.",
+  "auth": [],
+  "auth_evidence": {},
+  "gating": "self-serve",
+  "gating_evidence": "https://pipedrive.com",
+  "gating_stats": {
+   "self_serve_hits": 3,
+   "trial_hits": 4,
+   "gated_hits": 1
+  },
+  "api": {
+   "styles": [],
+   "endpoint_mentions": 0,
+   "breadth": "small",
+   "mcp": true
+  },
+  "verdict": "blocked",
+  "blocker": "no documented public API surface found",
+  "confidence": 0.6,
+  "docs_url": "https://pipedrive.com",
+  "pages": [
+   {
+    "url": "https://pipedrive.com",
+    "status": 200,
+    "chars": 15689
+   }
+  ]
+ },
+ {
+  "n": 4,
+  "app": "Attio",
+  "category": "1. CRM and Sales",
+  "hint": "attio.com",
+  "what": "The system for revenue teams to build pipeline, accelerate deals, and grow accounts around the clock.",
+  "auth": [],
+  "auth_evidence": {},
+  "gating": "trial-then-paid",
+  "gating_evidence": "https://attio.com",
+  "gating_stats": {
+   "self_serve_hits": 5,
+   "trial_hits": 0,
+   "gated_hits": 7
+  },
+  "api": {
+   "styles": [
+    "REST"
+   ],
+   "endpoint_mentions": 0,
+   "breadth": "small",
+   "mcp": true
+  },
+  "verdict": "buildable",
+  "blocker": "",
+  "confidence": 0.75,
+  "docs_url": "https://attio.com",
+  "pages": [
+   {
+    "url": "https://attio.com",
+    "status": 200,
+    "chars": 11920
+   }
+  ]
+ },
+ {
+  "n": 5,
+  "app": "Twenty",
+  "category": "1. CRM and Sales",
+  "hint": "twenty.com (open-source CRM)",
+  "what": "The #1 Open Source CRM for modern teams. Modular, scalable, and built to fit your business.",
+  "auth": [
+   "OAuth 2.0"
+  ],
+  "auth_evidence": {
+   "OAuth 2.0": "https://twenty.com",
+   "SAML / SSO": "https://twenty.com"
+  },
+  "gating": "self-serve",
+  "gating_evidence": "https://twenty.com",
+  "gating_stats": {
+   "self_serve_hits": 0,
+   "trial_hits": 1,
+   "gated_hits": 1
+  },
+  "api": {
+   "styles": [],
+   "endpoint_mentions": 0,
+   "breadth": "small",
+   "mcp": true
+  },
+  "verdict": "blocked",
+  "blocker": "no documented public API surface found",
+  "confidence": 0.85,
+  "docs_url": "https://twenty.com",
+  "pages": [
+   {
+    "url": "https://twenty.com",
+    "status": 200,
+    "chars": 11778
+   }
+  ]
+ },
+ {
+  "n": 6,
+  "app": "Podio",
+  "category": "1. CRM and Sales",
+  "hint": "podio.com",
+  "what": "Podio is the all-in-one work management software that helps teams collaborate, automate workflows, and manage projects with ease. Build custom solutions that drive productivity and",
+  "auth": [],
+  "auth_evidence": {},
+  "gating": "unknown",
+  "gating_evidence": "https://podio.com",
+  "gating_stats": {
+   "self_serve_hits": 0,
+   "trial_hits": 0,
+   "gated_hits": 1
+  },
+  "api": {
+   "styles": [],
+   "endpoint_mentions": 0,
+   "breadth": "small",
+   "mcp": false
+  },
+  "verdict": "blocked",
+  "blocker": "no documented public API surface found",
+  "confidence": 0.4,
+  "docs_url": "https://podio.com",
+  "pages": [
+   {
+    "url": "https://podio.com",
+    "status": 200,
+    "chars": 9181
+   }
+  ]
+ },
+ {
+  "n": 7,
+  "app": "Zoho CRM",
+  "category": "1. CRM and Sales",
+  "hint": "zoho.com/crm",
+  "what": "Zoho CRM is an agentic CRM platform that helps you manage sales operations and close more deals. Trusted by over 350K businesses worldwide. Sign up for a free trial today.",
+  "auth": [],
+  "auth_evidence": {},
+  "gating": "trial-then-paid",
+  "gating_evidence": "https://zoho.com/crm",
+  "gating_stats": {
+   "self_serve_hits": 1,
+   "trial_hits": 1,
+   "gated_hits": 2
+  },
+  "api": {
+   "styles": [],
+   "endpoint_mentions": 0,
+   "breadth": "small",
+   "mcp": false
+  },
+  "verdict": "blocked",
+  "blocker": "no documented public API surface found",
+  "confidence": 0.6,
+  "docs_url": "https://zoho.com/crm",
+  "pages": [
+   {
+    "url": "https://zoho.com/crm",
+    "status": 200,
+    "chars": 5707
+   }
+  ]
+ },
+ {
+  "n": 8,
+  "app": "Close",
+  "category": "1. CRM and Sales",
+  "hint": "close.com",
+  "what": "Close is the CRM with a built-in AI teammate that works with your team to call leads, qualify prospects, book meetings, and keep your CRM up to date automatically, so you can focus",
+  "auth": [
+   "SAML / SSO"
+  ],
+  "auth_evidence": {
+   "SAML / SSO": "https://close.com"
+  },
+  "gating": "self-serve",
+  "gating_evidence": "https://close.com",
+  "gating_stats": {
+   "self_serve_hits": 0,
+   "trial_hits": 1,
+   "gated_hits": 0
+  },
+  "api": {
+   "styles": [],
+   "endpoint_mentions": 0,
+   "breadth": "small",
+   "mcp": true
+  },
+  "verdict": "blocked",
+  "blocker": "no documented public API surface found",
+  "confidence": 0.85,
+  "docs_url": "https://close.com",
+  "pages": [
+   {
+    "url": "https://close.com",
+    "status": 200,
+    "chars": 34621
+   }
+  ]
+ },
+ {
+  "n": 9,
+  "app": "Copper",
+  "category": "1. CRM and Sales",
+  "hint": "copper.com",
+  "what": "Copper is the CRM software built into Google Workspace. Manage leads, deals and projects in one CRM platform trusted by 30,000+ companies. Try it for free.",
+  "auth": [],
+  "auth_evidence": {},
+  "gating": "self-serve",
+  "gating_evidence": "https://copper.com",
+  "gating_stats": {
+   "self_serve_hits": 2,
+   "trial_hits": 4,
+   "gated_hits": 0
+  },
+  "api": {
+   "styles": [],
+   "endpoint_mentions": 0,
+   "breadth": "small",
+   "mcp": false
+  },
+  "verdict": "blocked",
+  "blocker": "no documented public API surface found",
+  "confidence": 0.6,
+  "docs_url": "https://copper.com",
+  "pages": [
+   {
+    "url": "https://copper.com",
+    "status": 200,
+    "chars": 13779
+   }
+  ]
+ },
+ {
+  "n": 10,
+  "app": "DealCloud",
+  "category": "1. CRM and Sales",
+  "hint": "api.docs.dealcloud.com",
+  "what": "Learn about the DealCloud APIs",
+  "auth": [
+   "API key"
+  ],
+  "auth_evidence": {
+   "API key": "https://api.docs.dealcloud.com"
+  },
+  "gating": "unknown",
+  "gating_evidence": null,
+  "gating_stats": {
+   "self_serve_hits": 0,
+   "trial_hits": 0,
+   "gated_hits": 0
+  },
+  "api": {
+   "styles": [
+    "REST"
+   ],
+   "endpoint_mentions": 0,
+   "breadth": "small",
+   "mcp": true
+  },
+  "verdict": "unclear",
+  "blocker": "auth and access documented but no public self-serve path found",
+  "confidence": 0.8,
+  "docs_url": "https://api.docs.dealcloud.com",
+  "pages": [
+   {
+    "url": "https://api.docs.dealcloud.com",
+    "status": 200,
+    "chars": 3312
+   }
+  ]
+ },
+ {
+  "n": 11,
+  "app": "Zendesk",
+  "category": "2. Support and Helpdesk",
+  "hint": "zendesk.com",
+  "what": "Move beyond deflection with AI agents that resolve issues end-to-end. Improve service quality, speed, and scale. Start your free trial.",
+  "auth": [],
+  "auth_evidence": {},
+  "gating": "trial-then-paid",
+  "gating_evidence": "https://zendesk.com",
+  "gating_stats": {
+   "self_serve_hits": 1,
+   "trial_hits": 4,
+   "gated_hits": 1
+  },
+  "api": {
+   "styles": [
+    "REST"
+   ],
+   "endpoint_mentions": 0,
+   "breadth": "small",
+   "mcp": false
+  },
+  "verdict": "buildable",
+  "blocker": "",
+  "confidence": 0.75,
+  "docs_url": "https://zendesk.com",
+  "pages": [
+   {
+    "url": "https://zendesk.com",
+    "status": 200,
+    "chars": 22108
+   }
+  ]
+ },
+ {
+  "n": 12,
+  "app": "Intercom",
+  "category": "2. Support and Helpdesk",
+  "hint": "intercom.com",
+  "what": "Intercom is the only helpdesk with a natively integrated AI Agent, Fin, meaning every customer conversation improves the next one, enabling perfect experiences that were never poss",
+  "auth": [
+   "API key"
+  ],
+  "auth_evidence": {
+   "API key": "https://intercom.com",
+   "SAML / SSO": "https://intercom.com"
+  },
+  "gating": "trial-then-paid",
+  "gating_evidence": "https://intercom.com",
+  "gating_stats": {
+   "self_serve_hits": 2,
+   "trial_hits": 12,
+   "gated_hits": 4
+  },
+  "api": {
+   "styles": [],
+   "endpoint_mentions": 0,
+   "breadth": "small",
+   "mcp": true
+  },
+  "verdict": "blocked",
+  "blocker": "no documented public API surface found",
+  "confidence": 0.85,
+  "docs_url": "https://intercom.com",
+  "pages": [
+   {
+    "url": "https://intercom.com",
+    "status": 200,
+    "chars": 11790
+   }
+  ]
+ },
+ {
+  "n": 13,
+  "app": "Freshdesk",
+  "category": "2. Support and Helpdesk",
+  "hint": "freshdesk.com",
+  "what": "Boost agent productivity and deliver seamless customer experiences with Freshdesk, an AI-powered customer service solution with omnichannel ticketing and automated workflows.",
+  "auth": [],
+  "auth_evidence": {},
+  "gating": "self-serve",
+  "gating_evidence": "https://freshdesk.com",
+  "gating_stats": {
+   "self_serve_hits": 3,
+   "trial_hits": 0,
+   "gated_hits": 2
+  },
+  "api": {
+   "styles": [],
+   "endpoint_mentions": 0,
+   "breadth": "small",
+   "mcp": true
+  },
+  "verdict": "blocked",
+  "blocker": "no documented public API surface found",
+  "confidence": 0.6,
+  "docs_url": "https://freshdesk.com",
+  "pages": [
+   {
+    "url": "https://freshdesk.com",
+    "status": 200,
+    "chars": 4463
+   }
+  ]
+ },
+ {
+  "n": 14,
+  "app": "Front",
+  "category": "2. Support and Helpdesk",
+  "hint": "front.com",
+  "what": "Deliver exceptional service with Front, the platform where support, sales, operations, and AI agents come together to resolve complex customer work.",
+  "auth": [],
+  "auth_evidence": {},
+  "gating": "self-serve",
+  "gating_evidence": "https://front.com",
+  "gating_stats": {
+   "self_serve_hits": 1,
+   "trial_hits": 0,
+   "gated_hits": 1
+  },
+  "api": {
+   "styles": [],
+   "endpoint_mentions": 0,
+   "breadth": "small",
+   "mcp": false
+  },
+  "verdict": "blocked",
+  "blocker": "no documented public API surface found",
+  "confidence": 0.6,
+  "docs_url": "https://front.com",
+  "pages": [
+   {
+    "url": "https://front.com",
+    "status": 200,
+    "chars": 9487
+   }
+  ]
+ },
+ {
+  "n": 15,
+  "app": "Pylon",
+  "category": "2. Support and Helpdesk",
+  "hint": "usepylon.com",
+  "what": "Slack, Teams, email, and chat in one queue, with agents that investigate and resolve issues while your team stays in control. Trusted by 1,800+ B2B customers.",
+  "auth": [],
+  "auth_evidence": {},
+  "gating": "partner-or-contact-sales",
+  "gating_evidence": "https://usepylon.com",
+  "gating_stats": {
+   "self_serve_hits": 0,
+   "trial_hits": 0,
+   "gated_hits": 3
+  },
+  "api": {
+   "styles": [],
+   "endpoint_mentions": 0,
+   "breadth": "small",
+   "mcp": true
+  },
+  "verdict": "blocked",
+  "blocker": "no documented public API surface found",
+  "confidence": 0.6,
+  "docs_url": "https://usepylon.com",
+  "pages": [
+   {
+    "url": "https://usepylon.com",
+    "status": 200,
+    "chars": 7821
+   }
+  ]
+ },
+ {
+  "n": 16,
+  "app": "LiveAgent",
+  "category": "2. Support and Helpdesk",
+  "hint": "liveagent.com",
+  "what": "Help desk software for small teams: email, live chat, phone and social media in one inbox, with AI agents. Free trial, no credit card needed.",
+  "auth": [],
+  "auth_evidence": {},
+  "gating": "trial-then-paid",
+  "gating_evidence": "https://liveagent.com",
+  "gating_stats": {
+   "self_serve_hits": 7,
+   "trial_hits": 11,
+   "gated_hits": 9
+  },
+  "api": {
+   "styles": [],
+   "endpoint_mentions": 0,
+   "breadth": "small",
+   "mcp": false
+  },
+  "verdict": "blocked",
+  "blocker": "no documented public API surface found",
+  "confidence": 0.6,
+  "docs_url": "https://liveagent.com",
+  "pages": [
+   {
+    "url": "https://liveagent.com",
+    "status": 200,
+    "chars": 18540
+   }
+  ]
+ },
+ {
+  "n": 17,
+  "app": "Plain",
+  "category": "2. Support and Helpdesk",
+  "hint": "plain.com",
+  "what": "Plain is the agentic platform to orchestrate customer work. Turn every conversation into faster answers, better products, and customers who stay. Trusted by B2B companies like Verc",
+  "auth": [
+   "SAML / SSO"
+  ],
+  "auth_evidence": {
+   "SAML / SSO": "https://plain.com"
+  },
+  "gating": "partner-or-contact-sales",
+  "gating_evidence": "https://plain.com",
+  "gating_stats": {
+   "self_serve_hits": 0,
+   "trial_hits": 2,
+   "gated_hits": 4
+  },
+  "api": {
+   "styles": [
+    "webhooks"
+   ],
+   "endpoint_mentions": 0,
+   "breadth": "small",
+   "mcp": true
+  },
+  "verdict": "gated",
+  "blocker": "credentials need a paid plan, partnership or admin approval",
+  "confidence": 1.0,
+  "docs_url": "https://plain.com",
+  "pages": [
+   {
+    "url": "https://plain.com",
+    "status": 200,
+    "chars": 9009
+   }
+  ]
+ },
+ {
+  "n": 18,
+  "app": "Help Scout",
+  "category": "2. Support and Helpdesk",
+  "hint": "helpscout.com",
+  "what": "Help Scout delivers all the powerful, intuitive features you need to deliver exceptional support at a fraction of the cost of other customer service platforms.",
+  "auth": [],
+  "auth_evidence": {},
+  "gating": "self-serve",
+  "gating_evidence": "https://helpscout.com",
+  "gating_stats": {
+   "self_serve_hits": 2,
+   "trial_hits": 0,
+   "gated_hits": 0
+  },
+  "api": {
+   "styles": [],
+   "endpoint_mentions": 0,
+   "breadth": "small",
+   "mcp": false
+  },
+  "verdict": "blocked",
+  "blocker": "no documented public API surface found",
+  "confidence": 0.6,
+  "docs_url": "https://helpscout.com",
+  "pages": [
+   {
+    "url": "https://helpscout.com",
+    "status": 200,
+    "chars": 6628
+   }
+  ]
+ },
+ {
+  "n": 19,
+  "app": "Gorgias",
+  "category": "2. Support and Helpdesk",
+  "hint": "gorgias.com",
+  "what": "Drive more sales and automate support with AI Agent, Helpdesk integrated to your stack, Chat, FAQ and more. Trusted by top 17,000 brands and counting.",
+  "auth": [],
+  "auth_evidence": {},
+  "gating": "trial-then-paid",
+  "gating_evidence": "https://gorgias.com",
+  "gating_stats": {
+   "self_serve_hits": 1,
+   "trial_hits": 0,
+   "gated_hits": 3
+  },
+  "api": {
+   "styles": [
+    "REST"
+   ],
+   "endpoint_mentions": 0,
+   "breadth": "small",
+   "mcp": true
+  },
+  "verdict": "buildable",
+  "blocker": "",
+  "confidence": 0.75,
+  "docs_url": "https://gorgias.com",
+  "pages": [
+   {
+    "url": "https://gorgias.com",
+    "status": 200,
+    "chars": 6581
+   }
+  ]
+ },
+ {
+  "n": 20,
+  "app": "Gladly",
+  "category": "2. Support and Helpdesk",
+  "hint": "gladly.com",
+  "what": "Gladly brings agentic commerce to your site for premium ecommerce support. See how it works.",
+  "auth": [],
+  "auth_evidence": {},
+  "gating": "unknown",
+  "gating_evidence": "https://gladly.com",
+  "gating_stats": {
+   "self_serve_hits": 0,
+   "trial_hits": 0,
+   "gated_hits": 1
+  },
+  "api": {
+   "styles": [],
+   "endpoint_mentions": 0,
+   "breadth": "small",
+   "mcp": false
+  },
+  "verdict": "blocked",
+  "blocker": "no documented public API surface found",
+  "confidence": 0.4,
+  "docs_url": "https://gladly.com",
+  "pages": [
+   {
+    "url": "https://gladly.com",
+    "status": 200,
+    "chars": 5965
+   }
+  ]
+ },
+ {
+  "n": 21,
+  "app": "Slack",
+  "category": "3. Communications and Messaging",
+  "hint": "slack.com",
+  "what": "Boost productivity and save time with Slack\u200c \u2014 \u200cthe AI work platform for managing projects, automating workflows, and connecting teams securely. Start working smarter today.",
+  "auth": [],
+  "auth_evidence": {},
+  "gating": "partner-or-contact-sales",
+  "gating_evidence": "https://slack.com",
+  "gating_stats": {
+   "self_serve_hits": 0,
+   "trial_hits": 0,
+   "gated_hits": 6
+  },
+  "api": {
+   "styles": [],
+   "endpoint_mentions": 0,
+   "breadth": "small",
+   "mcp": false
+  },
+  "verdict": "blocked",
+  "blocker": "no documented public API surface found",
+  "confidence": 0.6,
+  "docs_url": "https://slack.com",
+  "pages": [
+   {
+    "url": "https://slack.com",
+    "status": 200,
+    "chars": 12818
+   }
+  ]
+ },
+ {
+  "n": 22,
+  "app": "Twilio",
+  "category": "3. Communications and Messaging",
+  "hint": "twilio.com",
+  "what": "Build amazing customer experiences on the Twilio platform with APIs for SMS, RCS, voice, and email, plus conversational AI for smarter engagement, and identity verification for tru",
+  "auth": [],
+  "auth_evidence": {},
+  "gating": "self-serve",
+  "gating_evidence": "https://twilio.com",
+  "gating_stats": {
+   "self_serve_hits": 7,
+   "trial_hits": 3,
+   "gated_hits": 3
+  },
+  "api": {
+   "styles": [
+    "REST"
+   ],
+   "endpoint_mentions": 1,
+   "breadth": "small",
+   "mcp": false
+  },
+  "verdict": "buildable",
+  "blocker": "",
+  "confidence": 0.75,
+  "docs_url": "https://twilio.com",
+  "pages": [
+   {
+    "url": "https://twilio.com",
+    "status": 200,
+    "chars": 15920
+   }
+  ]
+ },
+ {
+  "n": 23,
+  "app": "Zoho Cliq",
+  "category": "3. Communications and Messaging",
+  "hint": "zoho.com/cliq",
+  "what": "Zoho Cliq, a team communication software, organizes conversations, workflows, and meetings in one place to boost productivity. Try it for free today!",
+  "auth": [],
+  "auth_evidence": {},
+  "gating": "self-serve",
+  "gating_evidence": "https://zoho.com/cliq",
+  "gating_stats": {
+   "self_serve_hits": 0,
+   "trial_hits": 1,
+   "gated_hits": 0
+  },
+  "api": {
+   "styles": [],
+   "endpoint_mentions": 0,
+   "breadth": "small",
+   "mcp": false
+  },
+  "verdict": "blocked",
+  "blocker": "no documented public API surface found",
+  "confidence": 0.6,
+  "docs_url": "https://zoho.com/cliq",
+  "pages": [
+   {
+    "url": "https://zoho.com/cliq",
+    "status": 200,
+    "chars": 5061
+   }
+  ]
+ },
+ {
+  "n": 24,
+  "app": "Lark (Larksuite)",
+  "category": "3. Communications and Messaging",
+  "hint": "open.larksuite.com",
+  "what": "",
+  "auth": [],
+  "auth_evidence": {},
+  "gating": "unknown",
+  "gating_evidence": null,
+  "gating_stats": {
+   "self_serve_hits": 0,
+   "trial_hits": 0,
+   "gated_hits": 0
+  },
+  "api": {
+   "styles": [],
+   "endpoint_mentions": 0,
+   "breadth": "small",
+   "mcp": false
+  },
+  "verdict": "blocked",
+  "blocker": "no public documentation found by the agent",
+  "confidence": 0.0,
+  "docs_url": "",
+  "pages": []
+ },
+ {
+  "n": 25,
+  "app": "Pumble",
+  "category": "3. Communications and Messaging",
+  "hint": "pumble.com",
+  "what": "Business communication and team messaging software. Unlimited users, direct and group messages, and unlimited message history.",
+  "auth": [],
+  "auth_evidence": {},
+  "gating": "trial-then-paid",
+  "gating_evidence": "https://pumble.com",
+  "gating_stats": {
+   "self_serve_hits": 3,
+   "trial_hits": 0,
+   "gated_hits": 5
+  },
+  "api": {
+   "styles": [],
+   "endpoint_mentions": 0,
+   "breadth": "small",
+   "mcp": true
+  },
+  "verdict": "blocked",
+  "blocker": "no documented public API surface found",
+  "confidence": 0.6,
+  "docs_url": "https://pumble.com",
+  "pages": [
+   {
+    "url": "https://pumble.com",
+    "status": 200,
+    "chars": 7788
+   }
+  ]
+ },
+ {
+  "n": 26,
+  "app": "Discord",
+  "category": "3. Communications and Messaging",
+  "hint": "discord.com",
+  "what": "Discord is great for playing games and chilling with friends, or even building a worldwide community. Customize your own space to talk, play, and hang out.",
+  "auth": [],
+  "auth_evidence": {},
+  "gating": "unknown",
+  "gating_evidence": null,
+  "gating_stats": {
+   "self_serve_hits": 0,
+   "trial_hits": 0,
+   "gated_hits": 0
+  },
+  "api": {
+   "styles": [],
+   "endpoint_mentions": 0,
+   "breadth": "small",
+   "mcp": false
+  },
+  "verdict": "blocked",
+  "blocker": "no documented public API surface found",
+  "confidence": 0.4,
+  "docs_url": "https://discord.com",
+  "pages": [
+   {
+    "url": "https://discord.com",
+    "status": 200,
+    "chars": 4215
+   }
+  ]
+ },
+ {
+  "n": 27,
+  "app": "Telegram",
+  "category": "3. Communications and Messaging",
+  "hint": "core.telegram.org",
+  "what": "We offer three kinds of APIs for developers. The Bot API allows you to easily create programs that use Telegram messages\u2026",
+  "auth": [],
+  "auth_evidence": {},
+  "gating": "unknown",
+  "gating_evidence": null,
+  "gating_stats": {
+   "self_serve_hits": 0,
+   "trial_hits": 0,
+   "gated_hits": 0
+  },
+  "api": {
+   "styles": [],
+   "endpoint_mentions": 0,
+   "breadth": "small",
+   "mcp": false
+  },
+  "verdict": "blocked",
+  "blocker": "no documented public API surface found",
+  "confidence": 0.4,
+  "docs_url": "https://core.telegram.org",
+  "pages": [
+   {
+    "url": "https://core.telegram.org",
+    "status": 200,
+    "chars": 18817
+   }
+  ]
+ },
+ {
+  "n": 28,
+  "app": "WhatsApp Business",
+  "category": "3. Communications and Messaging",
+  "hint": "developers.facebook.com/docs/whatsapp",
+  "what": "",
+  "auth": [],
+  "auth_evidence": {},
+  "gating": "unknown",
+  "gating_evidence": null,
+  "gating_stats": {
+   "self_serve_hits": 0,
+   "trial_hits": 0,
+   "gated_hits": 0
+  },
+  "api": {
+   "styles": [],
+   "endpoint_mentions": 0,
+   "breadth": "small",
+   "mcp": false
+  },
+  "verdict": "blocked",
+  "blocker": "no public documentation found by the agent",
+  "confidence": 0.0,
+  "docs_url": "",
+  "pages": []
+ },
+ {
+  "n": 29,
+  "app": "Aircall",
+  "category": "3. Communications and Messaging",
+  "hint": "aircall.io",
+  "what": "AI-powered customer communications platform to unify channels, automate tasks, & provide insights. Integrate with CRM & helpdesk. 250+ integrations like Hubspot, Salesforce.",
+  "auth": [],
+  "auth_evidence": {},
+  "gating": "partner-or-contact-sales",
+  "gating_evidence": "https://aircall.io",
+  "gating_stats": {
+   "self_serve_hits": 0,
+   "trial_hits": 0,
+   "gated_hits": 4
+  },
+  "api": {
+   "styles": [],
+   "endpoint_mentions": 0,
+   "breadth": "small",
+   "mcp": false
+  },
+  "verdict": "blocked",
+  "blocker": "no documented public API surface found",
+  "confidence": 0.6,
+  "docs_url": "https://aircall.io",
+  "pages": [
+   {
+    "url": "https://aircall.io",
+    "status": 200,
+    "chars": 8030
+   }
+  ]
+ },
+ {
+  "n": 30,
+  "app": "Vonage",
+  "category": "3. Communications and Messaging",
+  "hint": "developer.vonage.com",
+  "what": "Get guides and code snippets, browse reference documentation, and more to develop connected applications with Vonage APIs and SDKs.",
+  "auth": [
+   "JWT"
+  ],
+  "auth_evidence": {
+   "JWT": "https://developer.vonage.com"
+  },
+  "gating": "self-serve",
+  "gating_evidence": "https://developer.vonage.com",
+  "gating_stats": {
+   "self_serve_hits": 1,
+   "trial_hits": 0,
+   "gated_hits": 0
+  },
+  "api": {
+   "styles": [
+    "REST"
+   ],
+   "endpoint_mentions": 0,
+   "breadth": "small",
+   "mcp": false
+  },
+  "verdict": "buildable",
+  "blocker": "",
+  "confidence": 1.0,
+  "docs_url": "https://developer.vonage.com",
+  "pages": [
+   {
+    "url": "https://developer.vonage.com",
+    "status": 200,
+    "chars": 8795
+   }
+  ]
+ },
+ {
+  "n": 31,
+  "app": "Google Ads",
+  "category": "4. Marketing, Ads, Email and Social",
+  "hint": "developers.google.com/google-ads",
+  "what": "Promote your website, products, and app to the right users with Google Ads.",
+  "auth": [],
+  "auth_evidence": {},
+  "gating": "unknown",
+  "gating_evidence": null,
+  "gating_stats": {
+   "self_serve_hits": 0,
+   "trial_hits": 0,
+   "gated_hits": 0
+  },
+  "api": {
+   "styles": [
+    "webhooks"
+   ],
+   "endpoint_mentions": 0,
+   "breadth": "small",
+   "mcp": false
+  },
+  "verdict": "unclear",
+  "blocker": "auth and access documented but no public self-serve path found",
+  "confidence": 0.55,
+  "docs_url": "https://developers.google.com/google-ads",
+  "pages": [
+   {
+    "url": "https://developers.google.com/google-ads",
+    "status": 200,
+    "chars": 1822
+   }
+  ]
+ },
+ {
+  "n": 32,
+  "app": "Meta Ads",
+  "category": "4. Marketing, Ads, Email and Social",
+  "hint": "developers.facebook.com/docs/marketing-apis",
+  "what": "",
+  "auth": [],
+  "auth_evidence": {},
+  "gating": "unknown",
+  "gating_evidence": null,
+  "gating_stats": {
+   "self_serve_hits": 0,
+   "trial_hits": 0,
+   "gated_hits": 0
+  },
+  "api": {
+   "styles": [],
+   "endpoint_mentions": 0,
+   "breadth": "small",
+   "mcp": false
+  },
+  "verdict": "blocked",
+  "blocker": "no public documentation found by the agent",
+  "confidence": 0.0,
+  "docs_url": "",
+  "pages": []
+ },
+ {
+  "n": 33,
+  "app": "LinkedIn Ads",
+  "category": "4. Marketing, Ads, Email and Social",
+  "hint": "learn.microsoft.com/linkedin/marketing",
+  "what": "The LinkedIn Marketing Platform helps businesses grow by building technology to reach, engage, and convert professional audiences at scale. The platform offers APIs to create Linke",
+  "auth": [],
+  "auth_evidence": {},
+  "gating": "unknown",
+  "gating_evidence": null,
+  "gating_stats": {
+   "self_serve_hits": 0,
+   "trial_hits": 0,
+   "gated_hits": 0
+  },
+  "api": {
+   "styles": [],
+   "endpoint_mentions": 0,
+   "breadth": "small",
+   "mcp": false
+  },
+  "verdict": "blocked",
+  "blocker": "no documented public API surface found",
+  "confidence": 0.4,
+  "docs_url": "https://learn.microsoft.com/linkedin/marketing",
+  "pages": [
+   {
+    "url": "https://learn.microsoft.com/linkedin/marketing",
+    "status": 200,
+    "chars": 4154
+   }
+  ]
+ },
+ {
+  "n": 34,
+  "app": "GoHighLevel",
+  "category": "4. Marketing, Ads, Email and Social",
+  "hint": "highlevel.stoplight.io",
+  "what": "",
+  "auth": [],
+  "auth_evidence": {},
+  "gating": "unknown",
+  "gating_evidence": null,
+  "gating_stats": {
+   "self_serve_hits": 0,
+   "trial_hits": 0,
+   "gated_hits": 0
+  },
+  "api": {
+   "styles": [],
+   "endpoint_mentions": 0,
+   "breadth": "small",
+   "mcp": false
+  },
+  "verdict": "blocked",
+  "blocker": "no public documentation found by the agent",
+  "confidence": 0.0,
+  "docs_url": "",
+  "pages": []
+ },
+ {
+  "n": 35,
+  "app": "Mailchimp",
+  "category": "4. Marketing, Ads, Email and Social",
+  "hint": "mailchimp.com/developer",
+  "what": "Find all the Mailchimp API documentation and tools developers need to send marketing and transactional emails.",
+  "auth": [],
+  "auth_evidence": {},
+  "gating": "partner-or-contact-sales",
+  "gating_evidence": "https://mailchimp.com/developer",
+  "gating_stats": {
+   "self_serve_hits": 0,
+   "trial_hits": 0,
+   "gated_hits": 2
+  },
+  "api": {
+   "styles": [],
+   "endpoint_mentions": 0,
+   "breadth": "small",
+   "mcp": true
+  },
+  "verdict": "blocked",
+  "blocker": "no documented public API surface found",
+  "confidence": 0.6,
+  "docs_url": "https://mailchimp.com/developer",
+  "pages": [
+   {
+    "url": "https://mailchimp.com/developer",
+    "status": 200,
+    "chars": 3208
+   }
+  ]
+ },
+ {
+  "n": 36,
+  "app": "Klaviyo",
+  "category": "4. Marketing, Ads, Email and Social",
+  "hint": "developers.klaviyo.com",
+  "what": "Guides, API reference and developer tools for building apps and integrations with Klaviyo.",
+  "auth": [],
+  "auth_evidence": {},
+  "gating": "self-serve",
+  "gating_evidence": "https://developers.klaviyo.com",
+  "gating_stats": {
+   "self_serve_hits": 0,
+   "trial_hits": 1,
+   "gated_hits": 0
+  },
+  "api": {
+   "styles": [
+    "REST"
+   ],
+   "endpoint_mentions": 0,
+   "breadth": "small",
+   "mcp": true
+  },
+  "verdict": "buildable",
+  "blocker": "",
+  "confidence": 0.75,
+  "docs_url": "https://developers.klaviyo.com",
+  "pages": [
+   {
+    "url": "https://developers.klaviyo.com",
+    "status": 200,
+    "chars": 4068
+   }
+  ]
+ },
+ {
+  "n": 37,
+  "app": "systeme.io",
+  "category": "4. Marketing, Ads, Email and Social",
+  "hint": "systeme.io",
+  "what": "Systeme.io has all the tools you need to grow your online business. Click here to create your FREE account!",
+  "auth": [],
+  "auth_evidence": {},
+  "gating": "self-serve",
+  "gating_evidence": "https://systeme.io",
+  "gating_stats": {
+   "self_serve_hits": 7,
+   "trial_hits": 0,
+   "gated_hits": 0
+  },
+  "api": {
+   "styles": [],
+   "endpoint_mentions": 0,
+   "breadth": "small",
+   "mcp": false
+  },
+  "verdict": "blocked",
+  "blocker": "no documented public API surface found",
+  "confidence": 0.6,
+  "docs_url": "https://systeme.io",
+  "pages": [
+   {
+    "url": "https://systeme.io",
+    "status": 200,
+    "chars": 2854
+   }
+  ]
+ },
+ {
+  "n": 38,
+  "app": "Pinterest",
+  "category": "4. Marketing, Ads, Email and Social",
+  "hint": "developers.pinterest.com",
+  "what": "Pinterest Developers",
+  "auth": [],
+  "auth_evidence": {},
+  "gating": "unknown",
+  "gating_evidence": null,
+  "gating_stats": {
+   "self_serve_hits": 0,
+   "trial_hits": 0,
+   "gated_hits": 0
+  },
+  "api": {
+   "styles": [
+    "REST"
+   ],
+   "endpoint_mentions": 0,
+   "breadth": "small",
+   "mcp": true
+  },
+  "verdict": "unclear",
+  "blocker": "auth and access documented but no public self-serve path found",
+  "confidence": 0.55,
+  "docs_url": "https://developers.pinterest.com",
+  "pages": [
+   {
+    "url": "https://developers.pinterest.com",
+    "status": 200,
+    "chars": 1676
+   }
+  ]
+ },
+ {
+  "n": 39,
+  "app": "Threads (Meta)",
+  "category": "4. Marketing, Ads, Email and Social",
+  "hint": "developers.facebook.com/docs/threads",
+  "what": "",
+  "auth": [],
+  "auth_evidence": {},
+  "gating": "unknown",
+  "gating_evidence": null,
+  "gating_stats": {
+   "self_serve_hits": 0,
+   "trial_hits": 0,
+   "gated_hits": 0
+  },
+  "api": {
+   "styles": [],
+   "endpoint_mentions": 0,
+   "breadth": "small",
+   "mcp": false
+  },
+  "verdict": "blocked",
+  "blocker": "no public documentation found by the agent",
+  "confidence": 0.0,
+  "docs_url": "",
+  "pages": []
+ },
+ {
+  "n": 40,
+  "app": "SendGrid",
+  "category": "4. Marketing, Ads, Email and Social",
+  "hint": "sendgrid.com",
+  "what": "SendGrid's trusted email API and marketing campaigns platform is now available through Twilio.com.",
+  "auth": [],
+  "auth_evidence": {},
+  "gating": "self-serve",
+  "gating_evidence": "https://sendgrid.com",
+  "gating_stats": {
+   "self_serve_hits": 8,
+   "trial_hits": 1,
+   "gated_hits": 5
+  },
+  "api": {
+   "styles": [
+    "REST"
+   ],
+   "endpoint_mentions": 0,
+   "breadth": "small",
+   "mcp": false
+  },
+  "verdict": "buildable",
+  "blocker": "",
+  "confidence": 0.75,
+  "docs_url": "https://sendgrid.com",
+  "pages": [
+   {
+    "url": "https://sendgrid.com",
+    "status": 200,
+    "chars": 9476
+   }
+  ]
+ },
+ {
+  "n": 41,
+  "app": "Shopify",
+  "category": "5. Ecommerce",
+  "hint": "shopify.dev",
+  "what": "Learn how to build an app, theme, custom storefront, or marketplace. Whether you're just getting started, deep in the development process, or ready to distribute and monetize your ",
+  "auth": [],
+  "auth_evidence": {},
+  "gating": "unknown",
+  "gating_evidence": null,
+  "gating_stats": {
+   "self_serve_hits": 0,
+   "trial_hits": 0,
+   "gated_hits": 0
+  },
+  "api": {
+   "styles": [],
+   "endpoint_mentions": 0,
+   "breadth": "small",
+   "mcp": true
+  },
+  "verdict": "blocked",
+  "blocker": "no documented public API surface found",
+  "confidence": 0.4,
+  "docs_url": "https://shopify.dev",
+  "pages": [
+   {
+    "url": "https://shopify.dev",
+    "status": 200,
+    "chars": 6361
+   }
+  ]
+ },
+ {
+  "n": 42,
+  "app": "WooCommerce",
+  "category": "5. Ecommerce",
+  "hint": "woocommerce.com/document/woocommerce-rest-api",
+  "what": "The WooCommerce REST API connects your store to external systems and services. Most integrations require you to generate API keys in WooCommerce and enter them in the external serv",
+  "auth": [
+   "API key"
+  ],
+  "auth_evidence": {
+   "API key": "https://woocommerce.com/document/woocommerce-rest-api"
+  },
+  "gating": "self-serve",
+  "gating_evidence": "https://woocommerce.com/document/woocommerce-rest-api",
+  "gating_stats": {
+   "self_serve_hits": 1,
+   "trial_hits": 0,
+   "gated_hits": 0
+  },
+  "api": {
+   "styles": [
+    "REST",
+    "webhooks"
+   ],
+   "endpoint_mentions": 0,
+   "breadth": "small",
+   "mcp": false
+  },
+  "verdict": "buildable",
+  "blocker": "",
+  "confidence": 1.0,
+  "docs_url": "https://woocommerce.com/document/woocommerce-rest-api",
+  "pages": [
+   {
+    "url": "https://woocommerce.com/document/woocommerce-rest-api",
+    "status": 200,
+    "chars": 5868
+   }
+  ]
+ },
+ {
+  "n": 43,
+  "app": "BigCommerce",
+  "category": "5. Ecommerce",
+  "hint": "developer.bigcommerce.com",
+  "what": "Get started building storefronts, apps, and integrations on BigCommerce with sandbox setup and first API call steps.",
+  "auth": [
+   "API key"
+  ],
+  "auth_evidence": {
+   "API key": "https://developer.bigcommerce.com",
+   "Bearer token": "https://developer.bigcommerce.com"
+  },
+  "gating": "trial-then-paid",
+  "gating_evidence": "https://developer.bigcommerce.com",
+  "gating_stats": {
+   "self_serve_hits": 0,
+   "trial_hits": 4,
+   "gated_hits": 0
+  },
+  "api": {
+   "styles": [
+    "REST",
+    "GraphQL",
+    "webhooks"
+   ],
+   "endpoint_mentions": 2,
+   "breadth": "small",
+   "mcp": true
+  },
+  "verdict": "buildable",
+  "blocker": "",
+  "confidence": 1.0,
+  "docs_url": "https://developer.bigcommerce.com",
+  "pages": [
+   {
+    "url": "https://developer.bigcommerce.com",
+    "status": 200,
+    "chars": 7818
+   }
+  ]
+ },
+ {
+  "n": 44,
+  "app": "Salesforce Commerce Cloud",
+  "category": "5. Ecommerce",
+  "hint": "developer.salesforce.com/docs/commerce",
+  "what": "",
+  "auth": [],
+  "auth_evidence": {},
+  "gating": "unknown",
+  "gating_evidence": null,
+  "gating_stats": {
+   "self_serve_hits": 0,
+   "trial_hits": 0,
+   "gated_hits": 0
+  },
+  "api": {
+   "styles": [],
+   "endpoint_mentions": 0,
+   "breadth": "small",
+   "mcp": false
+  },
+  "verdict": "blocked",
+  "blocker": "no public documentation found by the agent",
+  "confidence": 0.0,
+  "docs_url": "",
+  "pages": []
+ },
+ {
+  "n": 45,
+  "app": "Magento (Adobe Commerce)",
+  "category": "5. Ecommerce",
+  "hint": "developer.adobe.com/commerce",
+  "what": "Adobe provides developers with software, tools, and services to customize and extend Adobe Commerce to support multichannel, global commerce for B2B and B2C, and integrate ...",
+  "auth": [],
+  "auth_evidence": {},
+  "gating": "unknown",
+  "gating_evidence": null,
+  "gating_stats": {
+   "self_serve_hits": 0,
+   "trial_hits": 0,
+   "gated_hits": 0
+  },
+  "api": {
+   "styles": [],
+   "endpoint_mentions": 0,
+   "breadth": "small",
+   "mcp": false
+  },
+  "verdict": "blocked",
+  "blocker": "no documented public API surface found",
+  "confidence": 0.4,
+  "docs_url": "https://developer.adobe.com/commerce",
+  "pages": [
+   {
+    "url": "https://developer.adobe.com/commerce",
+    "status": 200,
+    "chars": 1632
+   }
+  ]
+ },
+ {
+  "n": 46,
+  "app": "Squarespace",
+  "category": "5. Ecommerce",
+  "hint": "developers.squarespace.com",
+  "what": "Build and publish apps on the Squarespace Developer Platform. Use Commerce APIs, webhooks, a custom code spec, and MCP support for Claude and ChatGPT.",
+  "auth": [],
+  "auth_evidence": {},
+  "gating": "unknown",
+  "gating_evidence": null,
+  "gating_stats": {
+   "self_serve_hits": 0,
+   "trial_hits": 0,
+   "gated_hits": 0
+  },
+  "api": {
+   "styles": [
+    "REST",
+    "webhooks"
+   ],
+   "endpoint_mentions": 0,
+   "breadth": "small",
+   "mcp": true
+  },
+  "verdict": "unclear",
+  "blocker": "auth and access documented but no public self-serve path found",
+  "confidence": 0.55,
+  "docs_url": "https://developers.squarespace.com",
+  "pages": [
+   {
+    "url": "https://developers.squarespace.com",
+    "status": 200,
+    "chars": 2074
+   }
+  ]
+ },
+ {
+  "n": 47,
+  "app": "Ecwid",
+  "category": "5. Ecommerce",
+  "hint": "api-docs.ecwid.com",
+  "what": "Build with Ecwid apps | Ecwid Documentation",
+  "auth": [],
+  "auth_evidence": {},
+  "gating": "unknown",
+  "gating_evidence": null,
+  "gating_stats": {
+   "self_serve_hits": 0,
+   "trial_hits": 0,
+   "gated_hits": 0
+  },
+  "api": {
+   "styles": [
+    "REST",
+    "webhooks"
+   ],
+   "endpoint_mentions": 0,
+   "breadth": "small",
+   "mcp": false
+  },
+  "verdict": "unclear",
+  "blocker": "auth and access documented but no public self-serve path found",
+  "confidence": 0.55,
+  "docs_url": "https://api-docs.ecwid.com",
+  "pages": [
+   {
+    "url": "https://api-docs.ecwid.com",
+    "status": 200,
+    "chars": 2955
+   }
+  ]
+ },
+ {
+  "n": 48,
+  "app": "Gumroad",
+  "category": "5. Ecommerce",
+  "hint": "gumroad.com/api",
+  "what": "",
+  "auth": [],
+  "auth_evidence": {},
+  "gating": "unknown",
+  "gating_evidence": null,
+  "gating_stats": {
+   "self_serve_hits": 0,
+   "trial_hits": 0,
+   "gated_hits": 0
+  },
+  "api": {
+   "styles": [],
+   "endpoint_mentions": 0,
+   "breadth": "small",
+   "mcp": false
+  },
+  "verdict": "blocked",
+  "blocker": "no public documentation found by the agent",
+  "confidence": 0.0,
+  "docs_url": "",
+  "pages": []
+ },
+ {
+  "n": 49,
+  "app": "Amazon Selling Partner",
+  "category": "5. Ecommerce",
+  "hint": "developer-docs.amazon.com/sp-api",
+  "what": "Welcome to Selling Partner API Documentation. Learn how to get started and build applications with Amazon's REST-based SP-API. Subscribe to updates via [RSS feed](http://developer-",
+  "auth": [
+   "API key"
+  ],
+  "auth_evidence": {
+   "API key": "https://developer-docs.amazon.com/sp-api"
+  },
+  "gating": "trial-then-paid",
+  "gating_evidence": "https://developer-docs.amazon.com/sp-api",
+  "gating_stats": {
+   "self_serve_hits": 1,
+   "trial_hits": 3,
+   "gated_hits": 0
+  },
+  "api": {
+   "styles": [
+    "REST"
+   ],
+   "endpoint_mentions": 0,
+   "breadth": "small",
+   "mcp": false
+  },
+  "verdict": "buildable",
+  "blocker": "",
+  "confidence": 1.0,
+  "docs_url": "https://developer-docs.amazon.com/sp-api",
+  "pages": [
+   {
+    "url": "https://developer-docs.amazon.com/sp-api",
+    "status": 200,
+    "chars": 6003
+   }
+  ]
+ },
+ {
+  "n": 50,
+  "app": "fanbasis",
+  "category": "5. Ecommerce",
+  "hint": "fanbasis.com",
+  "what": "",
+  "auth": [],
+  "auth_evidence": {},
+  "gating": "unknown",
+  "gating_evidence": null,
+  "gating_stats": {
+   "self_serve_hits": 0,
+   "trial_hits": 0,
+   "gated_hits": 0
+  },
+  "api": {
+   "styles": [],
+   "endpoint_mentions": 0,
+   "breadth": "small",
+   "mcp": false
+  },
+  "verdict": "blocked",
+  "blocker": "no public documentation found by the agent",
+  "confidence": 0.0,
+  "docs_url": "",
+  "pages": []
+ },
+ {
+  "n": 51,
+  "app": "DataForSEO",
+  "category": "6. Data, SEO and Scraping",
+  "hint": "docs.dataforseo.com",
+  "what": "Official DataForSEO API v3 docs: SERP, Keywords Data, Backlinks, DataForSEO Labs, On-Page and more. Endpoints, parameters and code samples in PHP, Python, C#.",
+  "auth": [],
+  "auth_evidence": {},
+  "gating": "trial-then-paid",
+  "gating_evidence": "https://docs.dataforseo.com",
+  "gating_stats": {
+   "self_serve_hits": 0,
+   "trial_hits": 3,
+   "gated_hits": 0
+  },
+  "api": {
+   "styles": [
+    "REST",
+    "webhooks"
+   ],
+   "endpoint_mentions": 2,
+   "breadth": "small",
+   "mcp": false
+  },
+  "verdict": "buildable",
+  "blocker": "",
+  "confidence": 0.75,
+  "docs_url": "https://docs.dataforseo.com",
+  "pages": [
+   {
+    "url": "https://docs.dataforseo.com",
+    "status": 200,
+    "chars": 13307
+   }
+  ]
+ },
+ {
+  "n": 52,
+  "app": "SE Ranking",
+  "category": "6. Data, SEO and Scraping",
+  "hint": "seranking.com/api",
+  "what": "",
+  "auth": [],
+  "auth_evidence": {},
+  "gating": "unknown",
+  "gating_evidence": null,
+  "gating_stats": {
+   "self_serve_hits": 0,
+   "trial_hits": 0,
+   "gated_hits": 0
+  },
+  "api": {
+   "styles": [],
+   "endpoint_mentions": 0,
+   "breadth": "small",
+   "mcp": false
+  },
+  "verdict": "blocked",
+  "blocker": "no public documentation found by the agent",
+  "confidence": 0.0,
+  "docs_url": "",
+  "pages": []
+ },
+ {
+  "n": 53,
+  "app": "Ahrefs",
+  "category": "6. Data, SEO and Scraping",
+  "hint": "ahrefs.com/api",
+  "what": "Access Ahrefs marketing and search data through our APIs and developer tools to build custom integrations and workflows.",
+  "auth": [
+   "OAuth 2.0",
+   "API key"
+  ],
+  "auth_evidence": {
+   "OAuth 2.0": "https://ahrefs.com/api",
+   "API key": "https://ahrefs.com/api"
+  },
+  "gating": "partner-or-contact-sales",
+  "gating_evidence": "https://ahrefs.com/api",
+  "gating_stats": {
+   "self_serve_hits": 0,
+   "trial_hits": 0,
+   "gated_hits": 2
+  },
+  "api": {
+   "styles": [
+    "REST"
+   ],
+   "endpoint_mentions": 0,
+   "breadth": "small",
+   "mcp": true
+  },
+  "verdict": "gated",
+  "blocker": "credentials need a paid plan, partnership or admin approval",
+  "confidence": 1.0,
+  "docs_url": "https://ahrefs.com/api",
+  "pages": [
+   {
+    "url": "https://ahrefs.com/api",
+    "status": 200,
+    "chars": 3516
+   }
+  ]
+ },
+ {
+  "n": 54,
+  "app": "MrScraper",
+  "category": "6. Data, SEO and Scraping",
+  "hint": "docs.mrscraper.com",
+  "what": "Your all-in-one guide to understanding, configuring, and using the MrScraper platform, from your first scrape to AI agents, integrations, and APIs.",
+  "auth": [
+   "API key"
+  ],
+  "auth_evidence": {
+   "API key": "https://docs.mrscraper.com"
+  },
+  "gating": "unknown",
+  "gating_evidence": null,
+  "gating_stats": {
+   "self_serve_hits": 0,
+   "trial_hits": 0,
+   "gated_hits": 0
+  },
+  "api": {
+   "styles": [
+    "REST",
+    "webhooks"
+   ],
+   "endpoint_mentions": 0,
+   "breadth": "small",
+   "mcp": true
+  },
+  "verdict": "unclear",
+  "blocker": "auth and access documented but no public self-serve path found",
+  "confidence": 0.8,
+  "docs_url": "https://docs.mrscraper.com",
+  "pages": [
+   {
+    "url": "https://docs.mrscraper.com",
+    "status": 200,
+    "chars": 6141
+   }
+  ]
+ },
+ {
+  "n": 55,
+  "app": "Apify",
+  "category": "6. Data, SEO and Scraping",
+  "hint": "docs.apify.com",
+  "what": "Documentation for the Apify platform: build, run, and share Actors (web scraping and automation tools), with API reference, SDKs, and Academy courses.",
+  "auth": [],
+  "auth_evidence": {},
+  "gating": "self-serve",
+  "gating_evidence": "https://docs.apify.com",
+  "gating_stats": {
+   "self_serve_hits": 1,
+   "trial_hits": 0,
+   "gated_hits": 0
+  },
+  "api": {
+   "styles": [],
+   "endpoint_mentions": 0,
+   "breadth": "small",
+   "mcp": true
+  },
+  "verdict": "blocked",
+  "blocker": "no documented public API surface found",
+  "confidence": 0.6,
+  "docs_url": "https://docs.apify.com",
+  "pages": [
+   {
+    "url": "https://docs.apify.com",
+    "status": 200,
+    "chars": 3991
+   }
+  ]
+ },
+ {
+  "n": 56,
+  "app": "Firecrawl",
+  "category": "6. Data, SEO and Scraping",
+  "hint": "firecrawl.dev",
+  "what": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+  "auth": [
+   "API key",
+   "Bearer token"
+  ],
+  "auth_evidence": {
+   "API key": "https://firecrawl.dev",
+   "Bearer token": "https://firecrawl.dev"
+  },
+  "gating": "self-serve",
+  "gating_evidence": "https://firecrawl.dev",
+  "gating_stats": {
+   "self_serve_hits": 6,
+   "trial_hits": 0,
+   "gated_hits": 5
+  },
+  "api": {
+   "styles": [
+    "REST"
+   ],
+   "endpoint_mentions": 4,
+   "breadth": "small",
+   "mcp": true
+  },
+  "verdict": "buildable",
+  "blocker": "",
+  "confidence": 1.0,
+  "docs_url": "https://firecrawl.dev",
+  "pages": [
+   {
+    "url": "https://firecrawl.dev",
+    "status": 200,
+    "chars": 25839
+   }
+  ]
+ },
+ {
+  "n": 57,
+  "app": "Bright Data",
+  "category": "6. Data, SEO and Scraping",
+  "hint": "brightdata.com",
+  "what": "World\u2019s #1 web data infrastructure for humans and AI agents to search, crawl, extract and act across the public web. Trusted by 50,000+ organizations.",
+  "auth": [
+   "API key"
+  ],
+  "auth_evidence": {
+   "API key": "https://brightdata.com"
+  },
+  "gating": "self-serve",
+  "gating_evidence": "https://brightdata.com",
+  "gating_stats": {
+   "self_serve_hits": 7,
+   "trial_hits": 3,
+   "gated_hits": 2
+  },
+  "api": {
+   "styles": [
+    "REST",
+    "webhooks"
+   ],
+   "endpoint_mentions": 0,
+   "breadth": "small",
+   "mcp": true
+  },
+  "verdict": "buildable",
+  "blocker": "",
+  "confidence": 1.0,
+  "docs_url": "https://brightdata.com",
+  "pages": [
+   {
+    "url": "https://brightdata.com",
+    "status": 200,
+    "chars": 13698
+   }
+  ]
+ },
+ {
+  "n": 58,
+  "app": "Sherlock",
+  "category": "6. Data, SEO and Scraping",
+  "hint": "github.com/sherlock-project/sherlock",
+  "what": "Hunt down social media accounts by username across social networks - sherlock-project/sherlock",
+  "auth": [],
+  "auth_evidence": {},
+  "gating": "unknown",
+  "gating_evidence": null,
+  "gating_stats": {
+   "self_serve_hits": 0,
+   "trial_hits": 0,
+   "gated_hits": 0
+  },
+  "api": {
+   "styles": [],
+   "endpoint_mentions": 0,
+   "breadth": "small",
+   "mcp": false
+  },
+  "verdict": "blocked",
+  "blocker": "no documented public API surface found",
+  "confidence": 0.4,
+  "docs_url": "https://github.com/sherlock-project/sherlock",
+  "pages": [
+   {
+    "url": "https://github.com/sherlock-project/sherlock",
+    "status": 200,
+    "chars": 7200
+   }
+  ]
+ },
+ {
+  "n": 59,
+  "app": "waterfall.io (contact/company intel)",
+  "category": "6. Data, SEO and Scraping",
+  "hint": "waterfall.io (contact/company intel)",
+  "what": "Waterfall.io is the Waterfall\u00ae enrichment API: 30+ B2B data vendors behind one schema, so you maximize contact, email and mobile coverage and optimize cost.",
+  "auth": [
+   "API key"
+  ],
+  "auth_evidence": {
+   "API key": "https://waterfall.io"
+  },
+  "gating": "unknown",
+  "gating_evidence": null,
+  "gating_stats": {
+   "self_serve_hits": 0,
+   "trial_hits": 0,
+   "gated_hits": 0
+  },
+  "api": {
+   "styles": [],
+   "endpoint_mentions": 8,
+   "breadth": "small",
+   "mcp": false
+  },
+  "verdict": "blocked",
+  "blocker": "no documented public API surface found",
+  "confidence": 0.65,
+  "docs_url": "https://waterfall.io",
+  "pages": [
+   {
+    "url": "https://waterfall.io",
+    "status": 200,
+    "chars": 8513
+   }
+  ]
+ },
+ {
+  "n": 60,
+  "app": "Clay",
+  "category": "6. Data, SEO and Scraping",
+  "hint": "clay.com",
+  "what": "Infrastructure to get any data, run agentic workflows, and launch GTM plays.",
+  "auth": [],
+  "auth_evidence": {},
+  "gating": "self-serve",
+  "gating_evidence": "https://clay.com",
+  "gating_stats": {
+   "self_serve_hits": 4,
+   "trial_hits": 11,
+   "gated_hits": 1
+  },
+  "api": {
+   "styles": [],
+   "endpoint_mentions": 0,
+   "breadth": "small",
+   "mcp": true
+  },
+  "verdict": "blocked",
+  "blocker": "no documented public API surface found",
+  "confidence": 0.6,
+  "docs_url": "https://clay.com",
+  "pages": [
+   {
+    "url": "https://clay.com",
+    "status": 200,
+    "chars": 12663
+   }
+  ]
+ },
+ {
+  "n": 61,
+  "app": "GitHub",
+  "category": "7. Developer, Infra and Data platforms",
+  "hint": "docs.github.com/rest",
+  "what": "Create integrations, retrieve data, and automate your workflows with the GitHub REST API.",
+  "auth": [
+   "OAuth 2.0"
+  ],
+  "auth_evidence": {
+   "OAuth 2.0": "https://docs.github.com/rest",
+   "Personal access token": "https://docs.github.com/rest"
+  },
+  "gating": "unknown",
+  "gating_evidence": null,
+  "gating_stats": {
+   "self_serve_hits": 0,
+   "trial_hits": 0,
+   "gated_hits": 0
+  },
+  "api": {
+   "styles": [
+    "REST",
+    "webhooks"
+   ],
+   "endpoint_mentions": 0,
+   "breadth": "small",
+   "mcp": false
+  },
+  "verdict": "unclear",
+  "blocker": "auth and access documented but no public self-serve path found",
+  "confidence": 0.8,
+  "docs_url": "https://docs.github.com/rest",
+  "pages": [
+   {
+    "url": "https://docs.github.com/rest",
+    "status": 200,
+    "chars": 5853
+   }
+  ]
+ },
+ {
+  "n": 62,
+  "app": "Vercel",
+  "category": "7. Developer, Infra and Data platforms",
+  "hint": "vercel.com/docs/rest-api",
+  "what": "Interact programmatically with your Vercel account using the SDK or direct HTTP requests.",
+  "auth": [
+   "Bearer token"
+  ],
+  "auth_evidence": {
+   "Bearer token": "https://vercel.com/docs/rest-api"
+  },
+  "gating": "trial-then-paid",
+  "gating_evidence": "https://vercel.com/docs/rest-api",
+  "gating_stats": {
+   "self_serve_hits": 0,
+   "trial_hits": 5,
+   "gated_hits": 0
+  },
+  "api": {
+   "styles": [
+    "REST",
+    "webhooks"
+   ],
+   "endpoint_mentions": 1,
+   "breadth": "small",
+   "mcp": true
+  },
+  "verdict": "buildable",
+  "blocker": "",
+  "confidence": 1.0,
+  "docs_url": "https://vercel.com/docs/rest-api",
+  "pages": [
+   {
+    "url": "https://vercel.com/docs/rest-api",
+    "status": 200,
+    "chars": 4984
+   }
+  ]
+ },
+ {
+  "n": 63,
+  "app": "Netlify",
+  "category": "7. Developer, Infra and Data platforms",
+  "hint": "docs.netlify.com/api",
+  "what": "Use our REST API to interact with our platform. Learn the basics for using the API, instructions for deploying sites, and notes on commonly used endpoints.",
+  "auth": [
+   "OAuth 2.0",
+   "Personal access token",
+   "SAML / SSO"
+  ],
+  "auth_evidence": {
+   "OAuth 2.0": "https://docs.netlify.com/api",
+   "API key": "https://docs.netlify.com/api",
+   "Bearer token": "https://docs.netlify.com/api",
+   "Personal access token": "https://docs.netlify.com/api",
+   "SAML / SSO": "https://docs.netlify.com/api"
+  },
+  "gating": "unknown",
+  "gating_evidence": null,
+  "gating_stats": {
+   "self_serve_hits": 0,
+   "trial_hits": 0,
+   "gated_hits": 0
+  },
+  "api": {
+   "styles": [
+    "REST",
+    "webhooks"
+   ],
+   "endpoint_mentions": 106,
+   "breadth": "medium",
+   "mcp": false
+  },
+  "verdict": "unclear",
+  "blocker": "auth and access documented but no public self-serve path found",
+  "confidence": 0.8,
+  "docs_url": "https://docs.netlify.com/api",
+  "pages": [
+   {
+    "url": "https://docs.netlify.com/api",
+    "status": 200,
+    "chars": 32904
+   }
+  ]
+ },
+ {
+  "n": 64,
+  "app": "Cloudflare",
+  "category": "7. Developer, Infra and Data platforms",
+  "hint": "developers.cloudflare.com/api",
+  "what": "Reference for every Cloudflare API endpoint: parameters, request and response schemas, permissions and code samples.",
+  "auth": [],
+  "auth_evidence": {},
+  "gating": "self-serve",
+  "gating_evidence": "https://developers.cloudflare.com/api",
+  "gating_stats": {
+   "self_serve_hits": 0,
+   "trial_hits": 1,
+   "gated_hits": 1
+  },
+  "api": {
+   "styles": [
+    "REST"
+   ],
+   "endpoint_mentions": 126,
+   "breadth": "medium",
+   "mcp": true
+  },
+  "verdict": "buildable",
+  "blocker": "",
+  "confidence": 0.75,
+  "docs_url": "https://developers.cloudflare.com/api",
+  "pages": [
+   {
+    "url": "https://developers.cloudflare.com/api",
+    "status": 200,
+    "chars": 18712
+   }
+  ]
+ },
+ {
+  "n": 65,
+  "app": "Supabase",
+  "category": "7. Developer, Infra and Data platforms",
+  "hint": "supabase.com/docs",
+  "what": "Supabase is the Postgres development platform providing all the backend features you need to build a product.",
+  "auth": [
+   "API key"
+  ],
+  "auth_evidence": {
+   "OAuth 2.0": "https://supabase.com/docs",
+   "API key": "https://supabase.com/docs"
+  },
+  "gating": "unknown",
+  "gating_evidence": null,
+  "gating_stats": {
+   "self_serve_hits": 0,
+   "trial_hits": 0,
+   "gated_hits": 0
+  },
+  "api": {
+   "styles": [
+    "REST",
+    "GraphQL"
+   ],
+   "endpoint_mentions": 0,
+   "breadth": "small",
+   "mcp": true
+  },
+  "verdict": "unclear",
+  "blocker": "auth and access documented but no public self-serve path found",
+  "confidence": 0.8,
+  "docs_url": "https://supabase.com/docs",
+  "pages": [
+   {
+    "url": "https://supabase.com/docs",
+    "status": 200,
+    "chars": 4655
+   }
+  ]
+ },
+ {
+  "n": 66,
+  "app": "Neo4j",
+  "category": "7. Developer, Infra and Data platforms",
+  "hint": "neo4j.com/docs/api",
+  "what": "",
+  "auth": [],
+  "auth_evidence": {},
+  "gating": "unknown",
+  "gating_evidence": null,
+  "gating_stats": {
+   "self_serve_hits": 0,
+   "trial_hits": 0,
+   "gated_hits": 0
+  },
+  "api": {
+   "styles": [],
+   "endpoint_mentions": 0,
+   "breadth": "small",
+   "mcp": false
+  },
+  "verdict": "blocked",
+  "blocker": "no public documentation found by the agent",
+  "confidence": 0.0,
+  "docs_url": "",
+  "pages": []
+ },
+ {
+  "n": 67,
+  "app": "Snowflake",
+  "category": "7. Developer, Infra and Data platforms",
+  "hint": "docs.snowflake.com",
+  "what": "Snowflake Documentation",
+  "auth": [],
+  "auth_evidence": {},
+  "gating": "self-serve",
+  "gating_evidence": "https://docs.snowflake.com",
+  "gating_stats": {
+   "self_serve_hits": 0,
+   "trial_hits": 1,
+   "gated_hits": 0
+  },
+  "api": {
+   "styles": [],
+   "endpoint_mentions": 0,
+   "breadth": "small",
+   "mcp": true
+  },
+  "verdict": "blocked",
+  "blocker": "no documented public API surface found",
+  "confidence": 0.6,
+  "docs_url": "https://docs.snowflake.com",
+  "pages": [
+   {
+    "url": "https://docs.snowflake.com",
+    "status": 200,
+    "chars": 3606
+   }
+  ]
+ },
+ {
+  "n": 68,
+  "app": "MongoDB Atlas",
+  "category": "7. Developer, Infra and Data platforms",
+  "hint": "mongodb.com/docs/atlas/api",
+  "what": "Use APIs and the Atlas CLI to programmatically access your deployments and apps.",
+  "auth": [],
+  "auth_evidence": {},
+  "gating": "unknown",
+  "gating_evidence": null,
+  "gating_stats": {
+   "self_serve_hits": 0,
+   "trial_hits": 0,
+   "gated_hits": 0
+  },
+  "api": {
+   "styles": [
+    "REST",
+    "GraphQL"
+   ],
+   "endpoint_mentions": 0,
+   "breadth": "small",
+   "mcp": false
+  },
+  "verdict": "unclear",
+  "blocker": "auth and access documented but no public self-serve path found",
+  "confidence": 0.55,
+  "docs_url": "https://mongodb.com/docs/atlas/api",
+  "pages": [
+   {
+    "url": "https://mongodb.com/docs/atlas/api",
+    "status": 200,
+    "chars": 13287
+   }
+  ]
+ },
+ {
+  "n": 69,
+  "app": "Datadog",
+  "category": "7. Developer, Infra and Data platforms",
+  "hint": "docs.datadoghq.com/api",
+  "what": "Browse the Datadog API reference: endpoints, schemas, request and response examples for managing dashboards, monitors, logs, metrics, and more.",
+  "auth": [
+   "OAuth 2.0",
+   "API key"
+  ],
+  "auth_evidence": {
+   "OAuth 2.0": "https://docs.datadoghq.com/api",
+   "API key": "https://docs.datadoghq.com/api"
+  },
+  "gating": "self-serve",
+  "gating_evidence": "https://docs.datadoghq.com/api",
+  "gating_stats": {
+   "self_serve_hits": 0,
+   "trial_hits": 1,
+   "gated_hits": 0
+  },
+  "api": {
+   "styles": [
+    "REST",
+    "webhooks"
+   ],
+   "endpoint_mentions": 3,
+   "breadth": "small",
+   "mcp": true
+  },
+  "verdict": "buildable",
+  "blocker": "",
+  "confidence": 1.0,
+  "docs_url": "https://docs.datadoghq.com/api",
+  "pages": [
+   {
+    "url": "https://docs.datadoghq.com/api",
+    "status": 200,
+    "chars": 18112
+   }
+  ]
+ },
+ {
+  "n": 70,
+  "app": "Sentry",
+  "category": "7. Developer, Infra and Data platforms",
+  "hint": "docs.sentry.io/api",
+  "what": "API Reference | Sentry Docs",
+  "auth": [],
+  "auth_evidence": {},
+  "gating": "self-serve",
+  "gating_evidence": "https://docs.sentry.io/api",
+  "gating_stats": {
+   "self_serve_hits": 0,
+   "trial_hits": 1,
+   "gated_hits": 0
+  },
+  "api": {
+   "styles": [
+    "REST"
+   ],
+   "endpoint_mentions": 0,
+   "breadth": "small",
+   "mcp": false
+  },
+  "verdict": "buildable",
+  "blocker": "",
+  "confidence": 0.75,
+  "docs_url": "https://docs.sentry.io/api",
+  "pages": [
+   {
+    "url": "https://docs.sentry.io/api",
+    "status": 200,
+    "chars": 2135
+   }
+  ]
+ },
+ {
+  "n": 71,
+  "app": "Notion",
+  "category": "8. Productivity and Project Management",
+  "hint": "developers.notion.com",
+  "what": "Create a page in your Notion workspace with a personal access token and a single API request.",
+  "auth": [
+   "Personal access token",
+   "Bearer token"
+  ],
+  "auth_evidence": {
+   "OAuth 2.0": "https://developers.notion.com",
+   "API key": "https://developers.notion.com",
+   "Bearer token": "https://developers.notion.com",
+   "Personal access token": "https://developers.notion.com"
+  },
+  "gating": "unknown",
+  "gating_evidence": "https://developers.notion.com",
+  "gating_stats": {
+   "self_serve_hits": 0,
+   "trial_hits": 0,
+   "gated_hits": 1
+  },
+  "api": {
+   "styles": [
+    "REST"
+   ],
+   "endpoint_mentions": 2,
+   "breadth": "small",
+   "mcp": true
+  },
+  "verdict": "unclear",
+  "blocker": "auth and access documented but no public self-serve path found",
+  "confidence": 0.8,
+  "docs_url": "https://developers.notion.com",
+  "pages": [
+   {
+    "url": "https://developers.notion.com",
+    "status": 200,
+    "chars": 7592
+   }
+  ]
+ },
+ {
+  "n": 72,
+  "app": "Airtable",
+  "category": "8. Productivity and Project Management",
+  "hint": "airtable.com/developers",
+  "what": "Airtable is a low-code platform for building collaborative apps. Customize your workflow, collaborate, and achieve ambitious outcomes. Get started for free.",
+  "auth": [
+   "OAuth 2.0"
+  ],
+  "auth_evidence": {
+   "OAuth 2.0": "https://airtable.com/developers"
+  },
+  "gating": "unknown",
+  "gating_evidence": null,
+  "gating_stats": {
+   "self_serve_hits": 0,
+   "trial_hits": 0,
+   "gated_hits": 0
+  },
+  "api": {
+   "styles": [],
+   "endpoint_mentions": 0,
+   "breadth": "small",
+   "mcp": true
+  },
+  "verdict": "blocked",
+  "blocker": "no documented public API surface found",
+  "confidence": 0.65,
+  "docs_url": "https://airtable.com/developers",
+  "pages": [
+   {
+    "url": "https://airtable.com/developers",
+    "status": 200,
+    "chars": 4094
+   }
+  ]
+ },
+ {
+  "n": 73,
+  "app": "Linear",
+  "category": "8. Productivity and Project Management",
+  "hint": "developers.linear.app",
+  "what": "Learn about building apps and integrations for Linear using the GraphQL API and TypeScript SDK.",
+  "auth": [
+   "OAuth 2.0"
+  ],
+  "auth_evidence": {
+   "OAuth 2.0": "https://developers.linear.app",
+   "API key": "https://developers.linear.app"
+  },
+  "gating": "unknown",
+  "gating_evidence": null,
+  "gating_stats": {
+   "self_serve_hits": 0,
+   "trial_hits": 0,
+   "gated_hits": 0
+  },
+  "api": {
+   "styles": [
+    "GraphQL",
+    "webhooks"
+   ],
+   "endpoint_mentions": 0,
+   "breadth": "small",
+   "mcp": false
+  },
+  "verdict": "unclear",
+  "blocker": "auth and access documented but no public self-serve path found",
+  "confidence": 0.8,
+  "docs_url": "https://developers.linear.app",
+  "pages": [
+   {
+    "url": "https://developers.linear.app",
+    "status": 200,
+    "chars": 1479
+   }
+  ]
+ },
+ {
+  "n": 74,
+  "app": "Jira",
+  "category": "8. Productivity and Project Management",
+  "hint": "developer.atlassian.com",
+  "what": "",
+  "auth": [],
+  "auth_evidence": {},
+  "gating": "unknown",
+  "gating_evidence": null,
+  "gating_stats": {
+   "self_serve_hits": 0,
+   "trial_hits": 0,
+   "gated_hits": 0
+  },
+  "api": {
+   "styles": [],
+   "endpoint_mentions": 0,
+   "breadth": "small",
+   "mcp": false
+  },
+  "verdict": "blocked",
+  "blocker": "no public documentation found by the agent",
+  "confidence": 0.0,
+  "docs_url": "",
+  "pages": []
+ },
+ {
+  "n": 75,
+  "app": "Asana",
+  "category": "8. Productivity and Project Management",
+  "hint": "developers.asana.com",
+  "what": "Asana Docs",
+  "auth": [],
+  "auth_evidence": {},
+  "gating": "unknown",
+  "gating_evidence": null,
+  "gating_stats": {
+   "self_serve_hits": 0,
+   "trial_hits": 0,
+   "gated_hits": 0
+  },
+  "api": {
+   "styles": [
+    "webhooks"
+   ],
+   "endpoint_mentions": 0,
+   "breadth": "small",
+   "mcp": false
+  },
+  "verdict": "unclear",
+  "blocker": "auth and access documented but no public self-serve path found",
+  "confidence": 0.55,
+  "docs_url": "https://developers.asana.com",
+  "pages": [
+   {
+    "url": "https://developers.asana.com",
+    "status": 200,
+    "chars": 1854
+   }
+  ]
+ },
+ {
+  "n": 76,
+  "app": "developer.monday.com",
+  "category": "8. Productivity and Project Management",
+  "hint": "developer.monday.com",
+  "what": "monday.com Developer Documentation",
+  "auth": [
+   "OAuth 2.0"
+  ],
+  "auth_evidence": {
+   "OAuth 2.0": "https://developer.monday.com"
+  },
+  "gating": "self-serve",
+  "gating_evidence": "https://developer.monday.com",
+  "gating_stats": {
+   "self_serve_hits": 1,
+   "trial_hits": 1,
+   "gated_hits": 0
+  },
+  "api": {
+   "styles": [
+    "GraphQL",
+    "webhooks"
+   ],
+   "endpoint_mentions": 0,
+   "breadth": "small",
+   "mcp": true
+  },
+  "verdict": "buildable",
+  "blocker": "",
+  "confidence": 1.0,
+  "docs_url": "https://developer.monday.com",
+  "pages": [
+   {
+    "url": "https://developer.monday.com",
+    "status": 200,
+    "chars": 4768
+   }
+  ]
+ },
+ {
+  "n": 77,
+  "app": "ClickUp",
+  "category": "8. Productivity and Project Management",
+  "hint": "clickup.com/api",
+  "what": "ClickUp API empowers you to create custom workflows, integrate seamlessly with your favorite tools, and scale your processes by mapping them directly to ClickUp. Unlock endless pos",
+  "auth": [
+   "OAuth 2.0"
+  ],
+  "auth_evidence": {
+   "OAuth 2.0": "https://clickup.com/api"
+  },
+  "gating": "unknown",
+  "gating_evidence": null,
+  "gating_stats": {
+   "self_serve_hits": 0,
+   "trial_hits": 0,
+   "gated_hits": 0
+  },
+  "api": {
+   "styles": [
+    "webhooks"
+   ],
+   "endpoint_mentions": 0,
+   "breadth": "small",
+   "mcp": true
+  },
+  "verdict": "unclear",
+  "blocker": "auth and access documented but no public self-serve path found",
+  "confidence": 0.8,
+  "docs_url": "https://clickup.com/api",
+  "pages": [
+   {
+    "url": "https://clickup.com/api",
+    "status": 200,
+    "chars": 779
+   }
+  ]
+ },
+ {
+  "n": 78,
+  "app": "Coda",
+  "category": "8. Productivity and Project Management",
+  "hint": "coda.io/developers",
+  "what": "Superhuman Docs's REST API lets you extend Superhuman Docs even further through programmatic access to your Superhuman Docs documents.",
+  "auth": [
+   "API key",
+   "Bearer token"
+  ],
+  "auth_evidence": {
+   "API key": "https://coda.io/developers",
+   "Bearer token": "https://coda.io/developers"
+  },
+  "gating": "unknown",
+  "gating_evidence": "https://coda.io/developers",
+  "gating_stats": {
+   "self_serve_hits": 0,
+   "trial_hits": 0,
+   "gated_hits": 1
+  },
+  "api": {
+   "styles": [
+    "REST",
+    "webhooks"
+   ],
+   "endpoint_mentions": 166,
+   "breadth": "large",
+   "mcp": true
+  },
+  "verdict": "unclear",
+  "blocker": "auth and access documented but no public self-serve path found",
+  "confidence": 0.8,
+  "docs_url": "https://coda.io/developers",
+  "pages": [
+   {
+    "url": "https://coda.io/developers",
+    "status": 200,
+    "chars": 151172
+   }
+  ]
+ },
+ {
+  "n": 79,
+  "app": "Smartsheet",
+  "category": "8. Productivity and Project Management",
+  "hint": "smartsheet.com/developers",
+  "what": "Smartsheet developer resources and API documentation",
+  "auth": [],
+  "auth_evidence": {},
+  "gating": "unknown",
+  "gating_evidence": null,
+  "gating_stats": {
+   "self_serve_hits": 0,
+   "trial_hits": 0,
+   "gated_hits": 0
+  },
+  "api": {
+   "styles": [],
+   "endpoint_mentions": 0,
+   "breadth": "small",
+   "mcp": true
+  },
+  "verdict": "blocked",
+  "blocker": "no documented public API surface found",
+  "confidence": 0.4,
+  "docs_url": "https://smartsheet.com/developers",
+  "pages": [
+   {
+    "url": "https://smartsheet.com/developers",
+    "status": 200,
+    "chars": 1646
+   }
+  ]
+ },
+ {
+  "n": 80,
+  "app": "Harvest",
+  "category": "8. Productivity and Project Management",
+  "hint": "harvestapp.com (help.getharvest.com/api-v2)",
+  "what": "Time tracking and management software with powerful easy reporting and streamlined online invoicing. Loved by 73,000 businesses. Get started for free.",
+  "auth": [],
+  "auth_evidence": {},
+  "gating": "trial-then-paid",
+  "gating_evidence": "https://harvestapp.com",
+  "gating_stats": {
+   "self_serve_hits": 1,
+   "trial_hits": 2,
+   "gated_hits": 3
+  },
+  "api": {
+   "styles": [],
+   "endpoint_mentions": 0,
+   "breadth": "small",
+   "mcp": false
+  },
+  "verdict": "blocked",
+  "blocker": "no documented public API surface found",
+  "confidence": 0.6,
+  "docs_url": "https://harvestapp.com",
+  "pages": [
+   {
+    "url": "https://harvestapp.com",
+    "status": 200,
+    "chars": 7945
+   }
+  ]
+ },
+ {
+  "n": 81,
+  "app": "Stripe",
+  "category": "9. Finance and Fintech",
+  "hint": "stripe.com/docs/api",
+  "what": "Stripe API Reference",
+  "auth": [
+   "API key",
+   "Basic auth",
+   "Bearer token"
+  ],
+  "auth_evidence": {
+   "API key": "https://stripe.com/docs/api",
+   "Basic auth": "https://stripe.com/docs/api",
+   "Bearer token": "https://stripe.com/docs/api"
+  },
+  "gating": "trial-then-paid",
+  "gating_evidence": "https://stripe.com/docs/api",
+  "gating_stats": {
+   "self_serve_hits": 0,
+   "trial_hits": 10,
+   "gated_hits": 1
+  },
+  "api": {
+   "styles": [
+    "REST",
+    "webhooks"
+   ],
+   "endpoint_mentions": 1,
+   "breadth": "small",
+   "mcp": false
+  },
+  "verdict": "buildable",
+  "blocker": "",
+  "confidence": 1.0,
+  "docs_url": "https://stripe.com/docs/api",
+  "pages": [
+   {
+    "url": "https://stripe.com/docs/api",
+    "status": 200,
+    "chars": 9373
+   }
+  ]
+ },
+ {
+  "n": 82,
+  "app": "Plaid",
+  "category": "9. Finance and Fintech",
+  "hint": "plaid.com/docs",
+  "what": "Plaid developer documentation home. Here you'll find guides, resources, and references you can use to build with Plaid",
+  "auth": [
+   "API key"
+  ],
+  "auth_evidence": {
+   "API key": "https://plaid.com/docs"
+  },
+  "gating": "self-serve",
+  "gating_evidence": "https://plaid.com/docs",
+  "gating_stats": {
+   "self_serve_hits": 0,
+   "trial_hits": 1,
+   "gated_hits": 0
+  },
+  "api": {
+   "styles": [
+    "REST"
+   ],
+   "endpoint_mentions": 0,
+   "breadth": "small",
+   "mcp": true
+  },
+  "verdict": "buildable",
+  "blocker": "",
+  "confidence": 1.0,
+  "docs_url": "https://plaid.com/docs",
+  "pages": [
+   {
+    "url": "https://plaid.com/docs",
+    "status": 200,
+    "chars": 5445
+   }
+  ]
+ },
+ {
+  "n": 83,
+  "app": "Binance",
+  "category": "9. Finance and Fintech",
+  "hint": "binance-docs.github.io",
+  "what": "",
+  "auth": [],
+  "auth_evidence": {},
+  "gating": "unknown",
+  "gating_evidence": null,
+  "gating_stats": {
+   "self_serve_hits": 0,
+   "trial_hits": 0,
+   "gated_hits": 0
+  },
+  "api": {
+   "styles": [],
+   "endpoint_mentions": 0,
+   "breadth": "small",
+   "mcp": false
+  },
+  "verdict": "blocked",
+  "blocker": "no public documentation found by the agent",
+  "confidence": 0.0,
+  "docs_url": "",
+  "pages": []
+ },
+ {
+  "n": 84,
+  "app": "Paygent Connect",
+  "category": "9. Finance and Fintech",
+  "hint": "",
+  "what": "",
+  "auth": [],
+  "auth_evidence": {},
+  "gating": "unknown",
+  "gating_evidence": null,
+  "gating_stats": {
+   "self_serve_hits": 0,
+   "trial_hits": 0,
+   "gated_hits": 0
+  },
+  "api": {
+   "styles": [],
+   "endpoint_mentions": 0,
+   "breadth": "small",
+   "mcp": false
+  },
+  "verdict": "blocked",
+  "blocker": "no public documentation found by the agent",
+  "confidence": 0.0,
+  "docs_url": "",
+  "pages": []
+ },
+ {
+  "n": 85,
+  "app": "iPayX",
+  "category": "9. Finance and Fintech",
+  "hint": "ipayx.ai/docs",
+  "what": "",
+  "auth": [],
+  "auth_evidence": {},
+  "gating": "unknown",
+  "gating_evidence": null,
+  "gating_stats": {
+   "self_serve_hits": 0,
+   "trial_hits": 0,
+   "gated_hits": 0
+  },
+  "api": {
+   "styles": [],
+   "endpoint_mentions": 0,
+   "breadth": "small",
+   "mcp": false
+  },
+  "verdict": "blocked",
+  "blocker": "no public documentation found by the agent",
+  "confidence": 0.0,
+  "docs_url": "",
+  "pages": []
+ },
+ {
+  "n": 86,
+  "app": "QuickBooks",
+  "category": "9. Finance and Fintech",
+  "hint": "developer.intuit.com",
+  "what": "",
+  "auth": [],
+  "auth_evidence": {},
+  "gating": "unknown",
+  "gating_evidence": null,
+  "gating_stats": {
+   "self_serve_hits": 0,
+   "trial_hits": 0,
+   "gated_hits": 0
+  },
+  "api": {
+   "styles": [],
+   "endpoint_mentions": 0,
+   "breadth": "small",
+   "mcp": false
+  },
+  "verdict": "blocked",
+  "blocker": "no public documentation found by the agent",
+  "confidence": 0.0,
+  "docs_url": "",
+  "pages": []
+ },
+ {
+  "n": 87,
+  "app": "Xero",
+  "category": "9. Finance and Fintech",
+  "hint": "developer.xero.com",
+  "what": "Join a vibrant community of developers whose integrations with Xero are shaping the future of small businesses globally. Xero Developer: Powering Your Innovation and Growth!",
+  "auth": [
+   "OAuth 2.0"
+  ],
+  "auth_evidence": {
+   "OAuth 2.0": "https://developer.xero.com"
+  },
+  "gating": "unknown",
+  "gating_evidence": null,
+  "gating_stats": {
+   "self_serve_hits": 0,
+   "trial_hits": 0,
+   "gated_hits": 0
+  },
+  "api": {
+   "styles": [
+    "webhooks"
+   ],
+   "endpoint_mentions": 0,
+   "breadth": "small",
+   "mcp": true
+  },
+  "verdict": "unclear",
+  "blocker": "auth and access documented but no public self-serve path found",
+  "confidence": 0.8,
+  "docs_url": "https://developer.xero.com",
+  "pages": [
+   {
+    "url": "https://developer.xero.com",
+    "status": 200,
+    "chars": 3086
+   }
+  ]
+ },
+ {
+  "n": 88,
+  "app": "Brex",
+  "category": "9. Finance and Fintech",
+  "hint": "developer.brex.com",
+  "what": "APIs to build on top of the Brex financial OS.",
+  "auth": [
+   "OAuth 2.0"
+  ],
+  "auth_evidence": {
+   "OAuth 2.0": "https://developer.brex.com",
+   "API key": "https://developer.brex.com"
+  },
+  "gating": "unknown",
+  "gating_evidence": null,
+  "gating_stats": {
+   "self_serve_hits": 0,
+   "trial_hits": 0,
+   "gated_hits": 0
+  },
+  "api": {
+   "styles": [
+    "REST",
+    "webhooks"
+   ],
+   "endpoint_mentions": 0,
+   "breadth": "small",
+   "mcp": true
+  },
+  "verdict": "unclear",
+  "blocker": "auth and access documented but no public self-serve path found",
+  "confidence": 0.8,
+  "docs_url": "https://developer.brex.com",
+  "pages": [
+   {
+    "url": "https://developer.brex.com",
+    "status": 200,
+    "chars": 1765
+   }
+  ]
+ },
+ {
+  "n": 89,
+  "app": "Ramp",
+  "category": "9. Finance and Fintech",
+  "hint": "docs.ramp.com",
+  "what": "Ramp API Documentation",
+  "auth": [],
+  "auth_evidence": {},
+  "gating": "unknown",
+  "gating_evidence": null,
+  "gating_stats": {
+   "self_serve_hits": 0,
+   "trial_hits": 0,
+   "gated_hits": 0
+  },
+  "api": {
+   "styles": [],
+   "endpoint_mentions": 2,
+   "breadth": "small",
+   "mcp": false
+  },
+  "verdict": "blocked",
+  "blocker": "no documented public API surface found",
+  "confidence": 0.4,
+  "docs_url": "https://docs.ramp.com",
+  "pages": [
+   {
+    "url": "https://docs.ramp.com",
+    "status": 200,
+    "chars": 765
+   }
+  ]
+ },
+ {
+  "n": 90,
+  "app": "PitchBook",
+  "category": "9. Finance and Fintech",
+  "hint": "pitchbook.com (research API)",
+  "what": "",
+  "auth": [],
+  "auth_evidence": {},
+  "gating": "unknown",
+  "gating_evidence": null,
+  "gating_stats": {
+   "self_serve_hits": 0,
+   "trial_hits": 0,
+   "gated_hits": 0
+  },
+  "api": {
+   "styles": [],
+   "endpoint_mentions": 0,
+   "breadth": "small",
+   "mcp": false
+  },
+  "verdict": "blocked",
+  "blocker": "no public documentation found by the agent",
+  "confidence": 0.0,
+  "docs_url": "",
+  "pages": []
+ },
+ {
+  "n": 91,
+  "app": "NotebookLM",
+  "category": "10. AI, Research and Media-native",
+  "hint": "cloud.google.com/gemini (Enterprise API)",
+  "what": "Put Gemini to work across your organization. Delegate tasks to Gemini agent, code with Google Antigravity, and build with frontier models.",
+  "auth": [],
+  "auth_evidence": {},
+  "gating": "trial-then-paid",
+  "gating_evidence": "https://cloud.google.com/gemini",
+  "gating_stats": {
+   "self_serve_hits": 1,
+   "trial_hits": 4,
+   "gated_hits": 9
+  },
+  "api": {
+   "styles": [],
+   "endpoint_mentions": 0,
+   "breadth": "small",
+   "mcp": false
+  },
+  "verdict": "blocked",
+  "blocker": "no documented public API surface found",
+  "confidence": 0.6,
+  "docs_url": "https://cloud.google.com/gemini",
+  "pages": [
+   {
+    "url": "https://cloud.google.com/gemini",
+    "status": 200,
+    "chars": 13205
+   }
+  ]
+ },
+ {
+  "n": 92,
+  "app": "Otter AI",
+  "category": "10. AI, Research and Media-native",
+  "hint": "help.otter.ai (MCP server)",
+  "what": "Help Center",
+  "auth": [
+   "SAML / SSO"
+  ],
+  "auth_evidence": {
+   "SAML / SSO": "https://help.otter.ai"
+  },
+  "gating": "self-serve",
+  "gating_evidence": "https://help.otter.ai",
+  "gating_stats": {
+   "self_serve_hits": 0,
+   "trial_hits": 1,
+   "gated_hits": 0
+  },
+  "api": {
+   "styles": [],
+   "endpoint_mentions": 0,
+   "breadth": "small",
+   "mcp": false
+  },
+  "verdict": "blocked",
+  "blocker": "no documented public API surface found",
+  "confidence": 0.85,
+  "docs_url": "https://help.otter.ai",
+  "pages": [
+   {
+    "url": "https://help.otter.ai",
+    "status": 200,
+    "chars": 3169
+   }
+  ]
+ },
+ {
+  "n": 93,
+  "app": "Fathom",
+  "category": "10. AI, Research and Media-native",
+  "hint": "fathom.video",
+  "what": "Fathom captures, transcribes, and summarizes Zoom, Google Meet, and Microsoft Teams calls. Free for individuals, with AI-powered CRM updates for teams.",
+  "auth": [
+   "SAML / SSO"
+  ],
+  "auth_evidence": {
+   "SAML / SSO": "https://fathom.video"
+  },
+  "gating": "self-serve",
+  "gating_evidence": "https://fathom.video",
+  "gating_stats": {
+   "self_serve_hits": 4,
+   "trial_hits": 0,
+   "gated_hits": 3
+  },
+  "api": {
+   "styles": [],
+   "endpoint_mentions": 0,
+   "breadth": "small",
+   "mcp": true
+  },
+  "verdict": "blocked",
+  "blocker": "no documented public API surface found",
+  "confidence": 0.85,
+  "docs_url": "https://fathom.video",
+  "pages": [
+   {
+    "url": "https://fathom.video",
+    "status": 200,
+    "chars": 8570
+   }
+  ]
+ },
+ {
+  "n": 94,
+  "app": "Consensus",
+  "category": "10. AI, Research and Media-native",
+  "hint": "consensus.app (OAuth requested)",
+  "what": "",
+  "auth": [],
+  "auth_evidence": {},
+  "gating": "unknown",
+  "gating_evidence": null,
+  "gating_stats": {
+   "self_serve_hits": 0,
+   "trial_hits": 0,
+   "gated_hits": 0
+  },
+  "api": {
+   "styles": [],
+   "endpoint_mentions": 0,
+   "breadth": "small",
+   "mcp": false
+  },
+  "verdict": "blocked",
+  "blocker": "no public documentation found by the agent",
+  "confidence": 0.0,
+  "docs_url": "",
+  "pages": []
+ },
+ {
+  "n": 95,
+  "app": "Reducto",
+  "category": "10. AI, Research and Media-native",
+  "hint": "reducto.ai (document parsing)",
+  "what": "Reducto is the agentic document platform for leading AI teams\u00e2\u0080\u0094a comprehensive toolkit for every document task, built for enterprise performance at scale.",
+  "auth": [
+   "API key"
+  ],
+  "auth_evidence": {
+   "API key": "https://reducto.ai"
+  },
+  "gating": "partner-or-contact-sales",
+  "gating_evidence": "https://reducto.ai",
+  "gating_stats": {
+   "self_serve_hits": 0,
+   "trial_hits": 1,
+   "gated_hits": 4
+  },
+  "api": {
+   "styles": [],
+   "endpoint_mentions": 0,
+   "breadth": "small",
+   "mcp": true
+  },
+  "verdict": "blocked",
+  "blocker": "no documented public API surface found",
+  "confidence": 0.85,
+  "docs_url": "https://reducto.ai",
+  "pages": [
+   {
+    "url": "https://reducto.ai",
+    "status": 200,
+    "chars": 12927
+   }
+  ]
+ },
+ {
+  "n": 96,
+  "app": "Devin",
+  "category": "10. AI, Research and Media-native",
+  "hint": "docs.devin.ai (MCP)",
+  "what": "Get to know Devin, see what it can help you build and how to get access, and find out how to contact support.",
+  "auth": [],
+  "auth_evidence": {},
+  "gating": "unknown",
+  "gating_evidence": null,
+  "gating_stats": {
+   "self_serve_hits": 0,
+   "trial_hits": 0,
+   "gated_hits": 0
+  },
+  "api": {
+   "styles": [],
+   "endpoint_mentions": 0,
+   "breadth": "small",
+   "mcp": true
+  },
+  "verdict": "blocked",
+  "blocker": "no documented public API surface found",
+  "confidence": 0.4,
+  "docs_url": "https://docs.devin.ai",
+  "pages": [
+   {
+    "url": "https://docs.devin.ai",
+    "status": 200,
+    "chars": 6916
+   }
+  ]
+ },
+ {
+  "n": 97,
+  "app": "higgsfield",
+  "category": "10. AI, Research and Media-native",
+  "hint": "higgsfield.ai/cli (content suite)",
+  "what": "Run Higgsfield from the command line in Claude Code, Cursor, or any MCP-compatible CLI agent. Generate images and videos with 35+ models and tools without leaving your terminal.",
+  "auth": [
+   "API key"
+  ],
+  "auth_evidence": {
+   "API key": "https://higgsfield.ai/cli"
+  },
+  "gating": "unknown",
+  "gating_evidence": null,
+  "gating_stats": {
+   "self_serve_hits": 0,
+   "trial_hits": 0,
+   "gated_hits": 0
+  },
+  "api": {
+   "styles": [],
+   "endpoint_mentions": 0,
+   "breadth": "small",
+   "mcp": true
+  },
+  "verdict": "blocked",
+  "blocker": "no documented public API surface found",
+  "confidence": 0.65,
+  "docs_url": "https://higgsfield.ai/cli",
+  "pages": [
+   {
+    "url": "https://higgsfield.ai/cli",
+    "status": 200,
+    "chars": 7791
+   }
+  ]
+ },
+ {
+  "n": 98,
+  "app": "Mermaid CLI",
+  "category": "10. AI, Research and Media-native",
+  "hint": "github.com/mermaid-js/mermaid-cli",
+  "what": "Command line tool for the Mermaid library. Contribute to mermaid-js/mermaid-cli development by creating an account on GitHub.",
+  "auth": [],
+  "auth_evidence": {},
+  "gating": "self-serve",
+  "gating_evidence": "https://github.com/mermaid-js/mermaid-cli",
+  "gating_stats": {
+   "self_serve_hits": 0,
+   "trial_hits": 1,
+   "gated_hits": 0
+  },
+  "api": {
+   "styles": [],
+   "endpoint_mentions": 0,
+   "breadth": "small",
+   "mcp": false
+  },
+  "verdict": "blocked",
+  "blocker": "no documented public API surface found",
+  "confidence": 0.6,
+  "docs_url": "https://github.com/mermaid-js/mermaid-cli",
+  "pages": [
+   {
+    "url": "https://github.com/mermaid-js/mermaid-cli",
+    "status": 200,
+    "chars": 9939
+   }
+  ]
+ },
+ {
+  "n": 99,
+  "app": "YouTube Transcript",
+  "category": "10. AI, Research and Media-native",
+  "hint": "transcriptapi.com",
+  "what": "100 free credits to start. YouTube transcript API with video search, channel browsing, and playlist extraction. REST API, YouTube MCP for ChatGPT & Claude, and AI agent skills. Pow",
+  "auth": [
+   "API key",
+   "Bearer token",
+   "OAuth 2.0"
+  ],
+  "auth_evidence": {
+   "OAuth 2.0": "https://transcriptapi.com",
+   "API key": "https://transcriptapi.com",
+   "Bearer token": "https://transcriptapi.com"
+  },
+  "gating": "trial-then-paid",
+  "gating_evidence": "https://transcriptapi.com",
+  "gating_stats": {
+   "self_serve_hits": 1,
+   "trial_hits": 0,
+   "gated_hits": 3
+  },
+  "api": {
+   "styles": [
+    "REST"
+   ],
+   "endpoint_mentions": 7,
+   "breadth": "small",
+   "mcp": true
+  },
+  "verdict": "buildable",
+  "blocker": "",
+  "confidence": 1.0,
+  "docs_url": "https://transcriptapi.com",
+  "pages": [
+   {
+    "url": "https://transcriptapi.com",
+    "status": 200,
+    "chars": 15733
+   }
+  ]
+ },
+ {
+  "n": 100,
+  "app": "Grain",
+  "category": "10. AI, Research and Media-native",
+  "hint": "grain.com (meeting notes)",
+  "what": "Grain gives you accurate meeting summaries, account insights, and coaching suggestions in an easy-to-use product built for growing teams.",
+  "auth": [
+   "SAML / SSO"
+  ],
+  "auth_evidence": {
+   "SAML / SSO": "https://grain.com"
+  },
+  "gating": "self-serve",
+  "gating_evidence": "https://grain.com",
+  "gating_stats": {
+   "self_serve_hits": 6,
+   "trial_hits": 2,
+   "gated_hits": 4
+  },
+  "api": {
+   "styles": [],
+   "endpoint_mentions": 0,
+   "breadth": "small",
+   "mcp": true
+  },
+  "verdict": "blocked",
+  "blocker": "no documented public API surface found",
+  "confidence": 0.85,
+  "docs_url": "https://grain.com",
+  "pages": [
+   {
+    "url": "https://grain.com",
+    "status": 200,
+    "chars": 10431
+   }
+  ]
+ }
+]
