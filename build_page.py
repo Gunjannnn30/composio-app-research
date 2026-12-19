@@ -237,7 +237,7 @@ a{{color:var(--accent)}}
 </ul>
 
 <h2><span class="n">05</span>What defeated the agent</h2>
-<p>Only {len(no_docs)} apps ended with no docs row at all: {", ".join(no_docs)}. Everything else was recovered one way or another. Cloudflare 403s on Salesforce and Salesforce Commerce Cloud, a JS-only shell on Airtable, Lark, QuickBooks and Xero, and a 202 challenge on Binance all came through a real browser, which is how {browser_rows} of the 100 rows got their page. For the {len(no_docs)} that remain, the honest finding is the one the brief allows: no public docs found, so treat them as gated or not public.</p>
+<p>Only {len(no_docs)} apps ended with no docs row at all: {", ".join(no_docs)}. Everything else was recovered one way or another. Cloudflare 403s on Salesforce and Salesforce Commerce Cloud, a 202 challenge on Binance, and a JS-only shell on Airtable, Lark, QuickBooks and Xero all came through a real browser, as did Threads and iPayX, which is how {browser_rows} of the 100 rows got their page. For the {len(no_docs)} that remain, the honest finding is the one the brief allows: no public docs found, so treat them as gated or not public.</p>
 
 <h2><span class="n">06</span>All 100</h2>
 <table><thead><tr><th>#</th><th>App</th><th>What it does</th><th>Auth</th><th>Access</th><th>API</th><th>MCP</th><th>Evidence</th></tr></thead><tbody>

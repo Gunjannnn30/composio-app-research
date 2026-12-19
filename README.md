@@ -459,7 +459,7 @@ Every sixth app in the list: 3, 8, 13, 18 … 98. That gives 15 apps and lands a
 
 ## Known Limits
 
-- **Three apps ended with no captured documentation page at all**: WhatsApp Business, Meta Ads and Brex. Nine more pages came through a real browser because plain HTTP was refused or returned an empty shell (Salesforce 403s, Binance answers with a 202 challenge, Airtable and QuickBooks are JS-only). For those the honest finding is "no public docs the agent could read", which the brief explicitly allows as an answer.
+- **Three apps ended with no captured documentation page at all**: WhatsApp Business, Meta Ads and Brex. Nine more pages came through a real browser because plain HTTP was refused or returned an empty shell (Salesforce and Salesforce Commerce Cloud sit behind a Cloudflare 403, Binance answers with a 202 challenge, Airtable, Lark, QuickBooks and Xero are JS-only shells, and Threads and iPayX only resolved in a browser). For those the honest finding is "no public docs the agent could read", which the brief explicitly allows as an answer.
 - **The keyword rules read text, they do not understand it.** A docs page that mentions OAuth in a changelog will register OAuth. The cross-check catches some of this, not all.
 - **"What it does" is the vendor's own meta description**, so a few rows read like marketing copy. It was left as-is rather than rewritten by hand, because rewriting it would be a human answer presented as the agent's.
 - **MCP ownership is decided by domain.** A vendor's MCP on a docs subdomain counts as official; a genuinely official server living on a third-party host would be called community.
