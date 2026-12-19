@@ -359,6 +359,33 @@ A single script that reads `results_final.json`, `accuracy.json` and `audit.json
 
 ---
 
+## Skills this repo demonstrates
+
+**Languages**
+- Python 3.10+ for the whole pipeline: discovery, fetching, classification, scoring and page generation
+- JSON as the data layer: the 100-app input, per-page caches, per-app results and the hand-filled audit
+- HTML and CSS produced by `build_page.py` template strings for the case-study page
+
+**Frameworks and libraries**
+- `requests` for HTTP, BeautifulSoup (`bs4`) for HTML to text
+- `concurrent.futures.ThreadPoolExecutor` for the eight-worker crawl
+- `re` for the classification rules, `json`/`os`/`pathlib` for the on-disk cache and result files
+- A real browser as the fallback for pages that refuse plain HTTP
+
+**APIs and services**
+- Web search results per app (cached, so a run is reproducible offline)
+- Vendor documentation pages and pricing pages over HTTP
+- A browser fallback for 403s, 202 challenges and JavaScript-only shells
+- GitHub Pages for the published case study
+
+**Concepts a reader can take away**
+- Search-based URL discovery and ranking instead of guessing `/docs` paths, and why that was the single largest accuracy improvement
+- Transparent, auditable classification: weighted keyword rules a reviewer can read and disagree with
+- Cross-checking two pages and lowering confidence when they disagree
+- Measuring accuracy against a hand-filled audit file rather than self-grading, and stating plainly that the sample is in-sample
+- Cache-based reproducibility: every stage writes to disk so a run can be inspected at any point
+- Reporting "no public documentation" as a legitimate finding instead of inventing an answer
+
 ## Setup
 
 Python 3.10+ with two libraries. No API keys, no accounts, no paid services.
