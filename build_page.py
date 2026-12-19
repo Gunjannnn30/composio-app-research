@@ -246,6 +246,7 @@ a{{color:var(--accent)}}
 <footer>Built from the 100-app list in the assignment. Every row cites the page it came from; ✎ marks a field a human corrected. Accuracy figures come from <span class="mono">agent/score.py</span> against <span class="mono">agent/audit.json</span>.</footer>
 </div></body></html>"""
 
+open("index.html", "w").write(html_doc)
 open("site/index.html", "w").write(html_doc)
-print("wrote site/index.html", len(html_doc), "bytes")
+print("wrote index.html and site/index.html", len(html_doc), "bytes")
 print("patterns:", oauth, apikey, both, neither, dict(access_counts), dict(mcp_counts))
