@@ -37,6 +37,7 @@ for r in rows:
 oauth = sum(1 for r in rows if "OAuth 2.0" in r["auth"])
 apikey = sum(1 for r in rows if "API key" in r["auth"])
 both = sum(1 for r in rows if "OAuth 2.0" in r["auth"] and "API key" in r["auth"])
+browser_rows = sum(1 for r in rows if r.get("source") == "browser+search")
 neither = sum(1 for r in rows if not r["auth"])
 official_mcp = mcp_counts.get("official", 0)
 any_mcp = official_mcp + mcp_counts.get("community", 0)
@@ -212,7 +213,7 @@ a{{color:var(--accent)}}
 <div class="step"><div class="t">3. Classify</div><div class="d">Transparent keyword rules with weights, not a black box: OAuth / API key / Basic / Bearer / JWT / HMAC / SAML, self-serve vs gated signals, REST / GraphQL / webhooks, endpoint counts for breadth.</div></div>
 <div class="step"><div class="t">4. Cross-check</div><div class="d">Two independent pages are classified separately; disagreement lowers confidence. A second search ("&lt;app&gt; MCP server") decides MCP, and only the vendor's own domain counts as official.</div></div>
 </div>
-<div class="note"><b>Where a human was needed.</b> Three places. (1) 13 apps defeated the crawler entirely (see below) &mdash; those rows say so instead of guessing. (2) The 15-app sample was read by hand, and the misses were fed back into the rules: a page that mentioned "partner program" in its navigation was wrongly gating Pipedrive; Telegram's <span class="mono">api_id/api_hash</span> wasn't recognised as a credential; Supabase's auth guide hid its API keys. (3) One evidence link (Gumroad) pointed at a third-party aggregator and was replaced with the vendor page. Everything a human changed is marked ✎ in the table.</div>
+<div class="note"><b>Where a human was needed.</b> Three places. (1) {len(no_docs)} apps ended with no documentation row at all (see below) &mdash; those rows say so instead of guessing. (2) The 15-app sample was read by hand, and the misses were fed back into the rules: a page that mentioned "partner program" in its navigation was wrongly gating Pipedrive; Telegram's <span class="mono">api_id/api_hash</span> wasn't recognised as a credential; Supabase's auth guide hid its API keys. (3) One evidence link (Gumroad) pointed at a third-party aggregator and was replaced with the vendor page. Everything a human changed is marked ✎ in the table.</div>
 
 <h2><span class="n">03</span>The proof</h2>
 <p>The agent is the app: <span class="mono">python3 agent/run2.py &amp;&amp; python3 agent/pipeline.py &amp;&amp; python3 agent/score.py</span> rebuilds the table, the accuracy numbers and this page from the cached data. Source and README: <a href="https://github.com/Gunjannnn30/composio-app-research">https://github.com/Gunjannnn30/composio-app-research</a>.</p>
@@ -232,11 +233,11 @@ a{{color:var(--accent)}}
 <ul>
 <li><b>Pass 1, auth, 27%:</b> it fetched marketing home pages instead of docs, so it read taglines. Salesforce "self-serve" and HubSpot "contact sales" came from the front page, not the API docs.</li>
 <li><b>Pass 2, 91%:</b> the remaining three misses were Telegram (no keyword for <span class="mono">api_id/api_hash</span>), BigCommerce (its access lives on a pricing/trial page the crawler never reached) and Supabase (its auth guide is about SSO, not the API key the API actually uses).</li>
-<li><b>Pass 3, 100% in-sample:</b> after adding the missing credential patterns and a strong-approval rule, the same sample is clean. The known remaining defect is not in this sample: 13 apps have no documentation row at all.</li>
+<li><b>Pass 3, 100% in-sample:</b> after adding the missing credential patterns and a strong-approval rule, the same sample is clean. The known remaining defect is not in this sample: {len(no_docs)} apps have no documentation row at all.</li>
 </ul>
 
 <h2><span class="n">05</span>What defeated the agent</h2>
-<p>Thirteen apps have no docs row because every fetch failed: {", ".join(no_docs)}. Four different causes, all recorded rather than papered over: Cloudflare 403s on Salesforce and Salesforce Commerce Cloud, a JS-only shell on Airtable, Lark, QuickBooks and Xero (the browser fallback recovered Lark, QuickBooks and Xero), a 202 challenge on Binance, and three apps whose docs are simply not public (Paygent Connect, iPayX, waterfall.io). For those the honest finding is the same one the brief allows: no public docs found, so gated or not public.</p>
+<p>Only {len(no_docs)} apps ended with no docs row at all: {", ".join(no_docs)}. Everything else was recovered one way or another. Cloudflare 403s on Salesforce and Salesforce Commerce Cloud, a JS-only shell on Airtable, Lark, QuickBooks and Xero, and a 202 challenge on Binance all came through a real browser, which is how {browser_rows} of the 100 rows got their page. For the {len(no_docs)} that remain, the honest finding is the one the brief allows: no public docs found, so treat them as gated or not public.</p>
 
 <h2><span class="n">06</span>All 100</h2>
 <table><thead><tr><th>#</th><th>App</th><th>What it does</th><th>Auth</th><th>Access</th><th>API</th><th>MCP</th><th>Evidence</th></tr></thead><tbody>
